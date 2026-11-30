@@ -9,7 +9,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Bot,
-  Cpu,
   Smartphone,
   Building2,
 } from "lucide-react";
@@ -48,7 +47,7 @@ const slides: HeroSlide[] = [
       "We build intelligent software, scalable SaaS platforms, mobile applications and AI-powered business systems that solve real-world problems.",
     imageWebp: "/hero/slider/slide-1-software-engineering.webp",
     imageJpg: "/hero/slider/slide-1-software-engineering.jpg",
-    alt: "MOMO IT Technologies - Software Engineering & Cloud Infrastructure",
+    alt: "Software engineering team collaborating on architecture and product development in a studio",
     primaryCta: {
       label: "Start a Project",
       href: "/contact",
@@ -70,7 +69,7 @@ const slides: HeroSlide[] = [
       "Build powerful business systems with custom ERP, CRM, workflow automation and scalable enterprise software solutions.",
     imageWebp: "/hero/slider/slide-2-enterprise-solutions.webp",
     imageJpg: "/hero/slider/slide-2-enterprise-solutions.jpg",
-    alt: "MOMO IT Technologies - Enterprise Systems & ERP Solutions",
+    alt: "Enterprise technology leadership team reviewing operations systems in a glass boardroom",
     primaryCta: {
       label: "Explore Solutions",
       href: "/services",
@@ -92,7 +91,7 @@ const slides: HeroSlide[] = [
       "Transform business operations through intelligent AI agents, automation workflows and next-generation digital integrations.",
     imageWebp: "/hero/slider/slide-3-ai-automation.webp",
     imageJpg: "/hero/slider/slide-3-ai-automation.jpg",
-    alt: "MOMO IT Technologies - Artificial Intelligence & Automation",
+    alt: "High-density data center server infrastructure powering AI systems and automation",
     primaryCta: {
       label: "Discover AI Solutions",
       href: "/services/ai-automation",
@@ -114,7 +113,7 @@ const slides: HeroSlide[] = [
       "Turn your ideas into scalable digital products with modern Android, iOS, PWA and custom application development.",
     imageWebp: "/hero/slider/slide-4-mobile-digital-products.webp",
     imageJpg: "/hero/slider/slide-4-mobile-digital-products.jpg",
-    alt: "MOMO IT Technologies - Mobile & Digital Product Engineering",
+    alt: "Product engineer building and testing a mobile application across smartphone and laptop",
     primaryCta: {
       label: "Build Your Product",
       href: "/services/mobile-app-development",
@@ -233,7 +232,7 @@ export default function HeroSlider() {
   return (
     <section
       ref={sliderContainerRef}
-      className="relative w-full overflow-hidden bg-[#040a18] text-white select-none"
+      className="relative w-full m-0 p-0 overflow-hidden bg-[#040a18] text-white select-none"
       aria-roledescription="carousel"
       aria-label="MOMO IT Technologies Capabilities Slider"
       onMouseEnter={() => setIsPaused(true)}
@@ -243,9 +242,9 @@ export default function HeroSlider() {
       onTouchEnd={handleTouchEnd}
     >
       {/* ======================================================== */}
-      {/* 100% Full-Bleed Background Slides with Smooth Crossfade   */}
+      {/* 100% Edge-to-Edge Full-Bleed Photographic Background     */}
       {/* ======================================================== */}
-      <div className="relative w-full h-[620px] sm:h-[640px] md:h-[660px] lg:h-[690px] xl:h-[720px] 2xl:h-[740px]">
+      <div className="relative w-full h-[640px] sm:h-[680px] md:h-[720px] lg:h-[740px] xl:h-[780px] 2xl:h-[820px]">
         {slides.map((slide, index) => {
           const isActive = index === activeIndex;
           return (
@@ -259,36 +258,28 @@ export default function HeroSlider() {
                 isActive ? "opacity-100 z-10 pointer-events-auto" : "opacity-0 z-0 pointer-events-none"
               }`}
             >
-              {/* Background 3D Cinematic Visual */}
+              {/* Full-Bleed Edge-to-Edge Editorial Photograph */}
               <div className="absolute inset-0 w-full h-full overflow-hidden">
-                <picture>
+                <picture className="block w-full h-full m-0 p-0">
                   <source srcSet={slide.imageWebp} type="image/webp" />
                   <img
                     src={slide.imageJpg}
                     alt={slide.alt}
-                    width={1920}
-                    height={1080}
                     loading={index === 0 ? "eager" : "lazy"}
                     fetchPriority={index === 0 ? "high" : "low"}
-                    className={`w-full h-full object-cover object-right md:object-center-right transition-transform duration-[7000ms] ease-out ${
-                      isActive ? "scale-105" : "scale-100"
+                    className={`block w-full h-full min-w-full min-h-full object-cover object-center transition-transform duration-[7000ms] ease-out ${
+                      isActive ? "scale-[1.04]" : "scale-[1.01]"
                     }`}
                   />
                 </picture>
 
-                {/* Master Directional Ambient Scrims */}
-                {/* 1. Left-to-right solid scrim to guarantee WCAG AAA text contrast */}
-                <div className="absolute inset-0 bg-gradient-to-r from-[#040a18] via-[#040a18]/95 via-30% sm:via-45% md:via-50% lg:via-[#040a18]/70 lg:via-60% to-transparent pointer-events-none" />
+                {/* Balanced Photographic Color Grade & Readability Scrims (Zero Solid Side Walls) */}
+                <div className="absolute inset-0 bg-[#040a18]/35 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#040a18]/85 via-[#040a18]/50 sm:via-[#040a18]/45 to-[#040a18]/15 pointer-events-none" />
 
-                {/* 2. Top scrim for seamless navbar integration without gaps */}
-                <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-[#040a18] via-[#040a18]/70 to-transparent pointer-events-none" />
-
-                {/* 3. Bottom scrim for seamless blend into the trust strip below */}
-                <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[#040a18] via-[#040a18]/80 to-transparent pointer-events-none" />
-
-                {/* 4. Subtle ambient lighting bloom aligned with active slide */}
-                <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-blue-600/[0.08] rounded-full blur-[150px] pointer-events-none" />
-                <div className="absolute top-1/3 right-1/4 w-[450px] h-[450px] bg-cyan-500/[0.06] rounded-full blur-[140px] pointer-events-none" />
+                {/* Seamless Top & Bottom Edge Vignettes */}
+                <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#040a18]/70 to-transparent pointer-events-none" />
+                <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#040a18]/90 via-[#040a18]/45 to-transparent pointer-events-none" />
               </div>
 
               {/* ======================================================== */}
@@ -297,26 +288,26 @@ export default function HeroSlider() {
               <div className="relative z-20 w-full h-full max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12 flex flex-col justify-center pt-24 sm:pt-28 md:pt-32 pb-24 sm:pb-28">
                 <div className="max-w-2xl lg:max-w-2xl xl:max-w-3xl">
                   {/* Category Eyebrow Pill */}
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/10 text-xs text-cyan-300 font-mono mb-5 backdrop-blur-md">
+                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#040a18]/60 border border-white/20 text-xs text-cyan-300 font-mono mb-5 backdrop-blur-md shadow-sm">
                     <span className="font-semibold uppercase tracking-wider text-white text-[11px]">
                       MOMO IT TECHNOLOGIES
                     </span>
-                    <span className="text-gray-500">·</span>
+                    <span className="text-gray-400">·</span>
                     <span className="text-cyan-300 font-medium text-[11px]">
                       {slide.category}
                     </span>
                   </div>
 
                   {/* Grand Dominant Display Headline */}
-                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] xl:text-[54px] 2xl:text-[60px] font-extrabold text-white tracking-tight leading-[1.08] mb-5 font-heading">
+                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] xl:text-[54px] 2xl:text-[60px] font-extrabold text-white tracking-tight leading-[1.08] mb-5 font-heading drop-shadow-[0_4px_20px_rgba(4,10,24,0.7)]">
                     <span className="block">{slide.headlineWhite}</span>
-                    <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-300 to-indigo-200">
+                    <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-300 to-sky-100">
                       {slide.headlineAccent}
                     </span>
                   </h1>
 
                   {/* Refined Enterprise Description */}
-                  <p className="text-sm sm:text-base md:text-lg text-gray-300 leading-relaxed max-w-xl mb-7 font-normal">
+                  <p className="text-sm sm:text-base md:text-lg text-gray-100 leading-relaxed max-w-xl mb-7 font-normal drop-shadow-[0_2px_10px_rgba(4,10,24,0.85)]">
                     {slide.description}
                   </p>
 
@@ -324,7 +315,7 @@ export default function HeroSlider() {
                   <div className="flex flex-wrap items-center gap-3 sm:gap-4 mb-6">
                     <Link
                       href={slide.primaryCta.href}
-                      className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-500/35 hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
+                      className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-blue-600/35 hover:shadow-xl hover:shadow-blue-500/40 hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
                     >
                       <span>{slide.primaryCta.label}</span>
                       <ArrowRight className="w-4 h-4" />
@@ -332,7 +323,7 @@ export default function HeroSlider() {
 
                     <Link
                       href={slide.secondaryCta.href}
-                      className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl bg-white/5 hover:bg-white/10 text-white font-bold text-xs sm:text-sm border border-white/15 shadow-xs hover:border-white/30 hover:-translate-y-0.5 transition-all"
+                      className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl bg-[#040a18]/55 hover:bg-[#040a18]/80 backdrop-blur-md text-white font-bold text-xs sm:text-sm border border-white/25 shadow-sm hover:border-white/40 hover:-translate-y-0.5 transition-all"
                     >
                       {slide.secondaryCta.icon === "layers" && <Layers className="w-4 h-4 text-cyan-400" />}
                       {slide.secondaryCta.icon === "building" && <Building2 className="w-4 h-4 text-cyan-400" />}
@@ -345,7 +336,7 @@ export default function HeroSlider() {
                       href="https://wa.me/918639831132?text=Hello%20MOMO%20IT%20Technologies!%20I%20would%20like%20to%20discuss%20a%20software%20project%20for%20my%20business."
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-gray-300 hover:text-white font-semibold text-xs border border-white/10 hover:border-emerald-400/50 transition-all"
+                      className="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-[#040a18]/55 hover:bg-[#040a18]/80 backdrop-blur-md text-gray-100 hover:text-white font-semibold text-xs border border-white/20 hover:border-emerald-400/60 transition-all"
                       title="Direct WhatsApp Chat with Engineering Lead"
                     >
                       <MessageCircle className="w-3.5 h-3.5 text-emerald-400" />
@@ -354,23 +345,28 @@ export default function HeroSlider() {
                   </div>
 
                   {/* Restrained Client Deployment Evidence Line */}
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-400 font-mono">
-                    <span className="text-gray-400 font-semibold">Live Deployments:</span>
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-200 font-mono drop-shadow-[0_1px_6px_rgba(4,10,24,0.9)]">
+                    <span className="text-gray-300 font-semibold">Live Platforms:</span>
+                    <Link
+                      href="/case-studies/reviewsmart-ai"
+                      className="text-cyan-300 hover:text-cyan-200 transition-colors font-semibold hover:underline underline-offset-2"
+                    >
+                      ReviewSmart AI
+                    </Link>
+                    <span className="text-gray-500">·</span>
                     <Link
                       href="/case-studies/as-refrigerations"
-                      className="text-cyan-400 hover:text-cyan-300 transition-colors font-medium hover:underline underline-offset-2"
+                      className="text-cyan-300 hover:text-cyan-200 transition-colors font-medium hover:underline underline-offset-2"
                     >
                       AS REFRIGERATIONS
                     </Link>
-                    <span className="text-gray-600">·</span>
+                    <span className="text-gray-500">·</span>
                     <Link
                       href="/case-studies/mana-tours"
-                      className="text-cyan-400 hover:text-cyan-300 transition-colors font-medium hover:underline underline-offset-2"
+                      className="text-cyan-300 hover:text-cyan-200 transition-colors font-medium hover:underline underline-offset-2"
                     >
                       MANA Tours &amp; Travels
                     </Link>
-                    <span className="text-gray-600 hidden sm:inline">·</span>
-                    <span className="text-gray-400 hidden sm:inline">Kadapa HQ &amp; Global Delivery</span>
                   </div>
                 </div>
               </div>
@@ -385,16 +381,16 @@ export default function HeroSlider() {
           <button
             onClick={prevSlide}
             aria-label="Previous slide"
-            className="p-2.5 sm:p-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 backdrop-blur-md shadow-lg hover:border-white/30 transition-all active:scale-95 cursor-pointer"
+            className="p-2.5 sm:p-3 rounded-xl bg-[#040a18]/60 hover:bg-[#040a18]/85 text-white border border-white/25 backdrop-blur-md shadow-lg hover:border-white/40 transition-all active:scale-95 cursor-pointer"
           >
-            <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5 text-gray-200" />
+            <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
           </button>
           <button
             onClick={nextSlide}
             aria-label="Next slide"
-            className="p-2.5 sm:p-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 backdrop-blur-md shadow-lg hover:border-white/30 transition-all active:scale-95 cursor-pointer"
+            className="p-2.5 sm:p-3 rounded-xl bg-[#040a18]/60 hover:bg-[#040a18]/85 text-white border border-white/25 backdrop-blur-md shadow-lg hover:border-white/40 transition-all active:scale-95 cursor-pointer"
           >
-            <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5 text-gray-200" />
+            <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
           </button>
         </div>
 
@@ -403,7 +399,7 @@ export default function HeroSlider() {
         {/* ======================================================== */}
         <div className="absolute bottom-4 sm:bottom-6 inset-x-0 z-30 max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
           {/* Desktop & Tablet: Segmented Interactive Tabs */}
-          <div className="hidden md:grid grid-cols-4 gap-3 border-t border-white/10 pt-3">
+          <div className="hidden md:grid grid-cols-4 gap-3 border-t border-white/15 pt-3">
             {slides.map((slide, idx) => {
               const isSelected = idx === activeIndex;
               return (
@@ -411,12 +407,12 @@ export default function HeroSlider() {
                   key={slide.id}
                   onClick={() => goToSlide(idx)}
                   className={`text-left group relative py-2 transition-all cursor-pointer ${
-                    isSelected ? "opacity-100" : "opacity-50 hover:opacity-80"
+                    isSelected ? "opacity-100" : "opacity-65 hover:opacity-95"
                   }`}
                   aria-label={`Go to slide ${idx + 1}: ${slide.tabLabel}`}
                 >
                   {/* Active Progress Bar */}
-                  <div className="absolute -top-3 left-0 right-0 h-0.5 bg-white/15 overflow-hidden rounded-full">
+                  <div className="absolute -top-3 left-0 right-0 h-0.5 bg-white/20 overflow-hidden rounded-full">
                     <div
                       className={`h-full bg-gradient-to-r from-blue-500 to-cyan-400 transition-all duration-75 ${
                         isSelected ? "w-full" : "w-0"
@@ -427,13 +423,13 @@ export default function HeroSlider() {
                     />
                   </div>
 
-                  <div className="flex items-center gap-2">
-                    <span className="font-mono text-xs font-bold text-cyan-400">
+                  <div className="flex items-center gap-2 drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">
+                    <span className="font-mono text-xs font-bold text-cyan-300">
                       {slide.number}
                     </span>
                     <span
                       className={`text-xs font-semibold transition-colors ${
-                        isSelected ? "text-white" : "text-gray-400 group-hover:text-gray-300"
+                        isSelected ? "text-white" : "text-gray-200 group-hover:text-white"
                       }`}
                     >
                       {slide.tabLabel}

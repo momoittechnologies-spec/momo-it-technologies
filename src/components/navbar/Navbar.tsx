@@ -102,7 +102,7 @@ export default function Navbar() {
           isDarkTheme
             ? isScrolled
               ? "bg-[#040a18]/95 backdrop-blur-xl shadow-lg border-b border-white/[0.08] py-2.5"
-              : "bg-[#040a18]/85 backdrop-blur-lg border-b border-white/[0.06] py-3.5"
+              : "bg-[#040a18]/45 backdrop-blur-md border-b border-white/[0.08] py-3.5"
             : isScrolled
               ? "bg-white/95 backdrop-blur-xl shadow-sm border-b border-gray-200/80 py-2.5"
               : "bg-white/90 backdrop-blur-lg border-b border-gray-200/50 py-3.5"
