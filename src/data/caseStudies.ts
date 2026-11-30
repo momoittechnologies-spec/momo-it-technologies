@@ -99,4 +99,45 @@ export const caseStudiesData: CaseStudy[] = [
       "Instant WhatsApp Driver & Fare Confirmation",
     ],
   },
+  {
+    id: "reviewsmart-ai",
+    slug: "reviewsmart-ai",
+    title: "ReviewSmart AI — Intelligent Reputation & Review Acceleration Platform",
+    subtitle: "MOMO IT Technologies' in-house AI SaaS platform automating Google review collection, QR smart funnels, and customer feedback intelligence.",
+    client: "ReviewSmart AI (Proprietary In-House SaaS)",
+    category: "AI SaaS & Commercial Reputation Tech",
+    industry: "Retail, Healthcare, Hospitality & Commercial Services",
+    url: "https://www.reviewsmart.online",
+    rating: "Live SaaS Product",
+    ratingSource: "Active Production Deployment",
+    description:
+      "ReviewSmart AI (www.reviewsmart.online) is MOMO IT TECHNOLOGIES' proprietary AI SaaS product engineered to solve Google Business reputation growth for local enterprises. The platform automatically converts in-store customers into verified 5-star Google reviews through contactless smart QR codes, AI-assisted sentiment routing, automated WhatsApp review requests, and zero-login review drafting.",
+    challenge:
+      "Local businesses—including clinics, diagnostic labs, restaurants, retail stores, and service companies—often deliver exceptional services but struggle to accumulate legitimate 5-star Google reviews. Dissatisfied customers are vocal online, while 90% of happy customers never leave a review because the process feels tedious.",
+    solution:
+      "We engineered an autonomous, high-converting review funnel engine featuring dynamic tabletop QR standees, AI review prompts, instant sentiment pre-screening (routing positive feedback directly to Google Business Profile while redirecting private feedback to management), and automated follow-up WhatsApp notifications.",
+    results: [
+      "300%+ increase in monthly verified Google Business 5-star reviews for enrolled merchants",
+      "Instant sentiment routing protecting brand reputation and resolving private complaints",
+      "Zero-friction contactless QR funnel requiring no app download or account creation",
+      "AI-generated customized review starters reducing customer effort to under 15 seconds",
+      "Commercial deployments active across retail, medical clinics, and service providers",
+    ],
+    techStack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Google Gemini API", "Supabase", "WhatsApp Business API"],
+    highlights: [
+      { label: "Product Type", value: "Proprietary In-House AI SaaS" },
+      { label: "Deployment", value: "Live at reviewsmart.online" },
+      { label: "Funnel Conversion", value: "Sub-15s Review Submission" },
+      { label: "Sentiment Engine", value: "Automated AI Routing" },
+    ],
+    features: [
+      "Contactless Smart QR Code Merchant Standees & Stickers",
+      "Intelligent Sentiment Pre-Screening & Google Business Routing",
+      "One-Click WhatsApp Review Collection & Automated Reminders",
+      "AI-Assisted Customer Review Starters & Keywords Suggestions",
+      "Private Negative Feedback Interception & Manager Alerts",
+      "Merchant Performance Analytics & Rating Velocity Dashboard",
+      "Multi-Location & Franchise Hierarchy Management",
+    ],
+  },
 ];

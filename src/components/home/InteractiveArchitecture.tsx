@@ -81,7 +81,7 @@ const architectureNodes: ArchNode[] = [
     category: "Layer 04 · Data Integrity",
     icon: Database,
     tech: "PostgreSQL ACID & Supabase Edge",
-    metric: "99.98% High Availability",
+    metric: "High-Resilience Edge Availability",
     status: "WAL Replicated",
     description: "Enterprise relational database with point-in-time recovery, connection pooling, and pgvector embeddings.",
     details: [
@@ -238,7 +238,7 @@ export default function InteractiveArchitecture() {
               <div className="space-y-3 text-gray-300 text-[11px]">
                 <div className="flex justify-between items-center">
                   <span className="text-gray-400">Target SLA:</span>
-                  <span className="text-emerald-400 font-bold">99.98% High Availability</span>
+                  <span className="text-emerald-400 font-bold">High-Resilience Edge Availability</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-gray-400">Latency Threshold:</span>

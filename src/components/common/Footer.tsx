@@ -55,7 +55,7 @@ export default function Footer() {
               </Link>
               <span className="inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full bg-navy-900 text-cyan-300 border border-cyan-500/40 font-mono text-[11px]">
                 <ShieldCheck className="w-3.5 h-3.5 text-cyan-400" />
-                SLA 99.98% · 100% Client IP
+                Senior Engineering Pods · 100% Code Ownership
               </span>
             </div>
 

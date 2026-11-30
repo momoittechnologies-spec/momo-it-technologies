@@ -219,6 +219,58 @@ export default function AiAutomationPage() {
           </div>
         </div>
 
+        {/* Featured In-House AI SaaS: ReviewSmart AI */}
+        <div className="mb-20 bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 rounded-3xl p-8 sm:p-12 text-white border border-purple-500/30 shadow-2xl relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+            <div className="max-w-2xl">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-300 text-xs font-mono font-bold uppercase mb-4">
+                <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
+                Live In-House AI SaaS Spotlight
+              </div>
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+                ReviewSmart AI — Intelligent Reputation Platform
+              </h2>
+              <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                Engineered from the ground up by MOMO IT TECHNOLOGIES, <strong>ReviewSmart AI</strong> combines physical contactless QR standees, automated WhatsApp review pipelines, and sentiment routing to accelerate 5-star Google Business ratings while triaging negative feedback privately.
+              </p>
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs font-mono text-slate-300">
+                <div className="p-3 rounded-xl bg-white/5 border border-white/10">
+                  <div className="text-cyan-400 font-bold">&lt; 15s Funnel</div>
+                  <div className="text-[11px] text-slate-400">Zero App Install</div>
+                </div>
+                <div className="p-3 rounded-xl bg-white/5 border border-white/10">
+                  <div className="text-emerald-400 font-bold">300%+ Lift</div>
+                  <div className="text-[11px] text-slate-400">Verified Google 5★</div>
+                </div>
+                <div className="p-3 rounded-xl bg-white/5 border border-white/10">
+                  <div className="text-purple-400 font-bold">Smart Triage</div>
+                  <div className="text-[11px] text-slate-400">AI Sentiment Guard</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-3 shrink-0 w-full lg:w-auto">
+              <Link
+                href="/case-studies/reviewsmart-ai"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-sm shadow-lg shadow-brand-600/30 transition-all text-center"
+              >
+                <span>Read Full Case Study</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <a
+                href="https://www.reviewsmart.online"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/15 transition-all text-center"
+              >
+                <span>Visit reviewsmart.online</span>
+                <span className="text-xs">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
         {/* FAQs */}
         <div className="mb-20 max-w-3xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-navy-950 text-center tracking-tight mb-8">

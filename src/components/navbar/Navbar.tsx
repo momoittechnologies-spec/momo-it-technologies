@@ -450,7 +450,22 @@ export default function Navbar() {
                 </Link>
 
                 {workDropdownOpen && (
-                  <div className="absolute top-full left-0 w-84 bg-white rounded-2xl shadow-2xl border border-gray-100 p-3 space-y-1 transition-all duration-200 animate-in fade-in slide-in-from-top-2">
+                  <div className="absolute top-full left-0 w-88 bg-white rounded-2xl shadow-2xl border border-gray-100 p-3 space-y-1 transition-all duration-200 animate-in fade-in slide-in-from-top-2">
+                    <Link
+                      href="/case-studies/reviewsmart-ai"
+                      className="p-3 rounded-xl hover:bg-cyan-50/60 transition-colors block group border border-transparent hover:border-cyan-100"
+                    >
+                      <div className="text-xs font-bold text-navy-950 group-hover:text-cyan-700 flex items-center justify-between">
+                        <span>ReviewSmart AI</span>
+                        <span className="text-[10px] text-cyan-700 bg-cyan-100/70 font-semibold px-2 py-0.5 rounded-full font-mono">
+                          In-House SaaS
+                        </span>
+                      </div>
+                      <span className="text-[11px] text-gray-500 mt-0.5 block">
+                        Intelligent Google review acceleration &amp; smart QR funnels.
+                      </span>
+                    </Link>
+
                     <Link
                       href="/case-studies/as-refrigerations"
                       className="p-3 rounded-xl hover:bg-electric-50/60 transition-colors block group"
@@ -610,9 +625,17 @@ export default function Navbar() {
                 </Link>
                 <Link
                   href="/case-studies"
-                  className="px-3 py-2 rounded-lg text-sm font-semibold text-gray-800 hover:bg-gray-50"
+                  className="px-3 py-2 rounded-lg text-sm font-semibold text-gray-800 hover:bg-gray-50 flex items-center justify-between"
                 >
-                  Our Work (Case Studies)
+                  <span>Our Work (Case Studies)</span>
+                  <span className="text-[10px] bg-gray-100 text-gray-700 px-2 py-0.5 rounded font-mono">3 Systems</span>
+                </Link>
+                <Link
+                  href="/case-studies/reviewsmart-ai"
+                  className="px-3 py-2 rounded-lg text-sm font-semibold text-cyan-800 bg-cyan-50/70 hover:bg-cyan-100/70 flex items-center justify-between border border-cyan-200/50"
+                >
+                  <span>⚡ ReviewSmart AI (SaaS)</span>
+                  <span className="text-[10px] bg-cyan-600 text-white font-bold px-2 py-0.5 rounded font-mono">In-House</span>
                 </Link>
                 <Link
                   href="/academy"

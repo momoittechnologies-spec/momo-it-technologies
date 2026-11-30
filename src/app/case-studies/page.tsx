@@ -20,19 +20,35 @@ import {
 export const metadata: Metadata = {
   title: "Client Case Studies & Live Deployments | MOMO IT Technologies",
   description:
-    "Explore real-world software engineering case studies from MOMO IT Technologies: multi-city appliance service platforms and fleet booking automation built for real clients.",
+    "Explore real-world software engineering case studies from MOMO IT Technologies: ReviewSmart AI in-house SaaS platform, AS REFRIGERATIONS multi-city appliance service platform, and MANA Tours fleet booking automation.",
   alternates: {
     canonical: "https://www.momoittechnologies.com/case-studies",
   },
   openGraph: {
     title: "Client Case Studies & Live Deployments | MOMO IT Technologies",
     description:
-      "Real-world enterprise systems engineered by MOMO IT Technologies in Kadapa, AP. Featuring AS REFRIGERATIONS and MANA Tours & Travels.",
+      "Real-world enterprise systems engineered by MOMO IT Technologies in Kadapa, AP. Featuring ReviewSmart AI, AS REFRIGERATIONS, and MANA Tours & Travels.",
     url: "https://www.momoittechnologies.com/case-studies",
   },
 };
 
 const caseStudies = [
+  {
+    slug: "reviewsmart-ai",
+    client: "ReviewSmart AI (Proprietary SaaS)",
+    category: "AI SaaS & Reputation Tech",
+    tagline: "Contactless QR standees, AI sentiment triage, WhatsApp review automation, and instant 5-star Google review acceleration.",
+    location: "Global & Pan-India Commercial SaaS",
+    status: "Active SaaS Deployment",
+    impact: [
+      "Sub-15 second contactless QR review submission requiring zero app install or login",
+      "Automated sentiment triage routing 4-5★ directly to Google and complaints to private triage",
+      "Automated WhatsApp review follow-ups converting 3x more satisfied in-store customers",
+      "Gemini AI review generation assistance prompting relevant keyword-rich customer feedback",
+    ],
+    techStack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "Gemini AI", "Supabase", "WhatsApp Business API"],
+    href: "/case-studies/reviewsmart-ai",
+  },
   {
     slug: "as-refrigerations",
     client: "AS REFRIGERATIONS",
@@ -170,7 +186,67 @@ export default function CaseStudiesIndexPage() {
 
                 {/* Visual Interface Preview */}
                 <div className="lg:col-span-7">
-                  {cs.slug === "as-refrigerations" ? (
+                  {cs.slug === "reviewsmart-ai" ? (
+                    <div className="bg-slate-950 rounded-2xl p-5 text-white border border-cyan-800/60 shadow-xl relative overflow-hidden">
+                      <div className="absolute top-0 right-0 w-48 h-48 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none" />
+                      <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-800 text-xs">
+                        <div className="flex items-center gap-2">
+                          <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
+                          <span className="font-mono text-cyan-300 font-bold">ReviewSmart AI Engine</span>
+                          <span className="text-[10px] bg-cyan-900/60 text-cyan-300 px-2 py-0.5 rounded-full border border-cyan-700/50">
+                            SaaS Telemetry
+                          </span>
+                        </div>
+                        <a
+                          href="https://www.reviewsmart.online"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-cyan-400 hover:text-cyan-300 flex items-center gap-1 font-mono hover:underline"
+                        >
+                          <span>reviewsmart.online</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      </div>
+
+                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs mb-4">
+                        <div className="p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+                          <div className="text-[10px] text-cyan-400 font-mono uppercase font-bold">Submission</div>
+                          <div className="text-sm font-bold text-white mt-0.5">&lt; 15s</div>
+                          <div className="text-[10px] text-slate-400 mt-0.5">Zero friction</div>
+                        </div>
+                        <div className="p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+                          <div className="text-[10px] text-emerald-400 font-mono uppercase font-bold">Review Lift</div>
+                          <div className="text-sm font-bold text-white mt-0.5">300%+</div>
+                          <div className="text-[10px] text-slate-400 mt-0.5">Google 5★</div>
+                        </div>
+                        <div className="p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+                          <div className="text-[10px] text-purple-400 font-mono uppercase font-bold">AI Triage</div>
+                          <div className="text-sm font-bold text-white mt-0.5">Sentiment</div>
+                          <div className="text-[10px] text-slate-400 mt-0.5">Auto routing</div>
+                        </div>
+                        <div className="p-3 rounded-xl bg-slate-900/90 border border-slate-800">
+                          <div className="text-[10px] text-amber-400 font-mono uppercase font-bold">Delivery</div>
+                          <div className="text-sm font-bold text-white mt-0.5">QR Standees</div>
+                          <div className="text-[10px] text-slate-400 mt-0.5">Physical kits</div>
+                        </div>
+                      </div>
+
+                      <div className="p-3 rounded-xl bg-gradient-to-r from-cyan-950/60 to-slate-900 border border-cyan-800/40 text-xs flex items-center justify-between">
+                        <span className="text-slate-300">
+                          Proprietary in-house SaaS built &amp; maintained by MOMO IT Technologies
+                        </span>
+                        <a
+                          href="https://www.reviewsmart.online"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cyan-400 hover:text-white font-bold flex items-center gap-1 shrink-0 ml-3"
+                        >
+                          <span>Explore SaaS</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      </div>
+                    </div>
+                  ) : cs.slug === "as-refrigerations" ? (
                     <div className="bg-slate-900 rounded-2xl p-2 shadow-lg border border-slate-800">
                       <div className="flex items-center justify-between px-3 py-1.5 bg-slate-800/80 rounded-t-xl text-[11px] font-mono text-gray-400">
                         <span className="text-gray-300 font-sans text-xs">Live System Interface · asrefrigerations.com</span>

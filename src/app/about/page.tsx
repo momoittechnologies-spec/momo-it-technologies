@@ -21,6 +21,7 @@ import {
   GraduationCap,
   BadgeCheck,
   Cpu,
+  Mail,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -398,7 +399,7 @@ export default function AboutPage() {
               </div>
               <div className="p-3.5 rounded-xl bg-white/5 border border-white/10">
                 <div className="text-gray-400">Production Reliability SLA</div>
-                <div className="text-sm font-bold text-emerald-400 mt-1">99.98% High Availability</div>
+                <div className="text-sm font-bold text-emerald-400 mt-1">Fault-Tolerant High Availability</div>
               </div>
               <div className="p-3.5 rounded-xl bg-white/5 border border-white/10">
                 <div className="text-gray-400">Registered Facility</div>
@@ -441,12 +442,12 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row md:flex-col gap-3 shrink-0">
+              <div className="flex flex-col sm:flex-row md:flex-col gap-2.5 shrink-0">
                 <a
                   href="https://www.linkedin.com/jobs/view/4470198185/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white font-bold text-xs shadow-sm transition-all"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white font-bold text-xs shadow-sm transition-all"
                 >
                   <span>Apply on LinkedIn</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -455,9 +456,16 @@ export default function AboutPage() {
                   href="https://wa.me/918639831132?text=Hello%20MOMO%20IT%20Technologies%2C%20I%20am%20interested%20in%20applying%20for%20the%20Marketing%20%26%20Business%20Development%20role%20in%20Kadapa."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-gray-50 text-navy-950 border border-gray-200 font-bold text-xs transition-all"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-white hover:bg-gray-50 text-navy-950 border border-gray-200 font-bold text-xs transition-all"
                 >
                   <span>Apply via WhatsApp</span>
+                </a>
+                <a
+                  href="mailto:info@momoittechnologies.com?subject=Application%20for%20Marketing%20Executive%20-%20Kadapa"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs transition-all"
+                >
+                  <Mail className="w-3.5 h-3.5 text-brand-600" />
+                  <span>Email: info@momoittechnologies.com</span>
                 </a>
               </div>
             </div>

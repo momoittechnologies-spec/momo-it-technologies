@@ -15,7 +15,7 @@ export const homeFaqs = [
   },
   {
     q: "What is your primary technology stack and why modern stacks?",
-    a: "We engineer using modern, enterprise-grade stacks: Next.js 15, React 19, and TypeScript on the frontend; Java 21, Spring Boot 3, and Python FastAPI on the backend; and PostgreSQL, Supabase, and Redis for storage. We avoid outdated PHP or monolithic CMS architectures because modern stacks deliver sub-second edge speeds, 99.98% uptime, and long-term maintainability.",
+    a: "We engineer using modern, enterprise-grade stacks: Next.js 15, React 19, and TypeScript on the frontend; Java 21, Spring Boot 3, and Python FastAPI on the backend; and PostgreSQL, Supabase, and Redis for storage. We avoid outdated PHP or monolithic CMS architectures because modern stacks deliver sub-second edge speeds, fault-tolerant high availability, and long-term maintainability.",
   },
   {
     q: "How does your QA automation prevent production regressions?",

@@ -290,6 +290,44 @@ export default function AiDevelopmentKadapaPage() {
             </div>
           </div>
 
+          {/* Section: Live AI SaaS Spotlight */}
+          <div className="mb-14 bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 rounded-3xl p-8 sm:p-10 text-white border border-purple-500/30 shadow-xl relative overflow-hidden">
+            <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+              <div className="max-w-2xl">
+                <span className="text-xs font-bold font-mono uppercase tracking-wider text-cyan-400 bg-cyan-950/80 px-3 py-1 rounded-full border border-cyan-700/50">
+                  Kadapa-Engineered Commercial AI SaaS
+                </span>
+                <h3 className="text-2xl sm:text-3xl font-extrabold text-white mt-3 mb-2">
+                  ReviewSmart AI — Live Reputation Automation
+                </h3>
+                <p className="text-sm text-slate-300 leading-relaxed mb-4">
+                  Built by MOMO IT TECHNOLOGIES right here in Kadapa, <strong>ReviewSmart AI</strong> (www.reviewsmart.online) empowers healthcare clinics, restaurants, and retail merchants to automate 5-star Google reviews via contactless smart QR standees and AI sentiment routing.
+                </p>
+                <div className="flex flex-wrap gap-4 text-xs font-mono text-cyan-300">
+                  <span>⚡ &lt;15s Review Funnel</span>
+                  <span>⚡ 300%+ Review Growth</span>
+                  <span>⚡ Automated AI Sentiment Triage</span>
+                </div>
+              </div>
+              <div className="flex flex-col gap-2.5 shrink-0 w-full md:w-auto">
+                <Link
+                  href="/case-studies/reviewsmart-ai"
+                  className="px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-bold text-center shadow-lg transition-all"
+                >
+                  View AI Case Study →
+                </Link>
+                <a
+                  href="https://www.reviewsmart.online"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold text-center border border-white/10 transition-all"
+                >
+                  Visit reviewsmart.online ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
           {/* Section: FAQs */}
           <div className="bg-white rounded-3xl p-8 sm:p-12 border border-gray-200/80 shadow-card mb-14">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-navy-950 tracking-tight mb-2">
