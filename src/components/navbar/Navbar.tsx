@@ -139,10 +139,10 @@ export default function Navbar() {
             </Link>
 
             {/* Desktop Navigation */}
-            <nav className="hidden lg:flex items-center gap-1 xl:gap-2 text-sm font-medium">
+            <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1.5 2xl:gap-2 text-xs xl:text-sm font-medium">
               <Link
                 href="/"
-                className={`px-3 py-2 rounded-lg transition-colors ${
+                className={`px-2.5 xl:px-3 py-2 rounded-lg whitespace-nowrap transition-colors ${
                   pathname === "/"
                     ? isDarkTheme
                       ? "text-cyan-400 bg-white/10 font-semibold"
@@ -162,7 +162,7 @@ export default function Navbar() {
                 onMouseLeave={handleSolutionsLeave}
               >
                 <button
-                  className={`flex items-center gap-1 px-3 py-2 rounded-lg transition-colors cursor-pointer ${
+                  className={`flex items-center gap-1 px-2.5 xl:px-3 py-2 rounded-lg whitespace-nowrap transition-colors cursor-pointer ${
                     pathname.startsWith("/services")
                       ? isDarkTheme
                         ? "text-cyan-400 bg-white/10 font-semibold"
@@ -556,10 +556,10 @@ export default function Navbar() {
             </nav>
 
             {/* Right Action Buttons */}
-            <div className="hidden lg:flex items-center gap-2.5">
+            <div className="hidden lg:flex items-center gap-2 xl:gap-2.5 shrink-0">
               <a
                 href="tel:+918639831132"
-                className={`hidden xl:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                className={`hidden 2xl:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold whitespace-nowrap shrink-0 transition-all ${
                   isDarkTheme
                     ? "text-gray-200 hover:text-white bg-white/5 border border-white/10 hover:border-white/25 hover:bg-white/10"
                     : "text-navy-950 hover:text-electric-700 bg-gray-50/90 border border-gray-200/80 hover:border-electric-300 hover:bg-white"
@@ -567,12 +567,12 @@ export default function Navbar() {
                 title="Direct Phone Line Kadapa"
               >
                 <PhoneCall className="w-3.5 h-3.5 text-electric-500" />
-                <span>086398 31132</span>
+                <span>+91 86398 31132</span>
               </a>
 
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow-md shadow-blue-600/25 hover:shadow-lg transition-all cursor-pointer"
+                className="inline-flex items-center justify-center gap-1.5 xl:gap-2 px-4 xl:px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow-md shadow-blue-600/25 hover:shadow-lg transition-all cursor-pointer whitespace-nowrap shrink-0"
               >
                 <span>Get a Project Quote</span>
                 <ArrowRight className="w-3.5 h-3.5" />

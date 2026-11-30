@@ -192,28 +192,24 @@ export default function FlagshipShowcase() {
                   {asRef.description}
                 </p>
 
-                {/* Real Live Screenshot Preview */}
-                <div className="mb-5 overflow-hidden rounded-xl border border-gray-200 bg-slate-950 max-h-48 group-hover:border-cyan-400/50 transition-colors shadow-sm">
-                  <div className="flex items-center justify-between px-3 py-1 bg-slate-900 border-b border-slate-800 text-[10px] font-mono text-gray-400">
-                    <span className="text-gray-300">asrefrigerations.com</span>
-                    <span className="text-emerald-400">Kadapa &amp; Bangalore East</span>
-                  </div>
-                  <img
-                    src="/clients/as-refrigerations/as-refrigerations-hero-desktop.png"
-                    alt="AS REFRIGERATIONS Platform Interface"
-                    className="w-full h-auto object-cover object-top hover:scale-[1.02] transition-transform duration-300"
-                    loading="lazy"
-                  />
-                </div>
-
                 {/* 3D Simulated Interactive Preview Strip */}
                 <div className="mb-6 p-4 rounded-2xl bg-navy-950 text-white font-mono text-xs border border-white/10 shadow-inner">
                   <div className="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-[11px] text-gray-400">
                     <span className="text-cyan-400 font-bold">⚡ NPCI UPI &amp; FIELD ENGINE</span>
                     <span className="text-emerald-400 font-bold">0% Payment Gateway Fee</span>
                   </div>
+                  <div className="grid grid-cols-2 gap-2 text-[11px] mb-2.5">
+                    <div className="p-2 rounded-lg bg-white/5 border border-white/5">
+                      <div className="text-[10px] text-gray-400">Dual Hub Routing</div>
+                      <div className="font-bold text-white text-xs mt-0.5">Kadapa ↔ Bangalore</div>
+                    </div>
+                    <div className="p-2 rounded-lg bg-white/5 border border-white/5">
+                      <div className="text-[10px] text-gray-400">Dynamic Payment</div>
+                      <div className="font-bold text-emerald-400 text-xs mt-0.5">₹0 Commission UPI QR</div>
+                    </div>
+                  </div>
                   <div className="space-y-1.5 text-[11px]">
-                    <div className="text-emerald-400">✓ Dynamic UPI QR: Instant Bank-to-Bank Settlement</div>
+                    <div className="text-emerald-400">✓ Dynamic UPI QR: Direct Bank-to-Bank Settlement</div>
                     <div className="text-cyan-300">✓ Multi-City Hubs: Kadapa (19 Wards) + Bangalore (25 Localities)</div>
                     <div className="text-gray-300">✓ Sameer Priority 1 Auto Dispatch &amp; ReviewSmart AI Funnel</div>
                   </div>

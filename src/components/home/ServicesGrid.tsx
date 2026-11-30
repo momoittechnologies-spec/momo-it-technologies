@@ -106,7 +106,7 @@ const pillars = [
       "SEO Technical Architecture & 95+ Core Web Vitals",
     ],
     tech: ["Docker", "Vercel Edge", "AWS", "Next.js", "Redis", "ESC/POS"],
-    primaryLink: "/services/cloud-devops",
+    primaryLink: "/architecture",
     secondaryLink: "/services/ecommerce-development",
     secondaryLabel: "E-Commerce Platforms",
   },

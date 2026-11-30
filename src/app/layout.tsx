@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.momoittechnologies.com"),
   title: {
     default: "MOMO IT Technologies | IT Company & Software Development in Kadapa",
-    template: "%s | MOMO IT Technologies",
+    template: "%s",
   },
   description:
     "MOMO IT Technologies is a premier software company in Kadapa offering custom web & SaaS development, mobile apps, enterprise ERPs, QA automation, and specialized tech talent development.",

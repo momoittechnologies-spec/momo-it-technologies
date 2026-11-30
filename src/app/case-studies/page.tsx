@@ -247,18 +247,28 @@ export default function CaseStudiesIndexPage() {
                       </div>
                     </div>
                   ) : cs.slug === "as-refrigerations" ? (
-                    <div className="bg-slate-900 rounded-2xl p-2 shadow-lg border border-slate-800">
-                      <div className="flex items-center justify-between px-3 py-1.5 bg-slate-800/80 rounded-t-xl text-[11px] font-mono text-gray-400">
-                        <span className="text-gray-300 font-sans text-xs">Live System Interface · asrefrigerations.com</span>
-                        <span className="text-emerald-400">0% Gateway Commission</span>
+                    <div className="bg-slate-900 rounded-2xl p-4 text-white border border-slate-800 shadow-lg">
+                      <div className="flex items-center justify-between pb-2 mb-3 border-b border-slate-800 text-xs">
+                        <span className="font-mono text-cyan-300 font-bold">Doorstep Service &amp; Field Ops Matrix</span>
+                        <span className="text-emerald-400 font-mono text-[11px]">0% Fee Dynamic UPI</span>
                       </div>
-                      <div className="overflow-hidden rounded-b-xl bg-slate-950 max-h-56">
-                        <img
-                          src="/clients/as-refrigerations/as-refrigerations-hero-desktop.png"
-                          alt="AS REFRIGERATIONS Platform"
-                          className="w-full h-auto object-cover object-top hover:scale-[1.01] transition-transform duration-300"
-                          loading="lazy"
-                        />
+                      <div className="grid grid-cols-2 gap-2 text-xs">
+                        <div className="p-2.5 rounded-xl bg-slate-800/70 border border-slate-700/60">
+                          <div className="text-[10px] text-gray-400 font-mono">Kadapa Flagship HQ</div>
+                          <div className="text-sm font-bold text-white mt-0.5">19 Municipal Wards</div>
+                        </div>
+                        <div className="p-2.5 rounded-xl bg-slate-800/70 border border-slate-700/60">
+                          <div className="text-[10px] text-gray-400 font-mono">Bangalore East Hub</div>
+                          <div className="text-sm font-bold text-white mt-0.5">25 Field Localities</div>
+                        </div>
+                        <div className="p-2.5 rounded-xl bg-slate-800/70 border border-slate-700/60">
+                          <div className="text-[10px] text-gray-400 font-mono">Payment Engine</div>
+                          <div className="text-sm font-bold text-emerald-400 mt-0.5">NPCI Dynamic UPI QR</div>
+                        </div>
+                        <div className="p-2.5 rounded-xl bg-slate-800/70 border border-slate-700/60">
+                          <div className="text-[10px] text-gray-400 font-mono">Dispatch Logic</div>
+                          <div className="text-sm font-bold text-cyan-300 mt-0.5">Priority 1 Auto Routing</div>
+                        </div>
                       </div>
                     </div>
                   ) : (
