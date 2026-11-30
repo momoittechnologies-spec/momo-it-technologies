@@ -858,7 +858,7 @@ export default function SeoDashboardPage() {
                     <button
                       onClick={() =>
                         handleCopy(
-                          `MOMO IT TECHNOLOGIES\n4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh — 516003, India\nPhone: +91 86398 31132\nEmail: momoit.technologies@gmail.com\nWebsite: https://www.momoittechnologies.com`,
+                          `MOMO IT TECHNOLOGIES\n4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh — 516003, India\nPhone: +91 86398 31132\nEmail: info@momoittechnologies.com\nWebsite: https://www.momoittechnologies.com`,
                           "nap"
                         )
                       }
@@ -874,7 +874,7 @@ Address: 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh �
 Landmark: Chowdeswari Temple Lane
 Established: June 2025
 Phone: +91 86398 31132
-Email: momoit.technologies@gmail.com
+Email: info@momoittechnologies.com
 Website: https://www.momoittechnologies.com`}
                   </pre>
                 </div>

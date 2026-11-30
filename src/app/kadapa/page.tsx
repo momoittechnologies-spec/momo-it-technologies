@@ -120,7 +120,7 @@ const faqs = [
   },
   {
     q: "How can I schedule a consultation or visit the Kadapa campus?",
-    a: "You can call us directly at +91 86398 31132, message us on WhatsApp, or email momoit.technologies@gmail.com. We welcome scheduled visits Monday through Saturday between 9:00 AM and 7:00 PM.",
+    a: "You can call us directly at +91 86398 31132, message us on WhatsApp, or email info@momoittechnologies.com. We welcome scheduled visits Monday through Saturday between 9:00 AM and 7:00 PM.",
   },
 ];
 
@@ -134,7 +134,7 @@ export default function KadapaLocationPage() {
         name: "MOMO IT TECHNOLOGIES",
         url: "https://www.momoittechnologies.com/kadapa",
         telephone: "+91-86398-31132",
-        email: "momoit.technologies@gmail.com",
+        email: "info@momoittechnologies.com",
         image: "https://www.momoittechnologies.com/logo.svg",
         priceRange: "₹₹",
         address: {

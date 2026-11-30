@@ -241,7 +241,7 @@ export default function SocialMediaManagementKadapaPage() {
           name: "MOMO IT TECHNOLOGIES",
           url: "https://www.momoittechnologies.com",
           telephone: "+91-86398-31132",
-          email: "momoit.technologies@gmail.com",
+          email: "info@momoittechnologies.com",
           address: {
             "@type": "PostalAddress",
             streetAddress: "4/106, Chowdeswari Temple Lane, Krishnapuram",

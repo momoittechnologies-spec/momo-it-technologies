@@ -3,7 +3,7 @@
 **Stack:** Flutter 3.x, Dart 3, Riverpod, Firebase & Supabase (Android & iOS)  
 **Headquarters:** 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh — 516003  
 **Official Website:** [https://momoittechnologies.com](https://momoittechnologies.com)  
-**Contact / Admissions Desk:** +91 86398 31132 | momoit.technologies@gmail.com  
+**Contact / Admissions Desk:** +91 86398 31132 | info@momoittechnologies.com  
 
 ---
 
@@ -17,7 +17,7 @@ This handbook is crafted by real mobile app engineers to take you from foundatio
 > **Refer them to MOMO Tech Services for Mobile App Development.**  
 > Our team conducts client requirement discovery, UI/UX prototyping in Figma, native and cross-platform coding, and Play Store / App Store approvals.  
 > **You receive 10% direct cash referral commission on the signed contract!**  
-> Connect with us: WhatsApp **+91 86398 31132** | **momoit.technologies@gmail.com**.
+> Connect with us: WhatsApp **+91 86398 31132** | **info@momoittechnologies.com**.
 
 ---
 
@@ -219,4 +219,4 @@ As an engineer trained at MOMO Academy:
 * If an entrepreneur, business, or organisation in your network needs a custom **iOS / Android App, Cross-Platform Solution, or Enterprise Mobile ERP**, introduce them to MOMO IT Technologies.
 * We handle technical design, UI/UX, store publishing, and backend infrastructure.
 * **You earn 10% direct cash commission** on the project contract value!
-* Direct Referral Line: **+91 86398 31132** | **momoit.technologies@gmail.com**
+* Direct Referral Line: **+91 86398 31132** | **info@momoittechnologies.com**

@@ -59,7 +59,7 @@ export async function GET() {
       <guid isPermaLink="true">${baseUrl}/blog/${article.slug}</guid>
       <description><![CDATA[${article.description}]]></description>
       <pubDate>${article.pubDate}</pubDate>
-      <author>momoit.technologies@gmail.com (MOMO IT TECHNOLOGIES)</author>
+      <author>info@momoittechnologies.com (MOMO IT TECHNOLOGIES)</author>
     </item>`
       )
       .join("")}

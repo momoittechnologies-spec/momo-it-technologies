@@ -2,7 +2,7 @@
 **Author:** MOMO IT Technologies Engineering Team  
 **Headquarters:** 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh — 516003  
 **Official Website:** [https://momoittechnologies.com](https://momoittechnologies.com)  
-**Contact / Admissions Desk:** +91 86398 31132 | momoit.technologies@gmail.com  
+**Contact / Admissions Desk:** +91 86398 31132 | info@momoittechnologies.com  
 
 ---
 
@@ -244,4 +244,4 @@ As a student or graduate of MOMO Academy:
 * If you find a client who needs a custom **Web Application, SaaS Product, FoodTech PWA, or Flutter Mobile App**, introduce them to our leadership.
 * **MOMO IT Technologies** handles the proposal, architecture, coding, and deployment.
 * You receive **10% of the project contract value** as a direct referral partner!
-* Contact: **+91 86398 31132** | **momoit.technologies@gmail.com**
+* Contact: **+91 86398 31132** | **info@momoittechnologies.com**

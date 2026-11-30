@@ -455,7 +455,7 @@ export default function AcademyPage() {
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
-                href="mailto:momoit.technologies@gmail.com?subject=MOMO%20Client%20Referral%20Inquiry"
+                href="mailto:info@momoittechnologies.com?subject=MOMO%20Client%20Referral%20Inquiry"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs sm:text-sm border border-white/20 transition-all"
               >
                 <span>Email Referral Lead</span>

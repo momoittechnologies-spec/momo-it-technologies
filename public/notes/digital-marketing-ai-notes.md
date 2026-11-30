@@ -3,7 +3,7 @@
 **Focus:** Local SEO, Google Ads, Meta Ads (FB/IG), WhatsApp Funnels, Generative AI Marketing  
 **Headquarters:** 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh — 516003  
 **Official Website:** [https://momoittechnologies.com](https://momoittechnologies.com)  
-**Contact / Admissions Desk:** +91 86398 31132 | momoit.technologies@gmail.com  
+**Contact / Admissions Desk:** +91 86398 31132 | info@momoittechnologies.com  
 
 ---
 
@@ -17,7 +17,7 @@ This handbook is built to turn you into a complete full-funnel digital marketer 
 > **Introduce them to MOMO Tech Services for Digital Marketing & Custom Software Development!**  
 > We craft their complete digital growth strategy, run high-ROI campaigns, and build their custom web/mobile applications.  
 > **You earn 10% direct cash referral commission on all client retainers and project contracts!**  
-> Direct Referral Hotline: **+91 86398 31132** | **momoit.technologies@gmail.com**.
+> Direct Referral Hotline: **+91 86398 31132** | **info@momoittechnologies.com**.
 
 ---
 
@@ -142,4 +142,4 @@ As a digital marketing professional trained at MOMO Academy:
 * If a business or brand in your area needs **Full-Funnel Digital Marketing, Performance Ads, Local SEO Domination, or Custom Web/App Development**, introduce them to **MOMO IT Technologies**.
 * We handle strategy execution, client account management, and technical delivery.
 * **You receive 10% direct cash commission on all monthly retainer fees and service contracts!**
-* Direct Referral Line: **+91 86398 31132** | **momoit.technologies@gmail.com**
+* Direct Referral Line: **+91 86398 31132** | **info@momoittechnologies.com**

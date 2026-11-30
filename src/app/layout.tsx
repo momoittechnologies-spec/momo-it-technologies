@@ -100,7 +100,7 @@ export default function RootLayout({
           "Premier software company and technology partner based in Kadapa, Andhra Pradesh, engineering scalable Web & SaaS applications, Flutter mobile apps, enterprise ERPs, QA automation, and AI business solutions.",
         telephone: "+91-86398-31132",
         url: "https://www.momoittechnologies.com",
-        email: "momoit.technologies@gmail.com",
+        email: "info@momoittechnologies.com",
         logo: "https://www.momoittechnologies.com/logo.svg",
         image: "https://www.momoittechnologies.com/og-image.png",
         address: {

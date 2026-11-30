@@ -230,8 +230,8 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-electric-400 shrink-0" />
-                <a href="mailto:momoit.technologies@gmail.com" className="hover:text-white transition-colors">
-                  momoit.technologies@gmail.com
+                <a href="mailto:info@momoittechnologies.com" className="hover:text-white transition-colors">
+                  info@momoittechnologies.com
                 </a>
               </div>
               <div className="pt-1">

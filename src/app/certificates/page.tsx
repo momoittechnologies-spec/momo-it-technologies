@@ -208,7 +208,7 @@ export default function CertificatesPreviewPage() {
                 <div>4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa</div>
                 <div>Andhra Pradesh — 516003, India</div>
                 <div>Phone: +91 86398 31132</div>
-                <div>Email: momoit.technologies@gmail.com</div>
+                <div>Email: info@momoittechnologies.com</div>
               </div>
             </div>
 

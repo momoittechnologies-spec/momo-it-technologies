@@ -3,7 +3,7 @@
 **Focus:** Autonomous Agentic AI, LangGraph, CrewAI, Production RAG, Vector DBs, Enterprise Business Automation  
 **Headquarters:** 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh — 516003  
 **Official Website:** https://momoittechnologies.com  
-**Contact / Admissions Desk:** +91 86398 31132 | momoit.technologies@gmail.com  
+**Contact / Admissions Desk:** +91 86398 31132 | info@momoittechnologies.com  
 
 ---
 
@@ -17,7 +17,7 @@ At **MOMO IT Technologies**, we build and deploy enterprise-grade AI software fo
 > **Introduce them to MOMO IT Technologies for Custom AI Software & Enterprise Automation!**  
 > We architect autonomous agents, document extraction pipelines, and customer support bots.  
 > **You earn 10% direct cash referral commission on all client software retainers and project contracts!**  
-> Direct Referral Hotline: **+91 86398 31132** | **momoit.technologies@gmail.com**.
+> Direct Referral Hotline: **+91 86398 31132** | **info@momoittechnologies.com**.
 
 ---
 

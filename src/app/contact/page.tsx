@@ -36,7 +36,7 @@ export default function ContactPage() {
       window.open(whatsappUrl, "_blank");
     } else {
       const subject = `New Inquiry: ${formData.interest} - ${formData.name}`;
-      const mailtoUrl = `mailto:momoit.technologies@gmail.com?subject=${encodeURIComponent(
+      const mailtoUrl = `mailto:info@momoittechnologies.com?subject=${encodeURIComponent(
         subject
       )}&body=${encodeURIComponent(text)}`;
       window.location.href = mailtoUrl;
@@ -101,10 +101,10 @@ export default function ContactPage() {
                       Email Inquiries:
                     </span>
                     <a
-                      href="mailto:momoit.technologies@gmail.com"
+                      href="mailto:info@momoittechnologies.com"
                       className="hover:text-brand-300"
                     >
-                      momoit.technologies@gmail.com
+                      info@momoittechnologies.com
                     </a>
                   </div>
                 </div>
@@ -344,7 +344,7 @@ export default function ContactPage() {
                   <span>
                     {channel === "whatsapp"
                       ? "Inquiry transferred to our Kadapa WhatsApp desk! We will connect with you shortly."
-                      : "Opening your email app to send directly to momoit.technologies@gmail.com. We respond within 2-4 hours!"}
+                      : "Opening your email app to send directly to info@momoittechnologies.com. We respond within 2-4 hours!"}
                   </span>
                 </div>
               )}

@@ -3,7 +3,7 @@
 **Stack:** Java 21 LTS, Spring Boot 3, PostgreSQL, React 19 & Next.js 15  
 **Headquarters:** 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh — 516003  
 **Official Website:** [https://momoittechnologies.com](https://momoittechnologies.com)  
-**Contact / Admissions Desk:** +91 86398 31132 | momoit.technologies@gmail.com  
+**Contact / Admissions Desk:** +91 86398 31132 | info@momoittechnologies.com  
 
 ---
 
@@ -16,7 +16,7 @@ This handbook is designed with one mission: **to transform you into a full-stack
 > As a student or alumnus of MOMO Academy, you are our trusted brand ambassador!  
 > **Know a local business owner, startup founder, school, hospital, or enterprise needing custom software, a SaaS portal, web development, or cloud migration?**  
 > Connect them with **MOMO Tech Services**. Our senior engineering team manages client pitching, requirement scoping, architecture, coding, and production deployment.  
-> **You receive up to 10% cash commission** on the entire project contract value! Simply email **momoit.technologies@gmail.com** or WhatsApp **+91 86398 31132** with the client lead.
+> **You receive up to 10% cash commission** on the entire project contract value! Simply email **info@momoittechnologies.com** or WhatsApp **+91 86398 31132** with the client lead.
 
 ---
 
@@ -281,4 +281,4 @@ As an engineer trained at MOMO Academy:
 * If you come across a company, client, or entrepreneur looking for enterprise-grade **SaaS Product Development, Microservices Architecture, Cloud Solutions, or ERP Software**, refer them to **MOMO IT Technologies**.
 * **You receive 10% direct cash commission** upon contract signing.
 * You get the opportunity to participate as an intern or junior engineer on the delivery team!
-* Direct Referral Line: **+91 86398 31132** | **momoit.technologies@gmail.com**
+* Direct Referral Line: **+91 86398 31132** | **info@momoittechnologies.com**

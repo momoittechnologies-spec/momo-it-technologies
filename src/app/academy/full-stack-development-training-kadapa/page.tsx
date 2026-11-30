@@ -144,7 +144,7 @@ export default function FullStackDevelopmentTrainingKadapaPage() {
           "name": "MOMO Academy - MOMO IT TECHNOLOGIES",
           "image": "https://www.momoittechnologies.com/logo.png",
           "telephone": "+918639831132",
-          "email": "momoit.technologies@gmail.com",
+          "email": "info@momoittechnologies.com",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "4/106, Chowdeswari Temple Lane, Krishnapuram",

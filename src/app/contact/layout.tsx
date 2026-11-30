@@ -34,7 +34,7 @@ export default function ContactLayout({
           "@type": "LocalBusiness",
           "name": "MOMO IT TECHNOLOGIES",
           "telephone": "+918639831132",
-          "email": "momoit.technologies@gmail.com",
+          "email": "info@momoittechnologies.com",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "4/106, Chowdeswari Temple Lane, Krishnapuram",
