@@ -109,10 +109,10 @@ export default function Navbar() {
         }`}
       >
         <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-2">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-3 group">
-              <div className="w-10 h-10 rounded-xl overflow-hidden shadow-md shadow-electric-500/15 group-hover:scale-105 transition-transform flex items-center justify-center bg-navy-950 border border-electric-500/30 shrink-0">
+            <Link href="/" className="flex items-center gap-2 sm:gap-3 group min-w-0">
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shadow-md shadow-electric-500/15 group-hover:scale-105 transition-transform flex items-center justify-center bg-navy-950 border border-electric-500/30 shrink-0">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/logo.svg"
@@ -120,16 +120,16 @@ export default function Navbar() {
                   className="w-full h-full object-contain p-0.5"
                 />
               </div>
-              <div className="flex flex-col">
+              <div className="flex flex-col min-w-0">
                 <span
-                  className={`font-extrabold text-lg sm:text-xl tracking-tight flex items-center gap-1.5 leading-none font-heading ${
+                  className={`font-extrabold text-[13px] sm:text-lg lg:text-xl tracking-tight flex items-center gap-1 leading-none font-heading whitespace-nowrap ${
                     isDarkTheme ? "text-white" : "text-navy-950"
                   }`}
                 >
                   MOMO <span className="text-electric-500">IT</span> TECHNOLOGIES
                 </span>
                 <span
-                  className={`text-[10px] font-semibold uppercase tracking-widest mt-1 ${
+                  className={`text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider sm:tracking-widest mt-0.5 sm:mt-1 truncate ${
                     isDarkTheme ? "text-gray-400" : "text-gray-500"
                   }`}
                 >
@@ -580,16 +580,16 @@ export default function Navbar() {
             </div>
 
             {/* Mobile Menu Button */}
-            <div className="flex items-center gap-2 lg:hidden">
+            <div className="flex items-center gap-1.5 sm:gap-2 lg:hidden shrink-0">
               <Link
                 href="/contact"
-                className="px-3 py-1.5 text-xs font-bold rounded-lg bg-blue-600 text-white shadow-xs"
+                className="px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-bold rounded-lg bg-blue-600 text-white shadow-xs whitespace-nowrap shrink-0"
               >
                 Get Quote
               </Link>
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className={`p-2 rounded-lg focus:outline-none cursor-pointer transition-colors ${
+                className={`p-1.5 sm:p-2 rounded-lg focus:outline-none cursor-pointer transition-colors shrink-0 ${
                   isDarkTheme
                     ? "text-gray-300 hover:text-white hover:bg-white/10"
                     : "text-gray-600 hover:text-navy-950 hover:bg-gray-100"

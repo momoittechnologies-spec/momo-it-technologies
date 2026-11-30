@@ -254,7 +254,7 @@ export default function HeroSlider() {
               id={`slide-${slide.id}`}
               aria-label={`Slide ${index + 1} of ${slides.length}: ${slide.tabLabel}`}
               aria-hidden={!isActive}
-              className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out ${
+              className={`absolute inset-0 w-full h-full transition-opacity duration-500 ease-in-out ${
                 isActive ? "opacity-100 z-10 pointer-events-auto" : "opacity-0 z-0 pointer-events-none"
               }`}
             >
