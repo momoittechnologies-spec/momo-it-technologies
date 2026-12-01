@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Core Services & National Engineering Pillars
     { path: "/services", priority: 0.95, changeFrequency: "daily" },
+    { path: "/architecture", priority: 0.85, changeFrequency: "monthly" },
     { path: "/services/web-development", priority: 0.9, changeFrequency: "weekly" },
     { path: "/services/software-development", priority: 0.9, changeFrequency: "weekly" },
     { path: "/services/mobile-app-development", priority: 0.9, changeFrequency: "weekly" },

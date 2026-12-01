@@ -132,7 +132,6 @@ export default function HeroSlider() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
   const [progress, setProgress] = useState(0);
-  const timerRef = useRef<NodeJS.Timeout | null>(null);
   const progressIntervalRef = useRef<NodeJS.Timeout | null>(null);
   const touchStartXRef = useRef<number | null>(null);
   const touchEndXRef = useRef<number | null>(null);
@@ -185,7 +184,6 @@ export default function HeroSlider() {
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (prefersReducedMotion || isPaused) {
       if (progressIntervalRef.current) clearInterval(progressIntervalRef.current);
-      if (timerRef.current) clearTimeout(timerRef.current);
       return;
     }
 
@@ -275,7 +273,7 @@ export default function HeroSlider() {
 
                 {/* Balanced Photographic Color Grade & Readability Scrims (Zero Solid Side Walls) */}
                 <div className="absolute inset-0 bg-[#040a18]/35 pointer-events-none" />
-                <div className="absolute inset-0 bg-gradient-to-r from-[#040a18]/85 via-[#040a18]/50 sm:via-[#040a18]/45 to-[#040a18]/15 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#040a18]/90 via-[#040a18]/55 sm:via-[#040a18]/50 to-[#040a18]/20 pointer-events-none" />
 
                 {/* Seamless Top & Bottom Edge Vignettes */}
                 <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#040a18]/70 to-transparent pointer-events-none" />
@@ -288,12 +286,12 @@ export default function HeroSlider() {
               <div className="relative z-20 w-full h-full max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12 flex flex-col justify-center pt-24 sm:pt-28 md:pt-32 pb-24 sm:pb-28">
                 <div className="max-w-2xl lg:max-w-2xl xl:max-w-3xl">
                   {/* Category Eyebrow Pill */}
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#040a18]/60 border border-white/20 text-xs text-cyan-300 font-mono mb-5 backdrop-blur-md shadow-sm">
-                    <span className="font-semibold uppercase tracking-wider text-white text-[11px]">
+                  <div className="inline-flex flex-wrap sm:flex-nowrap items-center gap-x-2 gap-y-0.5 px-3 sm:px-3.5 py-1.5 rounded-full bg-[#040a18]/65 border border-white/20 text-xs text-cyan-300 font-mono mb-5 backdrop-blur-md shadow-sm max-w-full">
+                    <span className="hidden sm:inline font-semibold uppercase tracking-wider text-white text-[11px]">
                       MOMO IT TECHNOLOGIES
                     </span>
-                    <span className="text-gray-400">·</span>
-                    <span className="text-cyan-300 font-medium text-[11px]">
+                    <span className="hidden sm:inline text-gray-400">·</span>
+                    <span className="text-cyan-300 font-medium text-[11px] truncate">
                       {slide.category}
                     </span>
                   </div>

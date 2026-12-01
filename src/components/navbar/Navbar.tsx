@@ -122,14 +122,14 @@ export default function Navbar() {
               </div>
               <div className="flex flex-col min-w-0">
                 <span
-                  className={`font-extrabold text-[13px] sm:text-lg lg:text-xl tracking-tight flex items-center gap-1 leading-none font-heading whitespace-nowrap ${
+                  className={`font-extrabold text-[12px] sm:text-lg lg:text-xl tracking-tight flex items-center gap-1 leading-none font-heading whitespace-nowrap ${
                     isDarkTheme ? "text-white" : "text-navy-950"
                   }`}
                 >
                   MOMO <span className="text-electric-500">IT</span> TECHNOLOGIES
                 </span>
                 <span
-                  className={`text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider sm:tracking-widest mt-0.5 sm:mt-1 truncate ${
+                  className={`text-[8.5px] sm:text-[10px] font-semibold uppercase tracking-wider sm:tracking-widest mt-0.5 sm:mt-1 truncate ${
                     isDarkTheme ? "text-gray-400" : "text-gray-500"
                   }`}
                 >
@@ -450,7 +450,7 @@ export default function Navbar() {
                 </Link>
 
                 {workDropdownOpen && (
-                  <div className="absolute top-full left-0 w-88 bg-white rounded-2xl shadow-2xl border border-gray-100 p-3 space-y-1 transition-all duration-200 animate-in fade-in slide-in-from-top-2">
+                  <div className="absolute top-full left-0 w-[352px] bg-white rounded-2xl shadow-2xl border border-gray-100 p-3 space-y-1 transition-all duration-200">
                     <Link
                       href="/case-studies/reviewsmart-ai"
                       className="p-3 rounded-xl hover:bg-cyan-50/60 transition-colors block group border border-transparent hover:border-cyan-100"

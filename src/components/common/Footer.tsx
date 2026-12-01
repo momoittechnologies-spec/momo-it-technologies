@@ -151,6 +151,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/case-studies/reviewsmart-ai" className="hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+                  <span>ReviewSmart AI</span>
+                  <span className="text-[10px] bg-cyan-500/20 text-cyan-300 px-1 rounded font-mono">SaaS</span>
+                </Link>
+              </li>
+              <li>
                 <Link href="/case-studies/as-refrigerations" className="hover:text-electric-400 transition-colors flex items-center gap-1">
                   <span>AS REFRIGERATIONS</span>
                   <span className="text-[10px] bg-electric-500/20 text-electric-300 px-1 rounded">Live</span>

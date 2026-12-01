@@ -152,7 +152,7 @@ export default function ServicesGrid() {
                 <div className="relative z-10">
                   <div className="flex items-center justify-between gap-4 mb-6">
                     <div className="flex items-center gap-3">
-                      <div className="w-13 h-13 rounded-2xl bg-gradient-to-br from-slate-50 to-blue-50 flex items-center justify-center border border-gray-200/80 shadow-xs group-hover:scale-110 transition-transform duration-300">
+                      <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-slate-50 to-blue-50 flex items-center justify-center border border-gray-200/80 shadow-xs group-hover:scale-110 transition-transform duration-300">
                         <Icon className="w-6 h-6 text-navy-950" />
                       </div>
                       <span className="text-2xl font-black text-gray-300 font-mono">

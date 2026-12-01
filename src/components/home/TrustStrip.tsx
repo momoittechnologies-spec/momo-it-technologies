@@ -29,7 +29,7 @@ export default function TrustStrip() {
     <div className="bg-[#030712] border-y border-white/[0.08] text-white py-8 overflow-hidden relative">
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12 mb-6">
         {/* Restrained Trust Strip: 4 Verified Business Indicators */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 items-center">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-6 items-stretch">
           
           {/* Indicator 1: 5.0 Google Rating */}
           <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white/[0.03] border border-white/[0.06]">
@@ -40,7 +40,7 @@ export default function TrustStrip() {
               <div className="text-sm font-bold text-white flex items-center gap-1">
                 <span>5.0 Google Rating</span>
               </div>
-              <div className="text-[11px] text-gray-400 truncate">
+              <div className="text-[11px] text-gray-400 leading-snug">
                 Verified Client Reviews · Kadapa HQ
               </div>
             </div>
@@ -55,11 +55,11 @@ export default function TrustStrip() {
               <CheckCircle2 className="w-4 h-4" />
             </div>
             <div className="min-w-0">
-              <div className="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors truncate">
-                Live Deployments
+              <div className="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors">
+                Live Platforms &amp; SaaS
               </div>
-              <div className="text-[11px] text-gray-400 truncate">
-                AS Refrigerations &amp; MANA Tours
+              <div className="text-[11px] text-gray-400 leading-snug">
+                ReviewSmart AI, AS Refrigerations &amp; MANA Tours
               </div>
             </div>
           </Link>
@@ -70,10 +70,10 @@ export default function TrustStrip() {
               <ShieldCheck className="w-4 h-4" />
             </div>
             <div className="min-w-0">
-              <div className="text-sm font-bold text-white truncate">
+              <div className="text-sm font-bold text-white">
                 100% Code Ownership
               </div>
-              <div className="text-[11px] text-gray-400 truncate">
+              <div className="text-[11px] text-gray-400 leading-snug">
                 Full Source Code &amp; IP Handover
               </div>
             </div>
@@ -85,10 +85,10 @@ export default function TrustStrip() {
               <Code2 className="w-4 h-4" />
             </div>
             <div className="min-w-0">
-              <div className="text-sm font-bold text-white truncate">
+              <div className="text-sm font-bold text-white">
                 Senior Engineering
               </div>
-              <div className="text-[11px] text-gray-400 truncate">
+              <div className="text-[11px] text-gray-400 leading-snug">
                 Direct Developer Collaboration
               </div>
             </div>

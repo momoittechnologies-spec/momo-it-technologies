@@ -64,7 +64,7 @@ export default function ReviewsSection() {
         </div>
 
         {/* Category Filter Tabs: Commercial Clients vs. Academy Learners */}
-        <div className="flex items-center justify-center gap-2 mb-8">
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-8">
           <button
             onClick={() => setFilter("all")}
             className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${

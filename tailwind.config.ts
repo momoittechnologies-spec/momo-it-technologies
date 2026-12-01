@@ -31,6 +31,7 @@ const config: Config = {
           950: "#071426",
         },
         electric: {
+          DEFAULT: "#2563EB",
           50: "#EFF6FF",
           100: "#DBEAFE",
           200: "#BFDBFE",
@@ -65,6 +66,7 @@ const config: Config = {
         heading: ["Plus Jakarta Sans", "Outfit", "Inter", "sans-serif"],
       },
       boxShadow: {
+        xs: "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
         glass: "0 8px 32px 0 rgba(11, 27, 61, 0.08)",
         glow: "0 0 25px rgba(0, 237, 135, 0.35)",
         "glow-emerald": "0 0 35px -5px rgba(0, 237, 135, 0.45)",
