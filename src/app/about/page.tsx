@@ -424,49 +424,88 @@ export default function AboutPage() {
               </span>
             </div>
 
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 p-6 rounded-2xl bg-surface-light border border-gray-200/80">
-              <div className="space-y-2 max-w-2xl">
-                <div className="flex items-center gap-2">
-                  <Briefcase className="w-5 h-5 text-brand-600 shrink-0" />
-                  <h3 className="text-xl font-extrabold text-navy-950">
-                    Business Development &amp; Marketing Executive (Kadapa Office)
-                  </h3>
+            <div className="space-y-4">
+              <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 p-6 rounded-2xl bg-surface-light border border-gray-200/80">
+                <div className="space-y-2 max-w-2xl">
+                  <div className="flex items-center gap-2">
+                    <Code2 className="w-5 h-5 text-blue-600 shrink-0" />
+                    <h3 className="text-xl font-extrabold text-navy-950">
+                      Junior / Full-Stack Software Developer (AI-Augmented Engineering)
+                    </h3>
+                  </div>
+                  <p className="text-sm text-gray-600 leading-relaxed">
+                    Build commercial Next.js / React platforms, Python &amp; SQL database backends, and AI agentic workflows for client projects and our proprietary ReviewSmart AI product.
+                  </p>
+                  <div className="flex flex-wrap gap-2 pt-1">
+                    <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-white border border-gray-200 text-gray-700">Kadapa HQ / Hybrid</span>
+                    <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-white border border-gray-200 text-gray-700">SQL · Python · Next.js · AI Tools</span>
+                    <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-blue-50 border border-blue-200 text-blue-700">Trainee-to-Full-Time Track</span>
+                  </div>
                 </div>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  Drive B2B Website/Software client acquisition across Kadapa businesses and lead MOMO Academy campus outreach across engineering &amp; degree colleges. Fixed monthly salary + uncapped performance incentives.
-                </p>
-                <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-white border border-gray-200 text-gray-700">Full-Time • On-site (Kadapa)</span>
-                  <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-white border border-gray-200 text-gray-700">Telugu &amp; English Fluency</span>
-                  <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-brand-50 border border-brand-200 text-brand-700">0–3 Yrs Experience</span>
+
+                <div className="flex flex-col sm:flex-row md:flex-col gap-2.5 shrink-0">
+                  <a
+                    href="https://wa.me/918639831132?text=Hello%20MOMO%20IT%20Technologies%2C%20I%20would%20like%20to%20apply%20for%20the%20Software%20Developer%20role."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs shadow-sm transition-all"
+                  >
+                    <span>Apply via WhatsApp</span>
+                  </a>
+                  <a
+                    href="mailto:info@momoittechnologies.com?subject=Application%20for%20Software%20Developer%20-%20MOMO%20IT"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs transition-all"
+                  >
+                    <Mail className="w-3.5 h-3.5 text-blue-600" />
+                    <span>Email Resume</span>
+                  </a>
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row md:flex-col gap-2.5 shrink-0">
-                <a
-                  href="https://www.linkedin.com/jobs/view/4470198185/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white font-bold text-xs shadow-sm transition-all"
-                >
-                  <span>Apply on LinkedIn</span>
-                  <ExternalLink className="w-3.5 h-3.5" />
-                </a>
-                <a
-                  href="https://wa.me/918639831132?text=Hello%20MOMO%20IT%20Technologies%2C%20I%20am%20interested%20in%20applying%20for%20the%20Marketing%20%26%20Business%20Development%20role%20in%20Kadapa."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-white hover:bg-gray-50 text-navy-950 border border-gray-200 font-bold text-xs transition-all"
-                >
-                  <span>Apply via WhatsApp</span>
-                </a>
-                <a
-                  href="mailto:info@momoittechnologies.com?subject=Application%20for%20Marketing%20Executive%20-%20Kadapa"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs transition-all"
-                >
-                  <Mail className="w-3.5 h-3.5 text-brand-600" />
-                  <span>Email: info@momoittechnologies.com</span>
-                </a>
+              <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 p-6 rounded-2xl bg-surface-light border border-gray-200/80">
+                <div className="space-y-2 max-w-2xl">
+                  <div className="flex items-center gap-2">
+                    <Briefcase className="w-5 h-5 text-brand-600 shrink-0" />
+                    <h3 className="text-xl font-extrabold text-navy-950">
+                      Business Development &amp; Marketing Executive (Kadapa Office)
+                    </h3>
+                  </div>
+                  <p className="text-sm text-gray-600 leading-relaxed">
+                    Drive B2B Website/Software client acquisition across Kadapa businesses and lead MOMO Academy campus outreach across engineering &amp; degree colleges. Fixed monthly salary + uncapped performance incentives.
+                  </p>
+                  <div className="flex flex-wrap gap-2 pt-1">
+                    <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-white border border-gray-200 text-gray-700">Full-Time • On-site (Kadapa)</span>
+                    <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-white border border-gray-200 text-gray-700">Telugu &amp; English Fluency</span>
+                    <span className="text-[11px] font-bold px-2.5 py-1 rounded-md bg-brand-50 border border-brand-200 text-brand-700">0–3 Yrs Experience</span>
+                  </div>
+                </div>
+
+                <div className="flex flex-col sm:flex-row md:flex-col gap-2.5 shrink-0">
+                  <a
+                    href="https://www.linkedin.com/jobs/view/4470198185/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white font-bold text-xs shadow-sm transition-all"
+                  >
+                    <span>Apply on LinkedIn</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                  <a
+                    href="https://wa.me/918639831132?text=Hello%20MOMO%20IT%20Technologies%2C%20I%20am%20interested%20in%20applying%20for%20the%20Marketing%20%26%20Business%20Development%20role%20in%20Kadapa."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-white hover:bg-gray-50 text-navy-950 border border-gray-200 font-bold text-xs transition-all"
+                  >
+                    <span>Apply via WhatsApp</span>
+                  </a>
+                  <a
+                    href="mailto:info@momoittechnologies.com?subject=Application%20for%20Marketing%20Executive%20-%20Kadapa"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs transition-all"
+                  >
+                    <Mail className="w-3.5 h-3.5 text-brand-600" />
+                    <span>Email: info@momoittechnologies.com</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>

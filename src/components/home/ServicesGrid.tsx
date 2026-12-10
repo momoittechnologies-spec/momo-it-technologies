@@ -226,19 +226,27 @@ export default function ServicesGrid() {
         <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-white border border-gray-200/80 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <div className="text-sm font-bold text-navy-950 mb-1">
-              Looking for a specific technology discipline or service?
+              Looking for a specific technology discipline or project timeline?
             </div>
             <div className="text-xs text-gray-500">
-              Browse all 8 dedicated service specifications and architecture blueprints.
+              Browse all 10 dedicated service specifications or run our interactive Scope &amp; Timeline Estimator.
             </div>
           </div>
-          <Link
-            href="/services"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-950 hover:bg-navy-900 text-white font-bold text-xs shadow-md transition-all shrink-0"
-          >
-            <span>View All Engineering Services</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </Link>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <Link
+              href="/services#estimator"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs border border-blue-200 transition-all"
+            >
+              <span>Scope Calculator</span>
+            </Link>
+            <Link
+              href="/services"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-950 hover:bg-navy-900 text-white font-bold text-xs shadow-md transition-all"
+            >
+              <span>View All Engineering Services</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
         </div>
       </div>
     </section>

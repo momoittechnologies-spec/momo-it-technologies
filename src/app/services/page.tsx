@@ -178,7 +178,7 @@ export default function ServicesIndexPage() {
         </div>
 
         {/* Interactive Scope & Timeline Estimator */}
-        <div className="mt-16">
+        <div id="estimator" className="mt-16 scroll-mt-32">
           <SaaSEstimator />
         </div>
       </div>

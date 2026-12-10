@@ -130,6 +130,7 @@ const AUTOPLAY_DURATION = 6500; // 6.5 seconds
 
 export default function HeroSlider() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [loadedSlides, setLoadedSlides] = useState<number[]>([0]);
   const [isPaused, setIsPaused] = useState(false);
   const [progress, setProgress] = useState(0);
   const progressIntervalRef = useRef<NodeJS.Timeout | null>(null);
@@ -151,6 +152,16 @@ export default function HeroSlider() {
     setActiveIndex(index);
     setProgress(0);
   }, []);
+
+  // Progressively hydrate adjacent slides after mount so Slide 0 loads alone for instant LCP
+  useEffect(() => {
+    const nextIdx = (activeIndex + 1) % slides.length;
+    const prevIdx = (activeIndex - 1 + slides.length) % slides.length;
+    setLoadedSlides((prev) => {
+      const additions = [activeIndex, nextIdx, prevIdx].filter((i) => !prev.includes(i));
+      return additions.length > 0 ? [...prev, ...additions] : prev;
+    });
+  }, [activeIndex]);
 
   // Keyboard navigation
   useEffect(() => {
@@ -258,18 +269,22 @@ export default function HeroSlider() {
             >
               {/* Full-Bleed Edge-to-Edge Editorial Photograph */}
               <div className="absolute inset-0 w-full h-full overflow-hidden">
-                <picture className="block w-full h-full m-0 p-0">
-                  <source srcSet={slide.imageWebp} type="image/webp" />
-                  <img
-                    src={slide.imageJpg}
-                    alt={slide.alt}
-                    loading={index === 0 ? "eager" : "lazy"}
-                    fetchPriority={index === 0 ? "high" : "low"}
-                    className={`block w-full h-full min-w-full min-h-full object-cover object-center transition-transform duration-[7000ms] ease-out ${
-                      isActive ? "scale-[1.04]" : "scale-[1.01]"
-                    }`}
-                  />
-                </picture>
+                {loadedSlides.includes(index) && (
+                  <picture className="block w-full h-full m-0 p-0">
+                    <source srcSet={slide.imageWebp} type="image/webp" />
+                    <img
+                      src={slide.imageJpg}
+                      alt={slide.alt}
+                      width={1920}
+                      height={1080}
+                      loading={index === 0 ? "eager" : "lazy"}
+                      fetchPriority={index === 0 ? "high" : "low"}
+                      className={`block w-full h-full min-w-full min-h-full object-cover object-center transition-transform duration-[7000ms] ease-out ${
+                        isActive ? "scale-[1.04]" : "scale-[1.01]"
+                      }`}
+                    />
+                  </picture>
+                )}
 
                 {/* Balanced Photographic Color Grade & Readability Scrims (Zero Solid Side Walls) */}
                 <div className="absolute inset-0 bg-[#040a18]/35 pointer-events-none" />

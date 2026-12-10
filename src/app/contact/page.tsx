@@ -267,6 +267,9 @@ export default function ContactPage() {
                       <option value="Web & SaaS Product Engineering">
                         Web &amp; SaaS Product Engineering (Core)
                       </option>
+                      <option value="ReviewSmart AI — Google Review SaaS Deployment">
+                        ReviewSmart AI — Google Review SaaS Setup
+                      </option>
                       <option value="QA & Automation Testing Pods">
                         QA &amp; Automation Testing Pods (Selenium/Playwright)
                       </option>

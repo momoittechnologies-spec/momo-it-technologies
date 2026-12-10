@@ -1,4 +1,5 @@
 import React from "react";
+import { preload } from "react-dom";
 import HeroSection from "@/components/home/HeroSection";
 import TrustStrip from "@/components/home/TrustStrip";
 import ServicesGrid from "@/components/home/ServicesGrid";
@@ -13,6 +14,12 @@ import ServiceRegions from "@/components/home/ServiceRegions";
 import CtaBanner from "@/components/home/CtaBanner";
 
 export default function HomePage() {
+  preload("/hero/slider/slide-1-software-engineering.webp", {
+    as: "image",
+    type: "image/webp",
+    fetchPriority: "high",
+  });
+
   return (
     <>
       {/* 1. Premium Digital Product Hero */}

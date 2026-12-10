@@ -114,8 +114,8 @@ export default function RootLayout({
         foundingDate: "2025-06-01",
         geo: {
           "@type": "GeoCoordinates",
-          latitude: "14.4713",
-          longitude: "78.8237",
+          latitude: "14.4676915",
+          longitude: "78.7875340",
         },
         hasMap: "https://share.google/ar7YZvarRrJtzXq70",
         currenciesAccepted: "INR",
