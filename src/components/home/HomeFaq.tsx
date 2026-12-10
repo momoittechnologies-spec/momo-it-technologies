@@ -107,6 +107,7 @@ export default function HomeFaq() {
               return (
                 <div key={i} className="py-1">
                   <button
+                    type="button"
                     onClick={() => toggleFaq(i)}
                     className="w-full py-5 text-left flex items-start justify-between gap-4 cursor-pointer focus:outline-none group"
                     aria-expanded={isOpen}

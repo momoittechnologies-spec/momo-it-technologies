@@ -132,7 +132,7 @@ export default function FlagshipShowcase() {
         {/* ============================================================ */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* AS REFRIGERATIONS */}
-          <article className="rounded-2xl border border-white/12 bg-white/[0.02] hover:border-white/25 p-7 sm:p-9 flex flex-col justify-between transition-colors">
+          <article className="rounded-2xl border border-white/[0.12] bg-white/[0.02] hover:border-white/25 p-7 sm:p-9 flex flex-col justify-between transition-colors">
             <div>
               <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
                 <span className="text-xs font-mono text-cyan-300 uppercase tracking-wider">
@@ -207,7 +207,7 @@ export default function FlagshipShowcase() {
           </article>
 
           {/* MANA Tours & Travels */}
-          <article className="rounded-2xl border border-white/12 bg-white/[0.02] hover:border-white/25 p-7 sm:p-9 flex flex-col justify-between transition-colors">
+          <article className="rounded-2xl border border-white/[0.12] bg-white/[0.02] hover:border-white/25 p-7 sm:p-9 flex flex-col justify-between transition-colors">
             <div>
               <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
                 <span className="text-xs font-mono text-cyan-300 uppercase tracking-wider">

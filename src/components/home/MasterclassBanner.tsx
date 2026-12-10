@@ -117,7 +117,7 @@ export default function MasterclassBanner() {
               </div>
 
               {submitted ? (
-                <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-center space-y-3 animate-in fade-in">
+                <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-center space-y-3 transition-opacity">
                   <div className="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
                     <Check className="w-5 h-5 stroke-[3]" />
                   </div>
@@ -153,7 +153,7 @@ export default function MasterclassBanner() {
               ) : (
                 <form onSubmit={handleQuickRegister} className="space-y-4">
                   <div>
-                    <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">
+                    <label htmlFor="masterclass-whatsapp" className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1.5">
                       Your WhatsApp Number *
                     </label>
                     <div className="relative flex rounded-xl border border-gray-200 focus-within:border-brand-500 focus-within:ring-2 focus-within:ring-brand-100 bg-white overflow-hidden transition-all">
@@ -161,6 +161,7 @@ export default function MasterclassBanner() {
                         <span className="text-sm">🇮🇳</span> +91
                       </span>
                       <input
+                        id="masterclass-whatsapp"
                         type="tel"
                         required
                         maxLength={10}

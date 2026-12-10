@@ -147,6 +147,7 @@ export default function InteractiveArchitecture() {
             return (
               <button
                 key={node.id}
+                type="button"
                 onClick={() => setActiveNode(node)}
                 className={`p-4 rounded-2xl border text-left transition-all cursor-pointer relative overflow-hidden group ${
                   isSelected

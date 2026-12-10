@@ -36,6 +36,7 @@ export default function CertificatesPreviewPage() {
           {/* Tab Selector */}
           <div className="flex items-center justify-center gap-3 mt-8">
             <button
+              type="button"
               onClick={() => setActiveTab("course")}
               className={`flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm transition-all cursor-pointer ${
                 activeTab === "course"
@@ -48,6 +49,7 @@ export default function CertificatesPreviewPage() {
             </button>
 
             <button
+              type="button"
               onClick={() => setActiveTab("internship")}
               className={`flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm transition-all cursor-pointer ${
                 activeTab === "internship"
@@ -65,14 +67,14 @@ export default function CertificatesPreviewPage() {
         {activeTab === "course" && (
           <div className="bg-white rounded-3xl p-6 sm:p-12 border-4 sm:border-8 border-navy-950 shadow-2xl relative max-w-4xl mx-auto transition-all">
             {/* Inner Double Border */}
-            <div className="border-2 border-dashed border-gray-300 p-6 sm:p-10 rounded-2xl relative bg-radial from-white via-white to-slate-50/50">
+            <div className="border-2 border-dashed border-gray-300 p-6 sm:p-10 rounded-2xl relative bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-white via-white to-slate-50/50">
               
               {/* Certificate Top Header */}
               <div className="flex flex-col sm:flex-row items-center justify-between pb-6 border-b border-gray-200 gap-4">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-xl bg-navy-950 text-white flex items-center justify-center font-bold text-lg p-1">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/logo.svg" alt="Logo" className="w-full h-full object-contain" />
+                    <img src="/logo.svg" alt="MOMO IT Technologies Logo" width={48} height={48} className="w-full h-full object-contain" />
                   </div>
                   <div>
                     <div className="font-extrabold text-xl text-navy-950 tracking-tight">

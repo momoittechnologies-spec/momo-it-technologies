@@ -46,6 +46,7 @@ export default function ReviewsSection() {
         {/* Category Filter Tabs */}
         <div className="flex flex-wrap items-center gap-2 mb-8">
           <button
+            type="button"
             onClick={() => setFilter("all")}
             className={`px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
               filter === "all"
@@ -56,6 +57,7 @@ export default function ReviewsSection() {
             All Feedback ({reviewsData.length})
           </button>
           <button
+            type="button"
             onClick={() => setFilter("commercial")}
             className={`px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
               filter === "commercial"
@@ -66,6 +68,7 @@ export default function ReviewsSection() {
             Commercial Clients ({reviewsData.filter((r) => r.type === "commercial").length})
           </button>
           <button
+            type="button"
             onClick={() => setFilter("academy")}
             className={`px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
               filter === "academy"

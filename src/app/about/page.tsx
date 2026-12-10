@@ -169,7 +169,7 @@ export default function AboutPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="pt-26 sm:pt-28 md:pt-32 pb-20 bg-surface-light min-h-screen">
+      <div className="pt-28 md:pt-32 pb-20 bg-surface-light min-h-screen">
         <div className="max-w-6xl 2xl:max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
           
           {/* Breadcrumbs */}

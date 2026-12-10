@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowLeft,
   Wrench,
@@ -171,11 +172,13 @@ export default function AsRefrigerationsCaseStudy() {
                   <span className="text-emerald-400">https://asrefrigerations.com</span>
                 </div>
                 <div className="overflow-hidden rounded-b-xl bg-slate-950">
-                  <img
+                  <Image
                     src="/clients/as-refrigerations/as-refrigerations-hero-desktop.png"
                     alt="AS REFRIGERATIONS Web Portal - Engineered by MOMO IT Technologies"
+                    width={1920}
+                    height={1032}
+                    sizes="(max-width: 1024px) 100vw, 66vw"
                     className="w-full h-auto object-cover hover:scale-[1.01] transition-transform duration-300"
-                    loading="lazy"
                   />
                 </div>
                 <div className="p-3 text-[11px] text-gray-300 flex items-center justify-between">
@@ -193,11 +196,13 @@ export default function AsRefrigerationsCaseStudy() {
                     <span className="text-emerald-400">Capacitor PWA</span>
                   </div>
                   <div className="overflow-hidden rounded-b-xl bg-slate-950 max-h-[340px]">
-                    <img
+                    <Image
                       src="/clients/as-refrigerations/as-refrigerations-mobile-app.png"
                       alt="AS REFRIGERATIONS Mobile App Interface"
+                      width={1920}
+                      height={1032}
+                      sizes="(max-width: 1024px) 100vw, 33vw"
                       className="w-full h-auto object-cover object-top hover:scale-[1.02] transition-transform duration-300"
-                      loading="lazy"
                     />
                   </div>
                   <div className="p-2.5 text-[11px] text-gray-300">
@@ -207,12 +212,13 @@ export default function AsRefrigerationsCaseStudy() {
 
                 {/* On-site Real Service Photo */}
                 <div className="bg-white rounded-2xl p-2 border border-gray-200 shadow-sm">
-                  <div className="overflow-hidden rounded-xl h-36">
-                    <img
+                  <div className="overflow-hidden rounded-xl h-36 relative">
+                    <Image
                       src="/clients/as-refrigerations/appliance-repair.jpg"
                       alt="AS Refrigerations Doorstep Service Technician"
-                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                      loading="lazy"
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 33vw"
+                      className="object-cover hover:scale-105 transition-transform duration-300"
                     />
                   </div>
                   <div className="p-2 text-[11px] text-gray-600 font-medium">
@@ -229,11 +235,13 @@ export default function AsRefrigerationsCaseStudy() {
                 <span className="text-cyan-400">19 Kadapa Wards · 25 Bangalore Localities</span>
               </div>
               <div className="overflow-hidden rounded-b-xl bg-slate-950 max-h-72">
-                <img
+                <Image
                   src="/clients/as-refrigerations/as-refrigerations-booking-flow.png"
                   alt="AS Refrigerations Multi-City Booking Flow"
+                  width={1920}
+                  height={1032}
+                  sizes="(max-width: 1024px) 100vw, 90vw"
                   className="w-full h-auto object-cover object-top hover:scale-[1.01] transition-transform duration-300"
-                  loading="lazy"
                 />
               </div>
             </div>
@@ -249,9 +257,12 @@ export default function AsRefrigerationsCaseStudy() {
                 <Star className="w-4 h-4 fill-amber-400 text-amber-400" />
                 Verified Client Testimonial
               </div>
-              <img
+              <Image
                 src="/clients/as-refrigerations/logo.png"
                 alt="AS Refrigerations Official Logo"
+                width={720}
+                height={438}
+                sizes="120px"
                 className="h-7 w-auto object-contain bg-white/10 rounded-lg p-1"
               />
             </div>
@@ -259,9 +270,12 @@ export default function AsRefrigerationsCaseStudy() {
               &ldquo;MOMO IT TECHNOLOGIES engineered our multi-city web &amp; mobile booking platform across Kadapa and Bangalore. Their custom NPCI UPI QR engine eliminated gateway transaction charges completely, and the automated booking dispatch streamlined our entire field technician workflow. True engineering excellence from Kadapa!&rdquo;
             </blockquote>
             <div className="flex items-center gap-4 pt-4 border-t border-white/10">
-              <img
+              <Image
                 src="/clients/as-refrigerations/sameer.jpg"
                 alt="Shaik Sameer - Founder, AS Refrigerations"
+                width={56}
+                height={56}
+                sizes="56px"
                 className="w-14 h-14 rounded-full object-cover border-2 border-cyan-400 shadow-md shrink-0"
               />
               <div>

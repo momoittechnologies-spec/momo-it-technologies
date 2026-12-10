@@ -333,13 +333,13 @@ export default function WebDevelopmentKadapaPage() {
               Explore Related Technology Services
             </h3>
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <Link href="/services/software-dev" className="text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-100 text-gray-800 hover:bg-brand-50 hover:text-brand-700 transition-colors">
+              <Link href="/services/software-development" className="text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-100 text-gray-800 hover:bg-brand-50 hover:text-brand-700 transition-colors">
                 Software Development →
               </Link>
-              <Link href="/services/qa-testing" className="text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-100 text-gray-800 hover:bg-brand-50 hover:text-brand-700 transition-colors">
+              <Link href="/services/qa-automation" className="text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-100 text-gray-800 hover:bg-brand-50 hover:text-brand-700 transition-colors">
                 QA Automation &amp; Testing →
               </Link>
-              <Link href="/services/business-systems" className="text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-100 text-gray-800 hover:bg-brand-50 hover:text-brand-700 transition-colors">
+              <Link href="/services/business-software" className="text-xs font-bold px-3 py-1.5 rounded-lg bg-gray-100 text-gray-800 hover:bg-brand-50 hover:text-brand-700 transition-colors">
                 Business &amp; ERP Systems →
               </Link>
               <Link href="/kadapa" className="text-xs font-bold px-3 py-1.5 rounded-lg bg-brand-50 text-brand-800 border border-brand-200 transition-colors">

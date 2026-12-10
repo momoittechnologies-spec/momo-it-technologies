@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useCallback, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight,
   Layers,
@@ -270,20 +271,17 @@ export default function HeroSlider() {
               {/* Full-Bleed Edge-to-Edge Editorial Photograph */}
               <div className="absolute inset-0 w-full h-full overflow-hidden">
                 {loadedSlides.includes(index) && (
-                  <picture className="block w-full h-full m-0 p-0">
-                    <source srcSet={slide.imageWebp} type="image/webp" />
-                    <img
-                      src={slide.imageJpg}
-                      alt={slide.alt}
-                      width={1920}
-                      height={1080}
-                      loading={index === 0 ? "eager" : "lazy"}
-                      fetchPriority={index === 0 ? "high" : "low"}
-                      className={`block w-full h-full min-w-full min-h-full object-cover object-center transition-transform duration-[7000ms] ease-out ${
-                        isActive ? "scale-[1.04]" : "scale-[1.01]"
-                      }`}
-                    />
-                  </picture>
+                  <Image
+                    src={slide.imageWebp}
+                    alt={slide.alt}
+                    fill
+                    sizes="100vw"
+                    priority={index === 0}
+                    quality={85}
+                    className={`object-cover object-center transition-transform duration-[7000ms] ease-out ${
+                      isActive ? "scale-[1.04]" : "scale-[1.01]"
+                    }`}
+                  />
                 )}
 
                 {/* Balanced Photographic Color Grade & Readability Scrims (Zero Solid Side Walls) */}
@@ -311,13 +309,22 @@ export default function HeroSlider() {
                     </span>
                   </div>
 
-                  {/* Grand Dominant Display Headline */}
-                  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] xl:text-[54px] 2xl:text-[60px] font-extrabold text-white tracking-tight leading-[1.08] mb-5 font-heading drop-shadow-[0_4px_20px_rgba(4,10,24,0.7)]">
-                    <span className="block">{slide.headlineWhite}</span>
-                    <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-300 to-sky-100">
-                      {slide.headlineAccent}
-                    </span>
-                  </h1>
+                  {/* Grand Dominant Display Headline (Strict single H1 for Slide 0) */}
+                  {index === 0 ? (
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] xl:text-[54px] 2xl:text-[60px] font-extrabold text-white tracking-tight leading-[1.08] mb-5 font-heading drop-shadow-[0_4px_20px_rgba(4,10,24,0.7)]">
+                      <span className="block">{slide.headlineWhite}</span>
+                      <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-300 to-sky-100">
+                        {slide.headlineAccent}
+                      </span>
+                    </h1>
+                  ) : (
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] xl:text-[54px] 2xl:text-[60px] font-extrabold text-white tracking-tight leading-[1.08] mb-5 font-heading drop-shadow-[0_4px_20px_rgba(4,10,24,0.7)]">
+                      <span className="block">{slide.headlineWhite}</span>
+                      <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-300 to-sky-100">
+                        {slide.headlineAccent}
+                      </span>
+                    </h2>
+                  )}
 
                   {/* Refined Enterprise Description */}
                   <p className="text-sm sm:text-base md:text-lg text-gray-100 leading-relaxed max-w-xl mb-7 font-normal drop-shadow-[0_2px_10px_rgba(4,10,24,0.85)]">
@@ -392,6 +399,7 @@ export default function HeroSlider() {
         {/* ======================================================== */}
         <div className="absolute right-4 sm:right-8 md:right-12 bottom-24 sm:bottom-28 z-30 flex items-center gap-2">
           <button
+            type="button"
             onClick={prevSlide}
             aria-label="Previous slide"
             className="p-2.5 sm:p-3 rounded-xl bg-[#040a18]/60 hover:bg-[#040a18]/85 text-white border border-white/25 backdrop-blur-md shadow-lg hover:border-white/40 transition-all active:scale-95 cursor-pointer"
@@ -399,6 +407,7 @@ export default function HeroSlider() {
             <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
           </button>
           <button
+            type="button"
             onClick={nextSlide}
             aria-label="Next slide"
             className="p-2.5 sm:p-3 rounded-xl bg-[#040a18]/60 hover:bg-[#040a18]/85 text-white border border-white/25 backdrop-blur-md shadow-lg hover:border-white/40 transition-all active:scale-95 cursor-pointer"
@@ -412,12 +421,20 @@ export default function HeroSlider() {
         {/* ======================================================== */}
         <div className="absolute bottom-4 sm:bottom-6 inset-x-0 z-30 max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
           {/* Desktop & Tablet: Segmented Interactive Tabs */}
-          <div className="hidden md:grid grid-cols-4 gap-3 border-t border-white/15 pt-3">
+          <div
+            role="tablist"
+            aria-label="Hero capability slides"
+            className="hidden md:grid grid-cols-4 gap-3 border-t border-white/15 pt-3"
+          >
             {slides.map((slide, idx) => {
               const isSelected = idx === activeIndex;
               return (
                 <button
                   key={slide.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  aria-controls={`slide-${slide.id}`}
                   onClick={() => goToSlide(idx)}
                   className={`text-left group relative py-2 transition-all cursor-pointer ${
                     isSelected ? "opacity-100" : "opacity-65 hover:opacity-95"
@@ -461,6 +478,7 @@ export default function HeroSlider() {
                 return (
                   <button
                     key={slide.id}
+                    type="button"
                     onClick={() => goToSlide(idx)}
                     className={`h-2 rounded-full transition-all cursor-pointer ${
                       isSelected

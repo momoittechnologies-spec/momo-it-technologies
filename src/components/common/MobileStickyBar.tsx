@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import { PhoneCall, MessageCircle } from "lucide-react";
 
@@ -12,7 +10,7 @@ export default function MobileStickyBar() {
   return (
     <aside
       aria-label="Quick Contact Bar"
-      className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-navy-950/95 backdrop-blur-md border-t border-navy-800 px-3 py-2.5 shadow-[0_-4px_20px_rgba(0,0,0,0.35)] safe-area-bottom"
+      className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-navy-950/95 backdrop-blur-md border-t border-navy-800 px-3 py-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] shadow-[0_-4px_20px_rgba(0,0,0,0.35)]"
     >
       <div className="max-w-md mx-auto grid grid-cols-2 gap-2.5">
         {/* Direct Call Button */}

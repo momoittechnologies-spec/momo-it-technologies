@@ -63,8 +63,8 @@ export default function WhyChooseUsComparison() {
           <thead>
             <tr className="bg-gray-50/80 border-b border-gray-200 text-xs font-bold uppercase tracking-wider text-gray-500">
               <th className="p-4 sm:p-5 w-1/4">Key Dimension</th>
-              <th className="p-4 sm:p-5 w-3/8 text-gray-500">Legacy Agencies / Freelancers</th>
-              <th className="p-4 sm:p-5 w-3/8 bg-brand-50/60 text-brand-900 border-l border-brand-200/60 font-extrabold">
+              <th className="p-4 sm:p-5 w-[37.5%] text-gray-500">Legacy Agencies / Freelancers</th>
+              <th className="p-4 sm:p-5 w-[37.5%] bg-brand-50/60 text-brand-900 border-l border-brand-200/60 font-extrabold">
                 <span className="flex items-center gap-1.5 text-brand-800">
                   <Sparkles className="w-4 h-4 text-brand-600" />
                   MOMO IT Technologies

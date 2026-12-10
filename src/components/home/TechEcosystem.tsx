@@ -135,6 +135,7 @@ export default function TechEcosystem() {
               return (
                 <button
                   key={cat.id}
+                  type="button"
                   onClick={() => setActiveId(cat.id)}
                   className={`w-full px-5 py-4 text-left flex items-center justify-between gap-3 transition-colors cursor-pointer ${
                     isSelected

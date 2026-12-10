@@ -454,6 +454,7 @@ export default function SeoDashboardPage() {
 
             <div className="flex flex-wrap items-center gap-3">
               <button
+                type="button"
                 onClick={handleExportCSV}
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-500 hover:bg-brand-400 text-navy-950 font-semibold text-sm transition-all shadow-glow hover:shadow-brand-400/30"
               >
@@ -505,6 +506,7 @@ export default function SeoDashboardPage() {
         {/* Tab Navigation */}
         <div className="flex border-b border-slate-800 mb-8 overflow-x-auto no-scrollbar gap-2">
           <button
+            type="button"
             onClick={() => setActiveTab("keywords")}
             className={`flex items-center gap-2 px-5 py-3 font-medium text-sm border-b-2 transition-all whitespace-nowrap ${
               activeTab === "keywords"
@@ -517,6 +519,7 @@ export default function SeoDashboardPage() {
           </button>
 
           <button
+            type="button"
             onClick={() => setActiveTab("monthly")}
             className={`flex items-center gap-2 px-5 py-3 font-medium text-sm border-b-2 transition-all whitespace-nowrap ${
               activeTab === "monthly"
@@ -529,6 +532,7 @@ export default function SeoDashboardPage() {
           </button>
 
           <button
+            type="button"
             onClick={() => setActiveTab("checklist")}
             className={`flex items-center gap-2 px-5 py-3 font-medium text-sm border-b-2 transition-all whitespace-nowrap ${
               activeTab === "checklist"
@@ -541,6 +545,7 @@ export default function SeoDashboardPage() {
           </button>
 
           <button
+            type="button"
             onClick={() => setActiveTab("citations")}
             className={`flex items-center gap-2 px-5 py-3 font-medium text-sm border-b-2 transition-all whitespace-nowrap ${
               activeTab === "citations"
@@ -562,6 +567,7 @@ export default function SeoDashboardPage() {
                 <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
+                  aria-label="Search keywords or target URLs"
                   placeholder="Search keywords or URLs..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
@@ -576,6 +582,7 @@ export default function SeoDashboardPage() {
                 </div>
 
                 <select
+                  aria-label="Filter by keyword tier"
                   value={selectedTier}
                   onChange={(e) => setSelectedTier(e.target.value)}
                   className="bg-navy-950 border border-slate-700 text-slate-300 text-xs rounded-lg px-3 py-2 focus:outline-none focus:border-brand-400"
@@ -588,6 +595,7 @@ export default function SeoDashboardPage() {
                 </select>
 
                 <select
+                  aria-label="Filter by search intent"
                   value={selectedIntent}
                   onChange={(e) => setSelectedIntent(e.target.value)}
                   className="bg-navy-950 border border-slate-700 text-slate-300 text-xs rounded-lg px-3 py-2 focus:outline-none focus:border-brand-400"
@@ -600,6 +608,7 @@ export default function SeoDashboardPage() {
                 </select>
 
                 <select
+                  aria-label="Filter by geographic modifier"
                   value={selectedModifier}
                   onChange={(e) => setSelectedModifier(e.target.value)}
                   className="bg-navy-950 border border-slate-700 text-slate-300 text-xs rounded-lg px-3 py-2 focus:outline-none focus:border-brand-400"
@@ -644,6 +653,7 @@ export default function SeoDashboardPage() {
                           <Link
                             href={item.targetUrl}
                             target="_blank"
+                            rel="noopener noreferrer"
                             className="text-brand-400 hover:text-brand-300 font-mono text-xs hover:underline flex items-center gap-1.5"
                           >
                             {item.targetUrl}
@@ -693,6 +703,7 @@ export default function SeoDashboardPage() {
                             <Link
                               href={item.targetUrl}
                               target="_blank"
+                              rel="noopener noreferrer"
                               className="px-2.5 py-1 bg-brand-500/10 hover:bg-brand-500/20 border border-brand-500/30 rounded text-xs text-brand-400 transition"
                             >
                               Live Page
@@ -856,6 +867,7 @@ export default function SeoDashboardPage() {
                       Standard Verified NAP
                     </span>
                     <button
+                      type="button"
                       onClick={() =>
                         handleCopy(
                           `MOMO IT TECHNOLOGIES\n4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Andhra Pradesh — 516003, India\nPhone: +91 86398 31132\nEmail: info@momoittechnologies.com\nWebsite: https://www.momoittechnologies.com`,
@@ -886,6 +898,7 @@ Website: https://www.momoittechnologies.com`}
                       Directory Description (200 Words)
                     </span>
                     <button
+                      type="button"
                       onClick={() =>
                         handleCopy(
                           `MOMO IT TECHNOLOGIES is a registered software development company and premier IT training academy based in Kadapa, Andhra Pradesh. We specialize in custom web applications, SaaS development, mobile apps (Flutter), AI software solutions, and QA automation testing pods. Through MOMO Academy, we provide hands-on, job-oriented engineering training in Automation Testing (Selenium 4), Java, Full-Stack Development, and Flutter, with live client internships and verified certificates. Located at 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa. Contact +91 86398 31132 or visit https://www.momoittechnologies.com.`,

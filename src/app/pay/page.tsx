@@ -254,6 +254,7 @@ Billing WhatsApp: ${vendorConfig.whatsappPhone}`;
                   <div className="flex items-center gap-1.5">
                     <span className="font-bold text-white text-sm">{vendorConfig.payee}</span>
                     <button
+                      type="button"
                       onClick={() => handleCopy(vendorConfig.payee, "payee")}
                       className="p-1 hover:bg-white/10 rounded transition-colors text-gray-400 hover:text-white"
                       title="Copy Payee"
@@ -268,6 +269,7 @@ Billing WhatsApp: ${vendorConfig.whatsappPhone}`;
                   <div className="flex items-center gap-1.5">
                     <span className="font-mono font-bold text-amber-300 text-sm">{vendorConfig.upiId}</span>
                     <button
+                      type="button"
                       onClick={() => handleCopy(vendorConfig.upiId, "upi")}
                       className="p-1 hover:bg-white/10 rounded transition-colors text-gray-400 hover:text-white"
                       title="Copy UPI VPA"
@@ -282,6 +284,7 @@ Billing WhatsApp: ${vendorConfig.whatsappPhone}`;
                   <div className="flex items-center gap-1.5">
                     <span className="font-mono font-bold text-white text-sm">{vendorConfig.accountNumber}</span>
                     <button
+                      type="button"
                       onClick={() => handleCopy(vendorConfig.accountNumber, "acc")}
                       className="p-1 hover:bg-white/10 rounded transition-colors text-gray-400 hover:text-white"
                       title="Copy Account Number"
@@ -298,6 +301,7 @@ Billing WhatsApp: ${vendorConfig.whatsappPhone}`;
                       SBI ({vendorConfig.ifscCode})
                     </span>
                     <button
+                      type="button"
                       onClick={() => handleCopy(vendorConfig.ifscCode, "ifsc")}
                       className="p-1 hover:bg-white/10 rounded transition-colors text-gray-400 hover:text-white"
                       title="Copy IFSC"
@@ -351,6 +355,8 @@ Billing WhatsApp: ${vendorConfig.whatsappPhone}`;
                   <img
                     src={qrImageUrl}
                     alt={`UPI QR Code for ₹${effectiveAmount}`}
+                    width={208}
+                    height={208}
                     className="w-full h-full object-contain"
                   />
                 </div>
