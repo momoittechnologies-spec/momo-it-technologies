@@ -122,11 +122,14 @@ export default function Navbar() {
               </div>
               <div className="flex flex-col min-w-0">
                 <span
-                  className={`font-extrabold text-[12px] sm:text-lg lg:text-xl tracking-tight flex items-center gap-1 leading-none font-heading whitespace-nowrap ${
+                  className={`font-extrabold text-[12px] sm:text-lg lg:text-xl tracking-tight flex items-center gap-1.5 leading-none font-heading whitespace-nowrap ${
                     isDarkTheme ? "text-white" : "text-navy-950"
                   }`}
                 >
-                  MOMO <span className="text-electric-500">IT</span> TECHNOLOGIES
+                  MOMO{" "}
+                  <span className={isDarkTheme ? "text-electric-400" : "text-electric-600"}>
+                    IT TECHNOLOGIES
+                  </span>
                 </span>
                 <span
                   className={`text-[8.5px] sm:text-[10px] font-semibold uppercase tracking-wider sm:tracking-widest mt-0.5 sm:mt-1 truncate ${
