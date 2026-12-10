@@ -41,12 +41,10 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [solutionsDropdownOpen, setSolutionsDropdownOpen] = useState(false);
   const [industriesDropdownOpen, setIndustriesDropdownOpen] = useState(false);
-  const [workDropdownOpen, setWorkDropdownOpen] = useState(false);
   const pathname = usePathname();
 
   const solutionsTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const industriesTimeoutRef = useRef<NodeJS.Timeout | null>(null);
-  const workTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -60,7 +58,6 @@ export default function Navbar() {
     setMobileMenuOpen(false);
     setSolutionsDropdownOpen(false);
     setIndustriesDropdownOpen(false);
-    setWorkDropdownOpen(false);
   }, [pathname]);
 
   const handleSolutionsEnter = () => {
@@ -80,16 +77,6 @@ export default function Navbar() {
   const handleIndustriesLeave = () => {
     industriesTimeoutRef.current = setTimeout(() => {
       setIndustriesDropdownOpen(false);
-    }, 150);
-  };
-
-  const handleWorkEnter = () => {
-    if (workTimeoutRef.current) clearTimeout(workTimeoutRef.current);
-    setWorkDropdownOpen(true);
-  };
-  const handleWorkLeave = () => {
-    workTimeoutRef.current = setTimeout(() => {
-      setWorkDropdownOpen(false);
     }, 150);
   };
 
@@ -421,94 +408,7 @@ export default function Navbar() {
                 )}
               </div>
 
-              {/* 3. Our Work */}
-              <div
-                className="relative"
-                onMouseEnter={handleWorkEnter}
-                onMouseLeave={handleWorkLeave}
-              >
-                <Link
-                  href="/case-studies"
-                  className={`flex items-center gap-1 px-3 py-2 rounded-lg transition-colors cursor-pointer ${
-                    pathname.startsWith("/case-studies")
-                      ? isDarkTheme
-                        ? "text-cyan-400 bg-white/10 font-semibold"
-                        : "text-electric-600 bg-electric-50 font-semibold"
-                      : isDarkTheme
-                        ? "text-gray-300 hover:text-white hover:bg-white/5"
-                        : "text-gray-700 hover:text-electric-600 hover:bg-gray-50"
-                  }`}
-                  aria-expanded={workDropdownOpen}
-                >
-                  <span>Our Work</span>
-                  <ChevronDown
-                    className={`w-4 h-4 transition-transform duration-200 ${
-                      workDropdownOpen
-                        ? isDarkTheme
-                          ? "rotate-180 text-cyan-400"
-                          : "rotate-180 text-electric-600"
-                        : "text-gray-400"
-                    }`}
-                  />
-                </Link>
-
-                {workDropdownOpen && (
-                  <div className="absolute top-full left-0 w-[352px] bg-white rounded-2xl shadow-2xl border border-gray-100 p-3 space-y-1 transition-all duration-200">
-                    <Link
-                      href="/case-studies/reviewsmart-ai"
-                      className="p-3 rounded-xl hover:bg-cyan-50/60 transition-colors block group border border-transparent hover:border-cyan-100"
-                    >
-                      <div className="text-xs font-bold text-navy-950 group-hover:text-cyan-700 flex items-center justify-between">
-                        <span>ReviewSmart AI</span>
-                        <span className="text-[10px] text-cyan-700 bg-cyan-100/70 font-semibold px-2 py-0.5 rounded-full font-mono">
-                          In-House SaaS
-                        </span>
-                      </div>
-                      <span className="text-[11px] text-gray-500 mt-0.5 block">
-                        Intelligent Google review acceleration &amp; smart QR funnels.
-                      </span>
-                    </Link>
-
-                    <Link
-                      href="/case-studies/as-refrigerations"
-                      className="p-3 rounded-xl hover:bg-electric-50/60 transition-colors block group"
-                    >
-                      <div className="text-xs font-bold text-navy-950 group-hover:text-electric-600 flex items-center justify-between">
-                        <span>AS REFRIGERATIONS</span>
-                        <span className="text-[10px] text-emerald-700 font-mono">0% UPI</span>
-                      </div>
-                      <span className="text-[11px] text-gray-500 mt-0.5 block">
-                        Multi-city appliance service &amp; HVAC dispatch platform.
-                      </span>
-                    </Link>
-
-                    <Link
-                      href="/case-studies/mana-tours"
-                      className="p-3 rounded-xl hover:bg-electric-50/60 transition-colors block group"
-                    >
-                      <div className="text-xs font-bold text-navy-950 group-hover:text-electric-600 flex items-center justify-between">
-                        <span>MANA Tours &amp; Travels</span>
-                        <span className="text-[10px] text-amber-600 font-bold">5.0★</span>
-                      </div>
-                      <span className="text-[11px] text-gray-500 mt-0.5 block">
-                        Automated cab booking &amp; WhatsApp fleet dispatch.
-                      </span>
-                    </Link>
-
-                    <div className="pt-2 border-t border-gray-100 px-3 py-1">
-                      <Link
-                        href="/case-studies"
-                        className="text-xs font-bold text-electric-600 hover:text-electric-700 flex items-center justify-between"
-                      >
-                        <span>Explore All Production Work</span>
-                        <ArrowRight className="w-3 h-3" />
-                      </Link>
-                    </div>
-                  </div>
-                )}
-              </div>
-
-              {/* 4. Academy (Talent Lab) */}
+              {/* 3. Academy (Talent Lab) */}
               <Link
                 href="/academy"
                 className={`flex items-center gap-1.5 px-3 py-2 rounded-lg transition-colors ${
