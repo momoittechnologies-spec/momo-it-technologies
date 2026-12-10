@@ -5,143 +5,133 @@ import {
   Car,
   Utensils,
   ShoppingBag,
-  Building2,
   Stethoscope,
   GraduationCap,
   Briefcase,
-  ArrowRight,
-  Sparkles,
+  ArrowUpRight,
 } from "lucide-react";
 
 const industries = [
   {
     icon: Wrench,
     title: "Field Services & HVAC Maintenance",
-    desc: "Multi-city technician dispatch, 0% commission dynamic NPCI UPI QR payments, and dual native app shells.",
-    example: "AS REFRIGERATIONS (Kadapa & Bangalore)",
+    desc: "Multi-city technician dispatch, 0% commission dynamic NPCI UPI QR settlement, and customer/partner mobile apps.",
+    example: "AS REFRIGERATIONS",
     href: "/case-studies/as-refrigerations",
-    badge: "Production Case Study",
   },
   {
     icon: Car,
-    title: "Travel, Transport & Fleet Logistics",
-    desc: "Automated booking portals, real-time driver dispatch, route pricing calculators, and instant WhatsApp ticketing.",
+    title: "Travel, Mobility & Fleet Logistics",
+    desc: "Automated cab reservation portals, outstation route calculation, and instant WhatsApp dispatch confirmation.",
     example: "MANA Tours & Travels",
     href: "/case-studies/mana-tours",
-    badge: "Production Case Study",
   },
   {
     icon: ShoppingBag,
     title: "Retail, Wholesale & E-Commerce",
-    desc: "Omnichannel inventory sync, dynamic UPI QR checkout counters, barcode tracking, and automated GST billing.",
-    example: "Direct Next.js Storefronts & B2B Portals",
+    desc: "Direct Next.js storefronts, omnichannel inventory sync, dynamic UPI QR counters, and GST billing.",
+    example: "E-Commerce & POS Systems",
     href: "/services/ecommerce-development",
-    badge: "High-Conversion",
   },
   {
     icon: Utensils,
-    title: "Food Services & Cloud Kitchens",
-    desc: "Direct online ordering PWAs, Kitchen Display Systems (KDS), and thermal POS printing bypassing 30% aggregator commissions.",
-    example: "Restaurant POS & Ordering Systems",
-    href: "/services/business-software",
-    badge: "Zero-Commission",
+    title: "Hospitality, Dining & Cloud Kitchens",
+    desc: "Direct ordering PWAs, Kitchen Display Systems, and ReviewSmart AI QR standees bypassing 30% marketplace cuts.",
+    example: "ReviewSmart AI + POS",
+    href: "/case-studies/reviewsmart-ai",
   },
   {
     icon: Stethoscope,
-    title: "Healthcare & Clinical Management",
-    desc: "Patient appointment scheduling, secure digital health records, lab test booking, and automated WhatsApp report dispatch.",
-    example: "Clinic Management & Tele-Consult Portals",
+    title: "Healthcare, Clinics & Diagnostics",
+    desc: "Appointment scheduling, digital lab report workflows, patient CRM, and automated WhatsApp follow-up.",
+    example: "Clinical Portals",
     href: "/services/software-development",
-    badge: "HIPAA Compliant",
   },
   {
     icon: GraduationCap,
-    title: "Education & Learning Systems",
-    desc: "Student admissions CRM, verified certificate registries, online batch management, and automated fee reminders.",
-    example: "MOMO Academy & Regional Institutes",
+    title: "Education & Career Academies",
+    desc: "Admissions pipelines, LMS tracking, batch operations, and public certificate verification registries.",
+    example: "MOMO Academy Portal",
     href: "/academy",
-    badge: "Talent Platform",
   },
   {
     icon: Briefcase,
-    title: "Professional Services & Corporate Ops",
-    desc: "Custom CRM pipelines, automated client billing, NDA and contract signing workflows, and dedicated client portals.",
-    example: "Corporate ERP & Workflow Automation",
-    href: "/services/software-development",
-    badge: "Enterprise",
+    title: "Professional Services & Enterprise Ops",
+    desc: "Bespoke internal ERPs, multi-role access control, automated client billing, and executive reporting dashboards.",
+    example: "Custom Enterprise ERP",
+    href: "/services/business-software",
   },
 ];
 
 export default function IndustriesServed() {
   return (
-    <section id="industries" className="py-20 lg:py-28 bg-slate-50/60 border-y border-gray-200/60 bg-cyber-grid relative">
+    <section id="industries" className="py-20 lg:py-28 bg-slate-50 border-b border-slate-200">
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3 border border-blue-200/80 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Domain Precision</span>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="max-w-2xl">
+            <div className="text-xs font-mono font-semibold uppercase tracking-[0.16em] text-blue-600 mb-3">
+              05 / Industry Domains
+            </div>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight font-heading">
+              Domain software engineered around real operations.
+            </h2>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-950 tracking-tight">
-            Tailored Digital Solutions for High-Growth Industries
-          </h2>
-          <p className="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
-            We don&apos;t build generic software. We engineer domain-specific systems that solve the exact operational hurdles and revenue bottlenecks of your industry.
+          <p className="text-sm text-slate-600 max-w-md leading-relaxed">
+            Rather than adapting generic templates, we build industry-specific workflows that eliminate manual bottlenecks and marketplace commissions.
           </p>
         </div>
 
-        {/* 3D Bento Grid Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 2xl:gap-8">
-          {industries.map((ind, i) => {
-            const isFeatured = i === 0 || i === 1;
+        {/* Clean 2-Column Editorial Directory Matrix */}
+        <div className="grid grid-cols-1 md:grid-cols-2 rounded-2xl border border-slate-200 bg-white overflow-hidden divide-y md:divide-y-0 md:gap-px md:bg-slate-200">
+          {industries.map((ind) => {
+            const Icon = ind.icon;
             return (
-              <div
-                key={i}
-                className={`bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/90 shadow-3d-card card-3d-lift flex flex-col justify-between group relative overflow-hidden transition-all ${
-                  isFeatured ? "border-blue-200/80" : ""
-                }`}
+              <Link
+                key={ind.title}
+                href={ind.href}
+                className="bg-white p-6 sm:p-8 flex items-start justify-between gap-5 hover:bg-slate-50 transition-colors group"
               >
-                {/* Luminous corner spotlight on hover */}
-                <div className="absolute -top-10 -right-10 w-32 h-32 bg-blue-400/10 rounded-full blur-2xl pointer-events-none group-hover:bg-blue-400/20 transition-all duration-300" />
-
-                <div className="relative z-10">
-                  <div className="flex items-center justify-between gap-4 mb-5">
-                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-slate-50 to-blue-50 text-blue-700 flex items-center justify-center border border-blue-200/60 shadow-xs group-hover:scale-110 transition-transform">
-                      <ind.icon className="w-6 h-6" />
+                <div className="flex items-start gap-4 min-w-0">
+                  <div className="w-10 h-10 rounded-lg bg-slate-100 text-slate-900 flex items-center justify-center shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-2 mb-1">
+                      <h3 className="text-base sm:text-lg font-bold text-slate-950 font-heading group-hover:text-blue-600 transition-colors">
+                        {ind.title}
+                      </h3>
                     </div>
-                    <span
-                      className={`text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${
-                        isFeatured
-                          ? "bg-blue-100 text-blue-800 border-blue-200"
-                          : "bg-gray-100 text-gray-700 border-gray-200"
-                      }`}
-                    >
-                      {ind.badge}
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-2.5">
+                      {ind.desc}
+                    </p>
+                    <span className="text-[11px] font-mono text-slate-500">
+                      Reference: {ind.example}
                     </span>
                   </div>
-
-                  <h3 className="text-lg sm:text-xl font-extrabold text-navy-950 mb-2 group-hover:text-electric transition-colors">
-                    {ind.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-6">
-                    {ind.desc}
-                  </p>
                 </div>
-
-                <div className="relative z-10 pt-4 border-t border-gray-100 flex items-center justify-between">
-                  <div className="text-[11px] text-gray-500 font-mono truncate max-w-[200px]">
-                    {ind.example}
-                  </div>
-                  <Link
-                    href={ind.href}
-                    className="inline-flex items-center gap-1 text-xs font-bold text-navy-950 hover:text-electric transition-colors"
-                  >
-                    <span>View</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
-              </div>
+                <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 shrink-0 mt-1 transition-colors" />
+              </Link>
             );
           })}
+
+          {/* Final Grid Anchor Slot */}
+          <Link
+            href="/contact"
+            className="bg-slate-950 text-white p-6 sm:p-8 flex items-center justify-between gap-5 hover:bg-slate-900 transition-colors group"
+          >
+            <div>
+              <div className="text-[11px] font-mono text-cyan-400 uppercase tracking-wider mb-1">
+                Custom Architecture
+              </div>
+              <div className="text-lg font-bold font-heading">
+                Need a specialized workflow for your industry?
+              </div>
+              <p className="text-xs text-slate-400 mt-1">
+                Schedule a 30-minute technical discovery call with our engineering leads.
+              </p>
+            </div>
+            <ArrowUpRight className="w-5 h-5 text-cyan-400 shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          </Link>
         </div>
       </div>
     </section>

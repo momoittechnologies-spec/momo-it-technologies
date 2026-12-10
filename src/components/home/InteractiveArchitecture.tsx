@@ -12,7 +12,6 @@ import {
   ArrowRight,
   Layers,
   Lock,
-  Sparkles,
   CheckCircle2,
   Terminal,
 } from "lucide-react";
@@ -126,20 +125,16 @@ export default function InteractiveArchitecture() {
   const [activeNode, setActiveNode] = useState<ArchNode>(architectureNodes[0]);
 
   return (
-    <section className="py-20 lg:py-28 bg-navy-950 text-white relative overflow-hidden bg-cyber-grid">
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4/5 h-[650px] bg-blue-500/10 rounded-full blur-[160px] pointer-events-none -z-10" />
-
+    <section className="py-20 lg:py-28 bg-[#040a18] text-white border-y border-white/10">
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/20 text-cyan-300 text-xs font-mono font-bold uppercase tracking-wider mb-3 border border-blue-500/30 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
-            <span>Under The Hood</span>
+          <div className="text-xs font-mono font-semibold uppercase tracking-[0.16em] text-cyan-400 mb-3">
+            01 / Interactive Systems Spec
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight font-heading">
             Interactive Enterprise Architecture Blueprint
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-gray-300 leading-relaxed">
+          <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
             Click through our 6-layer production stack to inspect how data flows securely from the edge to transactional storage and autonomous AI agents.
           </p>
         </div>

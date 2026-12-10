@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { HelpCircle, ChevronDown, Sparkles, ArrowRight } from "lucide-react";
+import { ChevronDown, ArrowRight } from "lucide-react";
 
 export const homeFaqs = [
   {
@@ -64,74 +64,75 @@ export default function HomeFaq() {
   };
 
   return (
-    <section id="faq" className="py-20 lg:py-28 bg-white relative overflow-hidden bg-cyber-grid">
+    <section id="faq" className="py-20 lg:py-28 bg-white border-b border-slate-200">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="max-w-4xl 2xl:max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3 border border-blue-200/80 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>High-Intent Clarity</span>
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-950 tracking-tight">
-            Frequently Asked Questions
-          </h2>
-          <p className="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
-            Direct, factual answers to common questions about our software development process, intellectual property rights, and engineering standards.
-          </p>
-        </div>
+      <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          {/* Left Sticky Header */}
+          <div className="lg:col-span-4 lg:sticky lg:top-28">
+            <div className="text-xs font-mono font-semibold uppercase tracking-[0.16em] text-blue-600 mb-3">
+              08 / Questions &amp; Answers
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-950 tracking-tight font-heading leading-tight">
+              Frequently asked questions.
+            </h2>
+            <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+              Clear answers regarding project pricing, source code ownership, automated QA, and ongoing support.
+            </p>
 
-        <div className="space-y-3.5">
-          {homeFaqs.map((faq, i) => {
-            const isOpen = openIndex === i;
-            return (
-              <div
-                key={i}
-                className="bg-slate-50/80 rounded-2xl border border-gray-200/80 shadow-xs transition-all overflow-hidden"
-              >
-                <button
-                  onClick={() => toggleFaq(i)}
-                  className="w-full p-5 sm:p-6 text-left flex items-start justify-between gap-4 cursor-pointer focus:outline-none"
-                  aria-expanded={isOpen}
-                >
-                  <span className="text-base sm:text-lg font-bold text-navy-950 flex items-start gap-3">
-                    <span className="text-xs font-mono font-bold text-blue-600 bg-blue-100/70 px-2 py-0.5 rounded-md mt-0.5 shrink-0">
-                      Q{i + 1}
-                    </span>
-                    <span>{faq.q}</span>
-                  </span>
-                  <div
-                    className={`w-7 h-7 rounded-lg bg-white border border-gray-200 flex items-center justify-center shrink-0 transition-transform duration-200 ${
-                      isOpen ? "rotate-180 bg-blue-50 border-blue-300 text-blue-700" : "text-gray-500"
-                    }`}
-                  >
-                    <ChevronDown className="w-4 h-4" />
-                  </div>
-                </button>
-
-                {isOpen && (
-                  <div className="px-5 pb-6 sm:px-6 sm:pb-7 text-xs sm:text-sm text-gray-600 leading-relaxed pl-13 sm:pl-14 border-t border-gray-100 pt-3">
-                    {faq.a}
-                  </div>
-                )}
+            <div className="mt-8 p-5 rounded-xl bg-slate-50 border border-slate-200">
+              <div className="text-sm font-bold text-slate-950 mb-1">
+                Need a custom NDA or architecture review?
               </div>
-            );
-          })}
-        </div>
+              <p className="text-xs text-slate-600 mb-3">
+                Speak directly with our lead engineers about your requirements.
+              </p>
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:text-blue-700"
+              >
+                <span>Schedule Discovery Call</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          </div>
 
-        <div className="mt-12 text-center p-6 rounded-2xl bg-slate-50 border border-gray-200/80">
-          <p className="text-sm font-semibold text-navy-950 mb-2">
-            Have a specific architecture question or custom NDA requirement?
-          </p>
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-electric hover:underline underline-offset-4"
-          >
-            <span>Speak Directly with an Engineering Lead</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </Link>
+          {/* Right Minimalist Hairline Accordion */}
+          <div className="lg:col-span-8 border-t border-slate-200 divide-y divide-slate-200">
+            {homeFaqs.map((faq, i) => {
+              const isOpen = openIndex === i;
+              return (
+                <div key={i} className="py-1">
+                  <button
+                    onClick={() => toggleFaq(i)}
+                    className="w-full py-5 text-left flex items-start justify-between gap-4 cursor-pointer focus:outline-none group"
+                    aria-expanded={isOpen}
+                  >
+                    <span className="text-base sm:text-lg font-bold text-slate-950 group-hover:text-blue-600 transition-colors flex items-baseline gap-3 font-heading">
+                      <span className="text-xs font-mono font-semibold text-slate-400 shrink-0">
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <span>{faq.q}</span>
+                    </span>
+                    <ChevronDown
+                      className={`w-5 h-5 shrink-0 mt-1 transition-transform duration-200 ${
+                        isOpen ? "rotate-180 text-blue-600" : "text-slate-400"
+                      }`}
+                    />
+                  </button>
+
+                  {isOpen && (
+                    <div className="pb-5 pl-7 sm:pl-8 pr-6 text-sm text-slate-600 leading-relaxed">
+                      {faq.a}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>

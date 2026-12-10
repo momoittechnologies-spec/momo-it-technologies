@@ -1,6 +1,4 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import {
   Code2,
@@ -8,105 +6,84 @@ import {
   Smartphone,
   Cloud,
   ArrowRight,
-  Sparkles,
-  CheckCircle2,
-  Layers,
-  ShieldCheck,
-  ChevronRight,
-  Terminal,
-  Cpu,
-  RefreshCw,
-  ShoppingBag,
-  TestTube2,
-  Zap,
+  ArrowUpRight,
+  Calculator,
 } from "lucide-react";
 
 const pillars = [
   {
-    id: "pillar-1",
     num: "01",
     title: "Custom Software & SaaS Platforms",
-    badge: "Core Engineering",
-    tagline: "High-concurrency web platforms, multi-tenant SaaS, and modern microservices.",
+    subtitle: "Multi-tenant web systems, APIs, and modern cloud microservices.",
     description:
-      "We design and engineer enterprise-grade web applications and scalable SaaS systems using modern stacks like Next.js 15, React 19, TypeScript, and Spring Boot. Every platform features sub-second edge TTFB, clean domain architecture, and automated cloud sync.",
+      "We architect and ship scalable web applications using Next.js 15, React 19, TypeScript, and Spring Boot—backed by PostgreSQL ACID schemas, strict type safety, and edge performance.",
     icon: Code2,
-    accentColor: "from-blue-600 to-indigo-600",
-    bgHover: "hover:border-blue-400/80",
     features: [
-      "Multi-Tenant SaaS Architecture & Subscriptions",
-      "Next.js 15 App Router & React 19 SSR",
-      "Enterprise Backends: Java 21, Spring Boot 3 & Node.js",
-      "ACID Storage with PostgreSQL & Supabase Edge",
+      "Multi-Tenant SaaS & Subscription Billing",
+      "Next.js 15 App Router & Edge Rendering",
+      "Java 21, Spring Boot 3 & Node.js Backends",
+      "PostgreSQL & Supabase Row-Level Security",
     ],
-    tech: ["Next.js 15", "React 19", "TypeScript", "Spring Boot", "PostgreSQL", "Supabase"],
+    tech: ["Next.js 15", "React 19", "TypeScript", "Spring Boot", "PostgreSQL"],
     primaryLink: "/services/web-development",
+    primaryLabel: "Web & SaaS Engineering",
     secondaryLink: "/services/software-development",
-    secondaryLabel: "Legacy Modernisation",
+    secondaryLabel: "Enterprise Systems",
   },
   {
-    id: "pillar-2",
     num: "02",
     title: "AI Solutions & Intelligent Automation",
-    badge: "Frontier AI",
-    tagline: "Autonomous agent workflows, private enterprise RAG, and WhatsApp AI bots.",
+    subtitle: "Agentic workflows, enterprise RAG, and automated WhatsApp pipelines.",
     description:
-      "Transform manual bottlenecks into intelligent automated operations. We integrate frontier LLMs (Gemini Pro, OpenAI), LangChain, and LangGraph into your operational workflows—from 24/7 WhatsApp customer booking to document intelligence and predictive dashboards.",
+      "Turn manual bottlenecks into autonomous operations. We deploy structured LLM tool-calling agents, private document RAG over your databases, and 24/7 WhatsApp Business workflows.",
     icon: Bot,
-    accentColor: "from-indigo-600 to-violet-600",
-    bgHover: "hover:border-indigo-400/80",
     features: [
-      "Autonomous Multi-Agent Systems & LangGraph Workflows",
-      "Enterprise Retrieval-Augmented Generation (RAG)",
-      "WhatsApp & Voice Conversational AI Engines",
-      "Intelligent Document Processing & OCR Pipelines",
+      "Structured Agentic Workflows & Tool Calling",
+      "Enterprise RAG & pgvector Retrieval",
+      "WhatsApp Cloud API Customer Automation",
+      "OCR & Automated Invoice/Document Pipelines",
     ],
-    tech: ["Gemini 2.0", "LangChain", "Python", "FastAPI", "pgvector", "WhatsApp Cloud API"],
+    tech: ["Gemini API", "LangGraph", "Python", "FastAPI", "pgvector"],
     primaryLink: "/services/ai-automation",
+    primaryLabel: "AI & Automation",
     secondaryLink: "/services/business-software",
-    secondaryLabel: "Business Automation ERP",
+    secondaryLabel: "Business ERPs",
   },
   {
-    id: "pillar-3",
     num: "03",
     title: "Mobile Applications & Quality Engineering",
-    badge: "Mobile & Testing",
-    tagline: "Cross-platform 60 FPS mobile apps backed by rigorous automated QA pods.",
+    subtitle: "Cross-platform mobile apps paired with CI/CD automated QA pods.",
     description:
-      "Ship native iOS and Android apps with Google Flutter, connected to real-time cloud data and offline caching. Our dedicated SDET QA pods deploy automated test suites with Selenium WebDriver 4 and Playwright, guaranteeing zero production regressions.",
+      "Ship fluid iOS and Android applications from a single Dart/Flutter codebase with offline sync, backed by dedicated SDET QA pods running Playwright and Selenium 4 test suites.",
     icon: Smartphone,
-    accentColor: "from-violet-600 to-purple-600",
-    bgHover: "hover:border-purple-400/80",
     features: [
-      "Cross-Platform Flutter 3.x iOS & Android Native Apps",
-      "Offline Sync, Biometric Auth & Push Notifications",
-      "Selenium WebDriver 4 & Playwright CI/CD Test Suites",
-      "API Contract Verification with RestAssured & Postman",
+      "Flutter 3.x iOS & Android Native Builds",
+      "Offline Caching, Biometrics & Push Alerts",
+      "Playwright & Selenium 4 CI/CD Suites",
+      "RestAssured API Contract Verification",
     ],
-    tech: ["Flutter", "Dart", "Selenium 4", "Playwright", "Appium", "RestAssured"],
+    tech: ["Flutter", "Dart", "Playwright", "Selenium 4", "RestAssured"],
     primaryLink: "/services/mobile-app-development",
+    primaryLabel: "Mobile Engineering",
     secondaryLink: "/services/qa-automation",
-    secondaryLabel: "Enterprise QA Testing",
+    secondaryLabel: "QA Automation Pods",
   },
   {
-    id: "pillar-4",
     num: "04",
-    title: "Cloud Infrastructure & Digital Growth",
-    badge: "Cloud & Commerce",
-    tagline: "Containerized deployments, high-conversion storefronts, and 24/7 reliability.",
+    title: "Cloud Infrastructure, Commerce & POS",
+    subtitle: "Containerized cloud releases, custom storefronts, and billing hardware.",
     description:
-      "From zero-downtime Docker container orchestration and Vercel Edge caching to custom Next.js eCommerce storefronts and POS billing engines with thermal printer hardware support. Engineered for fast commercial execution.",
+      "Reliable Docker deployments, zero-commission dynamic NPCI UPI checkout flows, custom storefronts, and ESC/POS thermal billing software engineered for commercial throughput.",
     icon: Cloud,
-    accentColor: "from-cyan-600 to-teal-600",
-    bgHover: "hover:border-cyan-400/80",
     features: [
-      "Docker Containerization & Zero-Downtime Cloud Releases",
-      "Custom E-Commerce Platforms & Dynamic UPI Checkout",
-      "ESC/POS Thermal Printing Billing Software (58mm/80mm)",
-      "SEO Technical Architecture & 95+ Core Web Vitals",
+      "Docker Orchestration & Zero-Downtime Releases",
+      "Custom E-Commerce & Direct NPCI UPI Checkout",
+      "58mm/80mm ESC/POS Thermal Receipt Engines",
+      "Technical SEO & Core Web Vitals Optimization",
     ],
-    tech: ["Docker", "Vercel Edge", "AWS", "Next.js", "Redis", "ESC/POS"],
+    tech: ["Docker", "Vercel Edge", "AWS", "Redis", "ESC/POS"],
     primaryLink: "/architecture",
+    primaryLabel: "Systems Architecture",
     secondaryLink: "/services/ecommerce-development",
     secondaryLabel: "E-Commerce Platforms",
   },
@@ -114,138 +91,125 @@ const pillars = [
 
 export default function ServicesGrid() {
   return (
-    <section id="services" className="py-20 lg:py-28 bg-slate-50/60 border-b border-gray-100 bg-cyber-grid relative">
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-3/4 h-[500px] bg-blue-300/10 rounded-full blur-[140px] pointer-events-none -z-10" />
-
+    <section id="services" className="py-20 lg:py-28 bg-white border-b border-slate-200">
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3 border border-blue-200/80 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Four Specialized Delivery Pillars</span>
-          </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-950 tracking-tight">
-            What We Build &amp; Engineer
-          </h2>
-          <p className="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
-            We operate as dedicated software engineering pods rather than generalized ticket-takers. Every system is architected for scalability, strict type safety, and automated test coverage.
-          </p>
-        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          {/* Sticky Editorial Left Column */}
+          <div className="lg:col-span-5 lg:sticky lg:top-28">
+            <div className="text-xs font-mono font-semibold uppercase tracking-[0.16em] text-blue-600 mb-3">
+              01 / Engineering Capabilities
+            </div>
+            <h2 className="text-3xl sm:text-4xl xl:text-[44px] font-extrabold text-slate-950 tracking-tight leading-[1.12] font-heading">
+              Systems built for production load, not prototypes.
+            </h2>
+            <p className="mt-5 text-base text-slate-600 leading-relaxed max-w-md">
+              We operate as dedicated engineering pods rather than ticket-takers. Every system is engineered with clean domain models, automated tests, and 100% source code ownership.
+            </p>
 
-        {/* 4 Pillars Bento Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 2xl:gap-10">
-          {pillars.map((pillar) => {
-            const Icon = pillar.icon;
-            return (
-              <div
-                key={pillar.id}
-                className={`bg-white rounded-3xl p-8 sm:p-10 border border-gray-200/90 shadow-3d-card card-3d-lift flex flex-col justify-between group relative overflow-hidden transition-all ${pillar.bgHover}`}
+            {/* Key Quick Actions */}
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <Link
+                href="/services"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-950 hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm transition-colors"
               >
-                {/* Luminous corner spotlight on hover */}
-                <div className="absolute -top-12 -right-12 w-40 h-40 bg-blue-400/10 rounded-full blur-2xl pointer-events-none group-hover:bg-blue-400/20 transition-all duration-500" />
+                <span>Explore All 10 Disciplines</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/services#estimator"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-semibold text-xs sm:text-sm border border-slate-200 transition-colors"
+              >
+                <Calculator className="w-4 h-4 text-blue-600" />
+                <span>Scope Calculator</span>
+              </Link>
+            </div>
 
-                {/* Top specular accent border */}
-                <div
-                  className={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${pillar.accentColor} opacity-90 group-hover:h-2 transition-all duration-300`}
-                />
+            <div className="mt-10 pt-6 border-t border-slate-200 grid grid-cols-2 gap-6 max-w-sm">
+              <div>
+                <div className="text-2xl font-extrabold text-slate-950 font-heading">2-Week</div>
+                <div className="text-xs text-slate-500 mt-0.5">Verified Agile Sprint Cadence</div>
+              </div>
+              <div>
+                <div className="text-2xl font-extrabold text-slate-950 font-heading">100%</div>
+                <div className="text-xs text-slate-500 mt-0.5">Client Repository Ownership</div>
+              </div>
+            </div>
+          </div>
 
-                <div className="relative z-10">
-                  <div className="flex items-center justify-between gap-4 mb-6">
-                    <div className="flex items-center gap-3">
-                      <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-slate-50 to-blue-50 flex items-center justify-center border border-gray-200/80 shadow-xs group-hover:scale-110 transition-transform duration-300">
-                        <Icon className="w-6 h-6 text-navy-950" />
+          {/* Right Architectural Capability List */}
+          <div className="lg:col-span-7 space-y-6">
+            {pillars.map((pillar) => {
+              const Icon = pillar.icon;
+              return (
+                <article
+                  key={pillar.num}
+                  className="rounded-2xl border border-slate-200 bg-white hover:border-blue-600/40 hover:bg-slate-50/40 p-6 sm:p-8 transition-all duration-200 group"
+                >
+                  <div className="flex items-start justify-between gap-4 mb-4">
+                    <div className="flex items-center gap-3.5">
+                      <div className="w-11 h-11 rounded-xl bg-slate-950 text-white flex items-center justify-center shrink-0 group-hover:bg-blue-600 transition-colors">
+                        <Icon className="w-5 h-5" />
                       </div>
-                      <span className="text-2xl font-black text-gray-300 font-mono">
-                        {pillar.num}
-                      </span>
+                      <div>
+                        <span className="text-[11px] font-mono font-semibold text-blue-600 uppercase tracking-wider block">
+                          Pillar {pillar.num}
+                        </span>
+                        <h3 className="text-xl font-bold text-slate-950 tracking-tight font-heading">
+                          {pillar.title}
+                        </h3>
+                      </div>
                     </div>
-                    <span className="text-[11px] font-bold px-3 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-200/80 shadow-xs">
-                      {pillar.badge}
-                    </span>
                   </div>
 
-                  <h3 className="text-xl sm:text-2xl font-extrabold text-navy-950 mb-2 group-hover:text-electric transition-colors">
-                    {pillar.title}
-                  </h3>
-                  <p className="text-xs font-semibold text-blue-700 mb-3 font-mono">
-                    {pillar.tagline}
+                  <p className="text-sm font-medium text-slate-800 mb-2">
+                    {pillar.subtitle}
                   </p>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-6">
+                  <p className="text-sm text-slate-600 leading-relaxed mb-5">
                     {pillar.description}
                   </p>
 
-                  {/* Capabilities List */}
-                  <div className="space-y-2.5 mb-6 bg-slate-50/70 p-4 rounded-2xl border border-gray-200/60">
-                    <div className="text-[11px] font-mono font-bold uppercase tracking-wider text-gray-500 mb-1">
-                      Key Engineering Capabilities
-                    </div>
+                  {/* Compact 2-Col Feature Specs */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 py-4 border-y border-slate-100 mb-5">
                     {pillar.features.map((feat, idx) => (
-                      <div key={idx} className="flex items-start gap-2.5 text-xs text-gray-700">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 shrink-0 mt-0.5" />
+                      <div key={idx} className="flex items-center gap-2 text-xs text-slate-700">
+                        <span className="w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0" />
                         <span>{feat}</span>
                       </div>
                     ))}
                   </div>
 
-                  {/* Tech Stack Tags */}
-                  <div className="flex flex-wrap gap-1.5 mb-6">
-                    {pillar.tech.map((t, idx) => (
-                      <span
-                        key={idx}
-                        className="text-[11px] font-mono px-2.5 py-1 rounded-lg bg-gray-100/80 text-gray-700 border border-gray-200/60"
+                  {/* Stack & Action Links */}
+                  <div className="flex flex-wrap items-center justify-between gap-4">
+                    <div className="flex flex-wrap gap-1.5">
+                      {pillar.tech.map((t) => (
+                        <span
+                          key={t}
+                          className="text-[11px] font-mono px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700"
+                        >
+                          {t}
+                        </span>
+                      ))}
+                    </div>
+
+                    <div className="flex items-center gap-4 text-xs font-semibold">
+                      <Link
+                        href={pillar.secondaryLink}
+                        className="text-slate-500 hover:text-slate-900 transition-colors"
                       >
-                        {t}
-                      </span>
-                    ))}
+                        {pillar.secondaryLabel}
+                      </Link>
+                      <Link
+                        href={pillar.primaryLink}
+                        className="inline-flex items-center gap-1 text-blue-600 hover:text-blue-700 transition-colors"
+                      >
+                        <span>{pillar.primaryLabel}</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      </Link>
+                    </div>
                   </div>
-                </div>
-
-                {/* Card Footer Links */}
-                <div className="relative z-10 pt-5 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
-                  <Link
-                    href={pillar.primaryLink}
-                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-navy-950 hover:text-electric transition-colors group/link"
-                  >
-                    <span>Explore Pillar Architecture</span>
-                    <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform" />
-                  </Link>
-
-                  <Link
-                    href={pillar.secondaryLink}
-                    className="text-xs font-semibold text-gray-500 hover:text-blue-700 underline underline-offset-4 transition-colors"
-                  >
-                    {pillar.secondaryLabel} →
-                  </Link>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-
-        {/* All Services Quick Navigation Directory */}
-        <div className="mt-14 p-6 sm:p-8 rounded-3xl bg-white border border-gray-200/80 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <div className="text-sm font-bold text-navy-950 mb-1">
-              Looking for a specific technology discipline or project timeline?
-            </div>
-            <div className="text-xs text-gray-500">
-              Browse all 10 dedicated service specifications or run our interactive Scope &amp; Timeline Estimator.
-            </div>
-          </div>
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
-            <Link
-              href="/services#estimator"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs border border-blue-200 transition-all"
-            >
-              <span>Scope Calculator</span>
-            </Link>
-            <Link
-              href="/services"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-950 hover:bg-navy-900 text-white font-bold text-xs shadow-md transition-all"
-            >
-              <span>View All Engineering Services</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
+                </article>
+              );
+            })}
           </div>
         </div>
       </div>

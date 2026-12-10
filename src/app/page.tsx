@@ -4,9 +4,9 @@ import HeroSection from "@/components/home/HeroSection";
 import TrustStrip from "@/components/home/TrustStrip";
 import ServicesGrid from "@/components/home/ServicesGrid";
 import FlagshipShowcase from "@/components/home/FlagshipShowcase";
-import IndustriesServed from "@/components/home/IndustriesServed";
-import TechEcosystem from "@/components/home/TechEcosystem";
 import ProcessSection from "@/components/home/ProcessSection";
+import TechEcosystem from "@/components/home/TechEcosystem";
+import IndustriesServed from "@/components/home/IndustriesServed";
 import AgencyComparison from "@/components/home/AgencyComparison";
 import ReviewsSection from "@/components/home/ReviewsSection";
 import HomeFaq from "@/components/home/HomeFaq";
@@ -22,40 +22,40 @@ export default function HomePage() {
 
   return (
     <>
-      {/* 1. Premium Digital Product Hero */}
+      {/* 1. Full-Bleed Photographic Hero Slider */}
       <HeroSection />
 
-      {/* 2. Verified Trust Indicators & Production Tech Marquee */}
+      {/* 2. Architectural Credentials Ledger & Monochrome Stack Strip */}
       <TrustStrip />
 
-      {/* 3. Four Core Service Pillars Bento Grid */}
+      {/* 3. Sticky Editorial Capabilities (01) */}
       <ServicesGrid />
 
-      {/* 4. Featured Production Projects (AS Refrigerations & MANA Tours) */}
+      {/* 4. Dark Midnight Production Work & In-House SaaS (02) */}
       <FlagshipShowcase />
 
-      {/* 5. Industry Solutions (7 Verticals) */}
-      <IndustriesServed />
-
-      {/* 6. Engineering Technology Ecosystem (6 Layers) */}
-      <TechEcosystem />
-
-      {/* 7. Disciplined Development Process (4-Step Pipeline) */}
+      {/* 5. Horizontal Delivery Timeline (03) */}
       <ProcessSection />
 
-      {/* 8. Why Choose MOMO IT Technologies (The Engineering Advantage Comparison) */}
+      {/* 6. Interactive Split-Pane Technology Stack Explorer (04) */}
+      <TechEcosystem />
+
+      {/* 7. Domain Directory Matrix (05) */}
+      <IndustriesServed />
+
+      {/* 8. Engineering Standard Comparison Ledger (06) */}
       <AgencyComparison />
 
-      {/* 9. Commercial Client Testimonials & Google Ratings */}
+      {/* 9. Verified Client & Learner Testimonials (07) */}
       <ReviewsSection />
 
-      {/* 10. Business FAQs with Structured Data */}
+      {/* 10. Asymmetric Split FAQ + Schema (08) */}
       <HomeFaq />
 
-      {/* 11. Geographic Footprint (Kadapa HQ & Corridors) */}
+      {/* 11. Regional & Global Delivery Presence */}
       <ServiceRegions />
 
-      {/* 12. Strong Closing Enquiry CTA */}
+      {/* 12. Executive Closing Call to Action */}
       <CtaBanner />
     </>
   );

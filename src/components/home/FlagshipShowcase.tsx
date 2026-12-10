@@ -1,19 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import {
-  ExternalLink,
-  ArrowRight,
-  Star,
-  CheckCircle2,
-  Sparkles,
-  Car,
-  Wrench,
-  Lock,
-  Bot,
-  QrCode,
-  MessageCircle,
-  TrendingUp,
-} from "lucide-react";
+import { ExternalLink, ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { caseStudiesData } from "@/data/caseStudies";
 
 export default function FlagshipShowcase() {
@@ -22,356 +9,277 @@ export default function FlagshipShowcase() {
   const reviewSmart = caseStudiesData.find((c) => c.id === "reviewsmart-ai")!;
 
   return (
-    <section id="featured-work" className="py-20 lg:py-28 bg-white border-b border-gray-100 relative bg-cyber-grid">
+    <section
+      id="featured-work"
+      className="py-20 lg:py-28 bg-[#040a18] text-white border-b border-white/10"
+    >
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3 border border-blue-200/80 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5 text-blue-600" />
-            <span>Featured Software Engineering &amp; Products</span>
+        {/* Editorial Header */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-white/10 mb-12">
+          <div className="max-w-2xl">
+            <div className="text-xs font-mono font-semibold uppercase tracking-[0.16em] text-cyan-400 mb-3">
+              02 / Production Portfolio &amp; SaaS
+            </div>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight font-heading text-white">
+              Commercial software &amp; products running in production.
+            </h2>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-950 tracking-tight">
-            Commercial Software &amp; SaaS Products Engineered by{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-600">
-              MOMO IT Technologies
-            </span>
-          </h2>
-          <p className="mt-4 text-base sm:text-lg text-gray-600">
-            From our own proprietary AI SaaS platforms to mission-critical multi-city field service engines and commercial fleet portals.
-          </p>
+
+          <Link
+            href="/case-studies"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-200 transition-colors shrink-0"
+          >
+            <span>View Full Case Studies</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
         </div>
 
         {/* ============================================================ */}
-        {/* Spotlight Card: ReviewSmart AI (Proprietary In-House SaaS)    */}
+        {/* Featured Proprietary SaaS: ReviewSmart AI                    */}
         {/* ============================================================ */}
-        <div className="mb-12 bg-gradient-to-br from-[#040a18] via-[#08152e] to-[#040a18] rounded-3xl border border-white/10 shadow-2xl p-7 sm:p-10 lg:p-12 text-white relative overflow-hidden group">
-          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-cyan-500/10 rounded-full blur-[140px] pointer-events-none group-hover:bg-cyan-500/15 transition-all duration-700" />
-          
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
-            {/* Left Content (7 Cols) */}
+        <div className="rounded-2xl border border-white/15 bg-white/[0.03] p-6 sm:p-10 lg:p-12 mb-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7 space-y-5">
-              <div className="flex flex-wrap items-center gap-2.5">
-                <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-cyan-400/15 text-cyan-300 border border-cyan-400/30 text-xs font-mono font-bold">
-                  <Bot className="w-3.5 h-3.5 text-cyan-400" />
-                  PROPRIETARY IN-HOUSE AI PRODUCT
+              <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
+                <span className="px-2.5 py-1 rounded-md bg-cyan-400/15 text-cyan-300 border border-cyan-400/30 font-semibold">
+                  PROPRIETARY IN-HOUSE AI SAAS
                 </span>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-mono font-bold">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  Live in Production · reviewsmart.online
+                <span className="inline-flex items-center gap-2 text-emerald-300">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                  Live · reviewsmart.online
                 </span>
               </div>
 
-              <h3 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight font-heading">
-                ReviewSmart AI — Intelligent Google Review Acceleration Platform
+              <h3 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight font-heading text-white">
+                ReviewSmart AI
               </h3>
 
-              <p className="text-sm sm:text-base text-gray-300 leading-relaxed max-w-2xl">
+              <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
                 {reviewSmart.description}
               </p>
 
-              {/* Core Feature Bullet Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-200">
-                  <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
-                  <span>Contactless Smart NFC &amp; QR Tabletop Standees</span>
-                </div>
-                <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-200">
-                  <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
-                  <span>Automated AI Sentiment Routing to Google Business</span>
-                </div>
-                <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-200">
-                  <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
-                  <span>Private Negative Feedback Interception Engine</span>
-                </div>
-                <div className="flex items-center gap-2 text-xs sm:text-sm text-gray-200">
-                  <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
-                  <span>Sub-15s Zero-Friction Customer Mobile Flow</span>
-                </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                {[
+                  "Contactless Smart NFC & QR Standees",
+                  "Automated AI Sentiment Pre-Screening",
+                  "Private Negative Feedback Interception",
+                  "Sub-15s Zero-Login Customer Funnel",
+                ].map((item) => (
+                  <div key={item} className="flex items-center gap-2 text-xs sm:text-sm text-slate-200">
+                    <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
               </div>
 
-              {/* Action Buttons */}
-              <div className="pt-4 flex flex-wrap items-center gap-4">
+              <div className="pt-3 flex flex-wrap items-center gap-3.5">
                 <a
                   href="https://www.reviewsmart.online"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-blue-600/30 transition-all cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs sm:text-sm transition-colors"
                 >
-                  <span>Launch ReviewSmart AI</span>
-                  <ExternalLink className="w-4 h-4" />
+                  <span>Visit reviewsmart.online</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
                 </a>
-
                 <Link
                   href="/case-studies/reviewsmart-ai"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-bold text-xs sm:text-sm border border-white/20 backdrop-blur-md transition-all"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs sm:text-sm border border-white/15 transition-colors"
                 >
-                  <span>Read Product Case Study</span>
-                  <ArrowRight className="w-4 h-4 text-cyan-400" />
+                  <span>Architecture &amp; Case Study</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-cyan-300" />
                 </Link>
               </div>
             </div>
 
-            {/* Right Telemetry / Interactive Visual Box (5 Cols) */}
-            <div className="lg:col-span-5 bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-md space-y-4 font-mono text-xs shadow-inner">
-              <div className="flex items-center justify-between pb-3 border-b border-white/10">
-                <span className="text-cyan-300 font-bold flex items-center gap-1.5">
-                  <QrCode className="w-4 h-4 text-cyan-400" />
-                  <span>REVIEWSMART REPUTATION ENGINE</span>
+            {/* Clean Telemetry Spec Table */}
+            <div className="lg:col-span-5 rounded-xl border border-white/10 bg-[#030712] p-6 font-mono text-xs">
+              <div className="flex items-center justify-between pb-3 mb-4 border-b border-white/10">
+                <span className="text-slate-400 uppercase tracking-wider text-[11px]">
+                  System Specifications
                 </span>
-                <span className="text-emerald-400 font-bold">300%+ Review Surge</span>
+                <span className="text-emerald-400 font-semibold">300%+ Review Velocity</span>
               </div>
 
-              <div className="space-y-2.5 text-xs">
-                <div className="flex justify-between items-center py-1 border-b border-white/5">
-                  <span className="text-gray-400">Target Verticals:</span>
-                  <span className="text-white font-semibold">Clinics, Retail, Food &amp; Auto</span>
+              <dl className="divide-y divide-white/[0.07]">
+                <div className="py-3 flex justify-between gap-4">
+                  <dt className="text-slate-400">Verticals</dt>
+                  <dd className="text-white text-right">Clinics, Retail, Dining &amp; Auto</dd>
                 </div>
-                <div className="flex justify-between items-center py-1 border-b border-white/5">
-                  <span className="text-gray-400">Customer Flow:</span>
-                  <span className="text-cyan-300 font-semibold">Tap NFC / Scan QR → 5★ Google</span>
+                <div className="py-3 flex justify-between gap-4">
+                  <dt className="text-slate-400">Customer Flow</dt>
+                  <dd className="text-cyan-300 text-right">Tap NFC / Scan QR → Google</dd>
                 </div>
-                <div className="flex justify-between items-center py-1 border-b border-white/5">
-                  <span className="text-gray-400">Sentiment Triage:</span>
-                  <span className="text-emerald-400 font-semibold">AI Pre-Screening Enabled</span>
+                <div className="py-3 flex justify-between gap-4">
+                  <dt className="text-slate-400">Triage Engine</dt>
+                  <dd className="text-emerald-300 text-right">AI Sentiment Routing</dd>
                 </div>
-                <div className="flex justify-between items-center py-1">
-                  <span className="text-gray-400">Architecture:</span>
-                  <span className="text-gray-300 font-semibold">Next.js 15 + Gemini AI + Supabase</span>
+                <div className="py-3 flex justify-between gap-4">
+                  <dt className="text-slate-400">Stack</dt>
+                  <dd className="text-slate-200 text-right">Next.js 15 · Gemini · Supabase</dd>
                 </div>
-              </div>
+              </dl>
 
-              <div className="pt-2 text-[11px] text-gray-400 italic">
-                * Developed and owned 100% in-house by MOMO IT TECHNOLOGIES. Available for merchant deployment.
-              </div>
+              <p className="mt-4 pt-3 border-t border-white/10 text-[11px] text-slate-400 font-sans">
+                100% owned and operated in-house by MOMO IT TECHNOLOGIES.
+              </p>
             </div>
           </div>
         </div>
 
-        {/* Client Deployments Grid - 2 Column Editorial Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 2xl:gap-12">
-          
-          {/* Card 1: AS REFRIGERATIONS (Multi-City Field Service) */}
-          <div className="bg-white rounded-3xl border border-gray-200/90 shadow-3d-card card-3d-lift flex flex-col justify-between overflow-hidden group relative">
-            <div className="absolute -top-16 -right-16 w-56 h-56 bg-cyan-400/10 rounded-full blur-3xl pointer-events-none group-hover:bg-cyan-400/20 transition-all duration-500" />
-
-            {/* Browser Frame Top Bar */}
-            <div className="px-5 py-3.5 bg-slate-50 border-b border-gray-200/80 flex items-center justify-between backdrop-blur-md">
-              <div className="flex items-center gap-1.5">
-                <div className="w-2.5 h-2.5 rounded-full bg-red-400 shadow-xs" />
-                <div className="w-2.5 h-2.5 rounded-full bg-yellow-400 shadow-xs" />
-                <div className="w-2.5 h-2.5 rounded-full bg-green-400 shadow-xs" />
-              </div>
-              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-gray-200 text-[11px] text-gray-700 font-mono shadow-xs">
-                <Lock className="w-3 h-3 text-emerald-600" />
-                <span>asrefrigerations.com</span>
-              </div>
-              <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-beacon-pulse" />
-            </div>
-
-            <div className="p-7 sm:p-9 flex-1 flex flex-col justify-between relative z-10">
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-4">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-50 text-cyan-800 text-xs font-bold border border-cyan-200/60 font-mono">
-                    <Wrench className="w-3.5 h-3.5 text-cyan-600" />
-                    Field Operations &amp; HVAC ERP
-                  </span>
-                  <div className="flex items-center gap-1 text-xs font-bold text-amber-600 bg-amber-50 px-2.5 py-1 rounded-full border border-amber-200">
-                    <Star className="w-3 h-3 fill-amber-500 text-amber-500" />
-                    <span>5.0 ★ Client Verified</span>
-                  </div>
-                </div>
-
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-navy-950 group-hover:text-electric transition-colors">
-                  AS REFRIGERATIONS
-                </h3>
-                <p className="text-sm font-semibold text-blue-700 mt-0.5 mb-4">
-                  Multi-City Service &amp; Field Dispatch Platform
-                </p>
-
-                <p className="text-sm text-gray-600 leading-relaxed mb-5">
-                  {asRef.description}
-                </p>
-
-                {/* 3D Simulated Interactive Preview Strip */}
-                <div className="mb-6 p-4 rounded-2xl bg-navy-950 text-white font-mono text-xs border border-white/10 shadow-inner">
-                  <div className="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-[11px] text-gray-400">
-                    <span className="text-cyan-400 font-bold">⚡ NPCI UPI &amp; FIELD ENGINE</span>
-                    <span className="text-emerald-400 font-bold">0% Payment Gateway Fee</span>
-                  </div>
-                  <div className="grid grid-cols-2 gap-2 text-[11px] mb-2.5">
-                    <div className="p-2 rounded-lg bg-white/5 border border-white/5">
-                      <div className="text-[10px] text-gray-400">Dual Hub Routing</div>
-                      <div className="font-bold text-white text-xs mt-0.5">Kadapa ↔ Bangalore</div>
-                    </div>
-                    <div className="p-2 rounded-lg bg-white/5 border border-white/5">
-                      <div className="text-[10px] text-gray-400">Dynamic Payment</div>
-                      <div className="font-bold text-emerald-400 text-xs mt-0.5">₹0 Commission UPI QR</div>
-                    </div>
-                  </div>
-                  <div className="space-y-1.5 text-[11px]">
-                    <div className="text-emerald-400">✓ Dynamic UPI QR: Direct Bank-to-Bank Settlement</div>
-                    <div className="text-cyan-300">✓ Multi-City Hubs: Kadapa (19 Wards) + Bangalore (25 Localities)</div>
-                    <div className="text-gray-300">✓ Sameer Priority 1 Auto Dispatch &amp; ReviewSmart AI Funnel</div>
-                  </div>
-                </div>
-
-                {/* Key Features */}
-                <div className="space-y-2.5 mb-6">
-                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-gray-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span>Multi-city 19 Kadapa wards &amp; 25 Bangalore localities switching</span>
-                  </div>
-                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-gray-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span>Zero-SMS 4-digit PIN authentication eliminating recurring OTP bills</span>
-                  </div>
-                  <div className="flex items-start gap-2.5 text-xs sm:text-sm text-gray-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
-                    <span>Urban Company-grade dual mobile app shells for customers &amp; field technicians</span>
-                  </div>
-                </div>
-
-                {/* Tech Stack Chips */}
-                <div className="flex flex-wrap gap-1.5 mb-6">
-                  {asRef.techStack.map((tech) => (
-                    <span
-                      key={tech}
-                      className="px-2.5 py-1 rounded-lg bg-gray-100 text-navy-950 font-mono text-[11px] font-semibold border border-gray-200/60"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              {/* Action Links */}
-              <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
-                <Link
-                  href="/case-studies/as-refrigerations"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-navy-950 hover:text-electric transition-colors"
-                >
-                  <span>Explore Case Study</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-blue-600" />
-                </Link>
+        {/* ============================================================ */}
+        {/* Commercial Client Deployments (2-Column Architectural Grid)  */}
+        {/* ============================================================ */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          {/* AS REFRIGERATIONS */}
+          <article className="rounded-2xl border border-white/12 bg-white/[0.02] hover:border-white/25 p-7 sm:p-9 flex flex-col justify-between transition-colors">
+            <div>
+              <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+                <span className="text-xs font-mono text-cyan-300 uppercase tracking-wider">
+                  Field Operations &amp; HVAC ERP
+                </span>
                 <a
                   href="https://asrefrigerations.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-xs text-gray-500 hover:text-blue-700 font-semibold transition-colors"
+                  className="inline-flex items-center gap-1 text-xs font-mono text-slate-400 hover:text-white transition-colors"
                 >
-                  <span>Visit Website</span>
-                  <ExternalLink className="w-3 h-3" />
+                  <span>asrefrigerations.com</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
               </div>
-            </div>
-          </div>
 
-          {/* Card 2: Mana Tours & Travels (Mobility & Fleet Booking) */}
-          <div className="bg-white rounded-3xl border border-gray-200/90 shadow-3d-card card-3d-lift flex flex-col justify-between overflow-hidden group relative">
-            <div className="absolute -top-16 -right-16 w-56 h-56 bg-blue-400/10 rounded-full blur-3xl pointer-events-none group-hover:bg-blue-400/20 transition-all duration-500" />
+              <h3 className="text-2xl font-extrabold text-white font-heading mb-1">
+                AS REFRIGERATIONS
+              </h3>
+              <p className="text-sm font-medium text-cyan-300 mb-4">
+                Multi-City Service &amp; Field Dispatch Platform
+              </p>
+              <p className="text-sm text-slate-300 leading-relaxed mb-6">
+                {asRef.description}
+              </p>
 
-            {/* Browser Frame Top Bar */}
-            <div className="px-5 py-3.5 bg-slate-50 border-b border-gray-200/80 flex items-center justify-between backdrop-blur-md">
-              <div className="flex items-center gap-1.5">
-                <div className="w-2.5 h-2.5 rounded-full bg-red-400 shadow-xs" />
-                <div className="w-2.5 h-2.5 rounded-full bg-yellow-400 shadow-xs" />
-                <div className="w-2.5 h-2.5 rounded-full bg-green-400 shadow-xs" />
+              {/* Highlight Metrics Strip */}
+              <div className="grid grid-cols-2 gap-3 p-4 rounded-xl bg-[#030712] border border-white/10 mb-6 font-mono">
+                <div>
+                  <div className="text-[11px] text-slate-400">Dual-Hub Coverage</div>
+                  <div className="text-sm font-bold text-white mt-0.5">44 Wards &amp; Localities</div>
+                </div>
+                <div>
+                  <div className="text-[11px] text-slate-400">NPCI UPI Settlement</div>
+                  <div className="text-sm font-bold text-emerald-400 mt-0.5">0% Gateway Fee</div>
+                </div>
               </div>
-              <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-gray-200 text-[11px] text-gray-700 font-mono shadow-xs">
-                <Lock className="w-3 h-3 text-emerald-600" />
-                <span>manatoursandtravels.com</span>
+
+              <div className="space-y-2 mb-6">
+                {[
+                  "Kadapa (19 wards) + Bangalore (25 localities) branch routing",
+                  "Zero-SMS 4-digit PIN auth eliminating recurring OTP costs",
+                  "Dual Customer & Technician mobile app shells",
+                ].map((point) => (
+                  <div key={point} className="flex items-start gap-2 text-xs sm:text-sm text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
+                    <span>{point}</span>
+                  </div>
+                ))}
               </div>
-              <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-beacon-pulse" />
             </div>
 
-            <div className="p-7 sm:p-9 flex-1 flex flex-col justify-between relative z-10">
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-4">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200/60 font-mono">
-                    <Car className="w-3.5 h-3.5" />
-                    Mobility &amp; Fleet Logistics
+            <div className="pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex flex-wrap gap-1.5">
+                {asRef.techStack.slice(0, 4).map((tech) => (
+                  <span
+                    key={tech}
+                    className="px-2.5 py-0.5 rounded-md bg-white/[0.06] text-slate-200 font-mono text-[11px]"
+                  >
+                    {tech}
                   </span>
-                  <div className="flex items-center gap-1 text-xs font-bold text-amber-600 bg-amber-50 px-2.5 py-1 rounded-full border border-amber-200">
-                    <Star className="w-3 h-3 fill-amber-500 text-amber-500" />
-                    <span>5.0 ★ Google Rating</span>
-                  </div>
-                </div>
-
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-navy-950 group-hover:text-electric transition-colors">
-                  MANA Tours &amp; Travels
-                </h3>
-                <p className="text-sm font-semibold text-blue-700 mt-0.5 mb-4">
-                  Kadapa Travel &amp; Cab Booking Portal
-                </p>
-
-                <p className="text-sm text-gray-600 leading-relaxed mb-6">
-                  {manaTours.description}
-                </p>
-
-                {/* 3D Simulated Interactive Preview Strip */}
-                <div className="mb-6 p-4 rounded-2xl bg-navy-950 text-white font-mono text-xs border border-white/10 shadow-inner">
-                  <div className="flex items-center justify-between pb-2 mb-2 border-b border-white/10 text-[11px] text-gray-400">
-                    <span className="text-cyan-400 font-bold">🚖 FLEET DISPATCH ENGINE</span>
-                    <span className="text-blue-300 font-bold">Sub-Second Quotations</span>
-                  </div>
-                  <div className="space-y-1.5 text-[11px]">
-                    <div className="text-cyan-300">✓ Tirupati / BLR / HYD Outstation Corridors</div>
-                    <div className="text-gray-300">✓ Instant WhatsApp Booking Gateway</div>
-                    <div className="text-emerald-400">✓ 5.0★ Verified Customer Satisfaction</div>
-                  </div>
-                </div>
-
-                {/* Key Features */}
-                <div className="space-y-2.5 mb-6">
-                  <div className="flex items-center gap-2.5 text-xs sm:text-sm text-gray-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
-                    <span>Local cab booking, outstation taxi, and airport drop services</span>
-                  </div>
-                  <div className="flex items-center gap-2.5 text-xs sm:text-sm text-gray-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
-                    <span>Pilgrimage packages: Tirupati, Srisailam &amp; Ahobilam routes</span>
-                  </div>
-                  <div className="flex items-center gap-2.5 text-xs sm:text-sm text-gray-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0" />
-                    <span>Self-drive car rentals &amp; instant WhatsApp booking flow</span>
-                  </div>
-                </div>
-
-                {/* Tech Stack Chips */}
-                <div className="flex flex-wrap gap-1.5 mb-6">
-                  {manaTours.techStack.map((tech) => (
-                    <span
-                      key={tech}
-                      className="px-2.5 py-1 rounded-lg bg-gray-100 text-navy-950 font-mono text-[11px] font-semibold border border-gray-200/60"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
+                ))}
               </div>
+              <Link
+                href="/case-studies/as-refrigerations"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-300 hover:text-white transition-colors"
+              >
+                <span>Read Case Study</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          </article>
 
-              {/* Action Links */}
-              <div className="pt-6 border-t border-gray-100 flex items-center justify-between">
-                <Link
-                  href="/case-studies/mana-tours"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-navy-950 hover:text-electric transition-colors"
-                >
-                  <span>Explore Case Study</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-blue-600" />
-                </Link>
+          {/* MANA Tours & Travels */}
+          <article className="rounded-2xl border border-white/12 bg-white/[0.02] hover:border-white/25 p-7 sm:p-9 flex flex-col justify-between transition-colors">
+            <div>
+              <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
+                <span className="text-xs font-mono text-cyan-300 uppercase tracking-wider">
+                  Mobility &amp; Fleet Booking
+                </span>
                 <a
                   href="https://www.manatoursandtravels.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-xs text-gray-500 hover:text-blue-700 font-semibold transition-colors"
+                  className="inline-flex items-center gap-1 text-xs font-mono text-slate-400 hover:text-white transition-colors"
                 >
-                  <span>Visit Website</span>
-                  <ExternalLink className="w-3 h-3" />
+                  <span>manatoursandtravels.com</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
               </div>
-            </div>
-          </div>
 
+              <h3 className="text-2xl font-extrabold text-white font-heading mb-1">
+                MANA Tours &amp; Travels
+              </h3>
+              <p className="text-sm font-medium text-cyan-300 mb-4">
+                Kadapa Travel &amp; Cab Booking Portal
+              </p>
+              <p className="text-sm text-slate-300 leading-relaxed mb-6">
+                {manaTours.description}
+              </p>
+
+              {/* Highlight Metrics Strip */}
+              <div className="grid grid-cols-2 gap-3 p-4 rounded-xl bg-[#030712] border border-white/10 mb-6 font-mono">
+                <div>
+                  <div className="text-[11px] text-slate-400">Customer Reputation</div>
+                  <div className="text-sm font-bold text-amber-400 mt-0.5">5.0 ★ Google Rating</div>
+                </div>
+                <div>
+                  <div className="text-[11px] text-slate-400">Corridor Dispatch</div>
+                  <div className="text-sm font-bold text-cyan-300 mt-0.5">Instant WhatsApp</div>
+                </div>
+              </div>
+
+              <div className="space-y-2 mb-6">
+                {[
+                  "Local cab booking, outstation taxi & airport transfer quotes",
+                  "Dedicated Tirupati, Srisailam & Ahobilam pilgrimage corridors",
+                  "Direct WhatsApp booking flow with structured Local SEO schema",
+                ].map((point) => (
+                  <div key={point} className="flex items-start gap-2 text-xs sm:text-sm text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0 mt-0.5" />
+                    <span>{point}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex flex-wrap gap-1.5">
+                {manaTours.techStack.slice(0, 4).map((tech) => (
+                  <span
+                    key={tech}
+                    className="px-2.5 py-0.5 rounded-md bg-white/[0.06] text-slate-200 font-mono text-[11px]"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+              <Link
+                href="/case-studies/mana-tours"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-300 hover:text-white transition-colors"
+              >
+                <span>Read Case Study</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          </article>
         </div>
       </div>
     </section>

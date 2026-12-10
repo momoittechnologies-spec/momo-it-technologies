@@ -9,219 +9,211 @@ import {
   ShieldCheck,
   Bot,
   Database,
-  Cloud,
-  CheckCircle2,
-  Cpu,
-  Layers,
-  ArrowRight,
-  Sparkles,
+  ArrowUpRight,
 } from "lucide-react";
 
 const techCategories = [
   {
     id: "frontend",
-    category: "Frontend & Web Architecture",
+    num: "01",
+    category: "Frontend & Edge Web",
     icon: Code2,
-    color: "from-blue-600 to-indigo-600",
     href: "/services/web-development",
     description:
-      "Next-generation reactive architectures engineered for sub-second TTFB, edge caching, and perfect 95+ Core Web Vitals.",
+      "Reactive web platforms engineered for sub-second TTFB, static edge caching, and strict TypeScript maintainability.",
     technologies: [
-      { name: "Next.js 15 App Router", role: "SSR & Static Edge Caching", badge: "Edge Ready" },
-      { name: "React 19 & TypeScript", role: "Type-Safe Reactive UI", badge: "Strict Type" },
-      { name: "Tailwind CSS", role: "Utility-First Responsive Styling", badge: "Zero Runtime" },
-      { name: "Vercel Edge Network", role: "Sub-Second Global TTFB", badge: "Global CDN" },
-    ],
-  },
-  {
-    id: "mobile",
-    category: "Mobile Engineering",
-    icon: Smartphone,
-    color: "from-purple-600 to-indigo-600",
-    href: "/services/mobile-app-development",
-    description:
-      "High-performance cross-platform iOS and Android applications with 60 FPS fluid animations and offline sync.",
-    technologies: [
-      { name: "Google Flutter & Dart", role: "Cross-Platform iOS & Android", badge: "60 FPS Native" },
-      { name: "React Native", role: "Hybrid Mobile Framework", badge: "Modular" },
-      { name: "Android Native (Kotlin)", role: "Hardware-Level Integration", badge: "Low Latency" },
-      { name: "iOS Native (Swift)", role: "Cupertino Design & Apple SDKs", badge: "Apple Ready" },
+      { name: "Next.js 15 App Router", role: "Hybrid SSR & Static Edge Caching", badge: "Edge Ready" },
+      { name: "React 19 & TypeScript", role: "Component Systems & Type Safety", badge: "Strict Types" },
+      { name: "Tailwind CSS", role: "Zero-Runtime Design Token Layer", badge: "Design Tokens" },
+      { name: "Vercel Edge Network", role: "Global CDN & Zero-Downtime Previews", badge: "Global CDN" },
     ],
   },
   {
     id: "backend",
+    num: "02",
     category: "Backend & Microservices",
     icon: Server,
-    color: "from-blue-600 to-cyan-600",
     href: "/services/software-development",
     description:
-      "High-concurrency microservices, ACID transactional databases, and resilient REST & GraphQL APIs.",
+      "High-concurrency APIs, resilient payment engines, and clean domain architectures built for commercial load.",
     technologies: [
-      { name: "Java 21 & Spring Boot 3", role: "Enterprise Microservices", badge: "Enterprise" },
-      { name: "Node.js & Express / NestJS", role: "High-Throughput API Gateways", badge: "Async I/O" },
-      { name: "Python FastAPI", role: "High-Performance AI Backends", badge: "Sub-10ms" },
-      { name: "Supabase Edge Functions", role: "Globally Distributed Serverless", badge: "Edge Compute" },
+      { name: "Java 21 & Spring Boot 3", role: "Enterprise Microservices & ERPs", badge: "Enterprise" },
+      { name: "Node.js / Express", role: "Asynchronous REST & Webhook Gateways", badge: "High I/O" },
+      { name: "Python FastAPI", role: "LLM Orchestration & Data Pipelines", badge: "AI Services" },
+      { name: "Supabase Edge Functions", role: "Low-Latency Serverless Compute", badge: "Serverless" },
     ],
   },
   {
     id: "database",
-    category: "Databases & Storage",
+    num: "03",
+    category: "Databases & Caching",
     icon: Database,
-    color: "from-emerald-600 to-teal-600",
     href: "/services/software-development",
     description:
-      "High-reliability transactional storage, low-latency in-memory caching, and vector embedding stores.",
+      "ACID transactional databases, sub-millisecond session caches, and pgvector embeddings for semantic search.",
     technologies: [
-      { name: "PostgreSQL & Supabase", role: "ACID Relational Data Engine", badge: "ACID Compliant" },
-      { name: "Redis In-Memory Cache", role: "Session Storage & Rate Limiting", badge: "< 1ms Latency" },
-      { name: "MongoDB & Firebase", role: "Document & Realtime Sync", badge: "Flexible Schema" },
-      { name: "pgvector & ChromaDB", role: "Vector Similarity Search", badge: "AI Embeddings" },
+      { name: "PostgreSQL & Supabase", role: "ACID Relational Storage & RLS", badge: "ACID Core" },
+      { name: "MySQL 8", role: "Relational Schemas & Query Tuning", badge: "Enterprise SQL" },
+      { name: "Redis", role: "In-Memory Caching & Rate Limiting", badge: "< 1ms Cache" },
+      { name: "pgvector", role: "Vector Similarity Search for RAG", badge: "Embeddings" },
+    ],
+  },
+  {
+    id: "mobile",
+    num: "04",
+    category: "Cross-Platform Mobile",
+    icon: Smartphone,
+    href: "/services/mobile-app-development",
+    description:
+      "Fluid 60 FPS iOS and Android applications delivered from one clean codebase with offline-first sync.",
+    technologies: [
+      { name: "Google Flutter & Dart", role: "Compiled Native iOS & Android", badge: "60 FPS" },
+      { name: "Capacitor App Shells", role: "Hybrid Customer & Technician Apps", badge: "Field Ops" },
+      { name: "Firebase Cloud Messaging", role: "Realtime Dispatch & Push Alerts", badge: "Realtime" },
+      { name: "SQLite Offline Cache", role: "Resilient Low-Network Field Mode", badge: "Offline Sync" },
     ],
   },
   {
     id: "ai",
-    category: "AI & Intelligent Automation",
+    num: "05",
+    category: "AI & Workflow Automation",
     icon: Bot,
-    color: "from-indigo-600 to-violet-600",
     href: "/services/ai-automation",
     description:
-      "Frontier multimodal LLM agents, LangGraph orchestration, real-time WhatsApp bots, and hardware thermal printing.",
+      "Structured LLM pipelines, WhatsApp Cloud API bots, and hardware ESC/POS thermal billing integrations.",
     technologies: [
-      { name: "Google Gemini API & OpenAI", role: "Frontier Multimodal LLMs", badge: "Frontier AI" },
-      { name: "LangChain & LangGraph", role: "Autonomous Multi-Agent Workflows", badge: "Agentic" },
-      { name: "WhatsApp Business Cloud API", role: "24/7 Automated Customer Support", badge: "Direct Cloud" },
-      { name: "ESC/POS Thermal Engine", role: "Receipt & Thermal Billing Printing", badge: "Hardware Sync" },
+      { name: "Google Gemini API & OpenAI", role: "Multimodal & Structured JSON AI", badge: "Frontier LLM" },
+      { name: "LangChain & LangGraph", role: "Tool-Calling Agent Orchestration", badge: "Agentic" },
+      { name: "WhatsApp Cloud API", role: "Automated Booking & Support Flows", badge: "24/7 Bot" },
+      { name: "ESC/POS Hardware Engine", role: "58mm/80mm Thermal POS Printing", badge: "Retail POS" },
     ],
   },
   {
     id: "qa",
-    category: "Quality Engineering & QA",
+    num: "06",
+    category: "Quality & CI/CD Pipelines",
     icon: ShieldCheck,
-    color: "from-teal-600 to-emerald-600",
     href: "/services/qa-automation",
     description:
-      "Automated continuous regression suites, end-to-end browser testing, and API verification eliminating production defects.",
+      "Continuous regression testing and API contract verification built directly into deployment pipelines.",
     technologies: [
-      { name: "Selenium WebDriver 4", role: "End-to-End Browser Automation", badge: "Automated QA" },
-      { name: "Playwright", role: "Fast Headless Web Regression", badge: "CI/CD Native" },
-      { name: "RestAssured & Postman", role: "API Contract Verification", badge: "Strict Schema" },
-      { name: "GitHub Actions CI/CD", role: "Automated Build & Test Runners", badge: "Continuous" },
+      { name: "Playwright", role: "Cross-Browser End-to-End Suites", badge: "E2E QA" },
+      { name: "Selenium WebDriver 4", role: "Java / TestNG / Cucumber BDD", badge: "Enterprise QA" },
+      { name: "RestAssured & Postman", role: "Automated API Schema Assertions", badge: "API Testing" },
+      { name: "GitHub Actions", role: "Automated PR Gates & Releases", badge: "CI/CD" },
     ],
   },
 ];
 
 export default function TechEcosystem() {
-  const [activeTab, setActiveTab] = useState<string>("all");
-
-  const filteredCategories =
-    activeTab === "all"
-      ? techCategories
-      : techCategories.filter((cat) => cat.id === activeTab);
+  const [activeId, setActiveId] = useState<string>("frontend");
+  const current = techCategories.find((c) => c.id === activeId) || techCategories[0];
+  const ActiveIcon = current.icon;
 
   return (
-    <section id="tech-stack" className="py-20 lg:py-28 bg-white relative overflow-hidden bg-cyber-grid">
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4/5 h-[600px] bg-blue-300/10 rounded-full blur-[150px] pointer-events-none -z-10" />
-
+    <section id="tech-stack" className="py-20 lg:py-28 bg-white border-b border-slate-200">
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3 border border-blue-200/80 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Engineered for Longevity</span>
+        <div className="max-w-2xl mb-12">
+          <div className="text-xs font-mono font-semibold uppercase tracking-[0.16em] text-blue-600 mb-3">
+            04 / Technology Architecture
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-950 tracking-tight">
-            Our Modern Production Technology Stack
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight font-heading">
+            Production stack built for longevity.
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
-            We avoid outdated legacy stacks. Every system is engineered with frontier, enterprise-grade tools built for longevity, sub-second speed, and maximum security.
+          <p className="mt-4 text-base text-slate-600 leading-relaxed">
+            Inspect the modern tools and architectural standards our engineering squads deploy across web, mobile, AI, and QA layers.
           </p>
         </div>
 
-        {/* Tab Filters */}
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
-          <button
-            onClick={() => setActiveTab("all")}
-            className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-              activeTab === "all"
-                ? "bg-navy-950 text-white shadow-md"
-                : "bg-slate-100 text-gray-600 hover:bg-slate-200"
-            }`}
-          >
-            All Disciplines
-          </button>
-          {techCategories.map((cat) => (
-            <button
-              key={cat.id}
-              onClick={() => setActiveTab(cat.id)}
-              className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                activeTab === cat.id
-                  ? "bg-navy-950 text-white shadow-md"
-                  : "bg-slate-100 text-gray-600 hover:bg-slate-200"
-              }`}
-            >
-              {cat.category.split(" ")[0]}
-            </button>
-          ))}
-        </div>
+        {/* Interactive Split Stack Explorer */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 rounded-2xl border border-slate-200 overflow-hidden bg-white shadow-sm">
+          {/* Left Navigation Column */}
+          <div className="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-slate-200 bg-slate-50/70 divide-y divide-slate-200/80">
+            {techCategories.map((cat) => {
+              const Icon = cat.icon;
+              const isSelected = cat.id === activeId;
+              return (
+                <button
+                  key={cat.id}
+                  onClick={() => setActiveId(cat.id)}
+                  className={`w-full px-5 py-4 text-left flex items-center justify-between gap-3 transition-colors cursor-pointer ${
+                    isSelected
+                      ? "bg-white text-slate-950 border-l-4 border-l-blue-600"
+                      : "text-slate-600 hover:bg-white/70 hover:text-slate-950 border-l-4 border-l-transparent"
+                  }`}
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <Icon
+                      className={`w-4 h-4 shrink-0 ${
+                        isSelected ? "text-blue-600" : "text-slate-400"
+                      }`}
+                    />
+                    <span className="text-sm font-semibold truncate">{cat.category}</span>
+                  </div>
+                  <span className="text-[11px] font-mono text-slate-400 shrink-0">
+                    {cat.num}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
 
-        {/* Technology Layers Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 2xl:gap-8">
-          {filteredCategories.map((cat) => {
-            const Icon = cat.icon;
-            return (
-              <div
-                key={cat.id}
-                className="bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/90 shadow-3d-card card-3d-lift flex flex-col justify-between group relative overflow-hidden"
-              >
-                {/* Luminous corner spotlight on hover */}
-                <div className="absolute -top-10 -right-10 w-32 h-32 bg-blue-400/10 rounded-full blur-2xl pointer-events-none group-hover:bg-blue-400/20 transition-all duration-300" />
-
-                <div className="relative z-10">
-                  <div className="flex items-center justify-between gap-4 mb-5">
-                    <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-slate-50 to-blue-50 text-blue-700 flex items-center justify-center border border-blue-200/60 shadow-xs group-hover:scale-110 transition-transform">
-                      <Icon className="w-6 h-6" />
+          {/* Right Specification Panel */}
+          <div className="lg:col-span-8 p-6 sm:p-10 flex flex-col justify-between bg-white">
+            <div>
+              <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-200 mb-6">
+                <div className="flex items-center gap-3.5">
+                  <div className="w-11 h-11 rounded-xl bg-slate-950 text-white flex items-center justify-center">
+                    <ActiveIcon className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <div className="text-[11px] font-mono text-blue-600 uppercase tracking-wider">
+                      Layer {current.num}
                     </div>
-                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-slate-100 text-gray-700 border border-gray-200">
-                      Layer
-                    </span>
-                  </div>
-
-                  <h3 className="text-xl font-extrabold text-navy-950 mb-2 group-hover:text-electric transition-colors">
-                    {cat.category}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-6">
-                    {cat.description}
-                  </p>
-
-                  {/* Tech stack rows */}
-                  <div className="space-y-2 mb-6">
-                    {cat.technologies.map((t, idx) => (
-                      <div
-                        key={idx}
-                        className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50/80 border border-gray-100 text-xs"
-                      >
-                        <span className="font-bold text-navy-950">{t.name}</span>
-                        <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-md bg-white text-blue-700 border border-gray-200 shadow-2xs">
-                          {t.badge}
-                        </span>
-                      </div>
-                    ))}
+                    <h3 className="text-xl sm:text-2xl font-bold text-slate-950 font-heading">
+                      {current.category}
+                    </h3>
                   </div>
                 </div>
 
-                <div className="relative z-10 pt-4 border-t border-gray-100 flex items-center justify-between">
-                  <span className="text-[11px] text-gray-500 font-mono">100% Production Standard</span>
-                  <Link
-                    href={cat.href}
-                    className="inline-flex items-center gap-1 text-xs font-bold text-navy-950 hover:text-electric transition-colors"
-                  >
-                    <span>Architecture</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
-                </div>
+                <Link
+                  href={current.href}
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:text-blue-700"
+                >
+                  <span>Explore Service Spec</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </Link>
               </div>
-            );
-          })}
+
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-8">
+                {current.description}
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {current.technologies.map((t) => (
+                  <div
+                    key={t.name}
+                    className="p-4 rounded-xl border border-slate-200 bg-slate-50/50 flex flex-col justify-between gap-2"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <span className="text-sm font-bold text-slate-950">{t.name}</span>
+                      <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded bg-white text-blue-700 border border-slate-200 shrink-0">
+                        {t.badge}
+                      </span>
+                    </div>
+                    <p className="text-xs text-slate-600">{t.role}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="mt-8 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500 font-mono">
+              <span>Standardized CI/CD + TypeScript Baseline</span>
+              <Link href="/architecture" className="text-slate-900 hover:text-blue-600 font-semibold">
+                Full System Architecture Blueprint →
+              </Link>
+            </div>
+          </div>
         </div>
       </div>
     </section>

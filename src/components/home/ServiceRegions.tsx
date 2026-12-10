@@ -1,86 +1,75 @@
 import React from "react";
 import Link from "next/link";
-import { MapPin, Globe, Building2, ArrowRight, Sparkles } from "lucide-react";
+import { MapPin, ArrowUpRight } from "lucide-react";
 
 const regions = [
   {
-    name: "Kadapa (Corporate HQ & Engineering Lab)",
-    badge: "Physical Headquarters",
-    desc: "Our permanent software office and learning campus located at 4/106, Chowdeswari Temple Lane, Krishnapuram. Walk-ins and client technical consultations welcome.",
+    name: "Kadapa HQ & Engineering Lab",
+    label: "Physical Office",
+    desc: "4/106, Chowdeswari Temple Lane, Krishnapuram. Walk-in consultations welcome.",
     link: "/kadapa",
-    linkText: "Visit Kadapa Office Page",
+    linkText: "Kadapa Office",
   },
   {
-    name: "Tirupati & Rayalaseema Regional Corridor",
-    badge: "Regional Coverage",
-    desc: "Providing dedicated enterprise software development, digital systems, and automated booking portals for businesses across the Rayalaseema industrial zone.",
+    name: "Tirupati & Rayalaseema",
+    label: "Regional Corridor",
+    desc: "Enterprise software, booking portals, and retail billing across AP.",
     link: "/services/software-development",
-    linkText: "Explore Regional Services",
+    linkText: "Regional Delivery",
   },
   {
-    name: "Bengaluru & Hyderabad Technology Hubs",
-    badge: "Cloud & Remote Delivery",
-    desc: "Delivering high-concurrency cloud microservices, SaaS platforms, and automated QA testing frameworks for startups and tech enterprises.",
+    name: "Bengaluru & Hyderabad",
+    label: "Metro Hubs",
+    desc: "Microservices, SaaS platforms, and dedicated QA automation pods.",
     link: "/services/web-development",
-    linkText: "Explore SaaS & Web Architecture",
+    linkText: "SaaS & Cloud",
   },
   {
-    name: "Pan-India & International Clients",
-    badge: "Nationwide & Overseas",
-    desc: "Serving clients across India, UAE, and the US with agile sprint delivery, modern Next.js 15 frontends, and automated CI/CD releases.",
+    name: "Pan-India & Global",
+    label: "Remote Engineering",
+    desc: "Agile sprint delivery for clients across India, UAE, and international markets.",
     link: "/case-studies",
-    linkText: "View Production Case Studies",
+    linkText: "Case Studies",
   },
 ];
 
 export default function ServiceRegions() {
   return (
-    <section className="py-20 lg:py-28 bg-slate-50/60 border-t border-gray-200/60 bg-cyber-grid">
+    <section className="py-14 bg-slate-50 border-b border-slate-200">
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider mb-3 border border-blue-200/80 shadow-xs">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Geographic Footprint</span>
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-8">
+          <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-[0.16em] text-slate-500">
+            <MapPin className="w-3.5 h-3.5 text-blue-600" />
+            <span>Delivery Presence</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-950 tracking-tight">
-            Where MOMO IT Technologies Operates
-          </h2>
-          <p className="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
-            Headquartered in Kadapa, engineering high-impact digital systems for growing businesses across Andhra Pradesh, South India, and international markets.
+          <p className="text-xs text-slate-500">
+            Headquartered in Kadapa · Delivering across India and globally
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 2xl:gap-8">
-          {regions.map((reg, i) => (
-            <div
-              key={i}
-              className="bg-white rounded-3xl p-7 sm:p-8 border border-gray-200/80 shadow-3d-card card-3d-lift flex flex-col justify-between group transition-all"
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:gap-px sm:bg-slate-200 border border-slate-200 rounded-xl overflow-hidden bg-white">
+          {regions.map((reg) => (
+            <Link
+              key={reg.name}
+              href={reg.link}
+              className="bg-white p-5 flex flex-col justify-between hover:bg-slate-50 transition-colors group"
             >
               <div>
-                <div className="flex items-center justify-between mb-4">
-                  <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-slate-50 to-blue-50 text-blue-700 flex items-center justify-center border border-blue-200/60 shadow-xs group-hover:scale-110 transition-transform">
-                    <MapPin className="w-5 h-5" />
-                  </div>
-                  <span className="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-slate-100 text-gray-700 border border-gray-200">
-                    {reg.badge}
-                  </span>
-                </div>
-                <h3 className="text-base sm:text-lg font-extrabold text-navy-950 mb-2 group-hover:text-electric transition-colors">
+                <span className="text-[10px] font-mono uppercase tracking-wider text-blue-600 font-semibold block mb-1">
+                  {reg.label}
+                </span>
+                <h3 className="text-sm font-bold text-slate-950 font-heading mb-1.5 group-hover:text-blue-600 transition-colors">
                   {reg.name}
                 </h3>
-                <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-6">{reg.desc}</p>
+                <p className="text-xs text-slate-600 leading-relaxed mb-4">
+                  {reg.desc}
+                </p>
               </div>
-
-              <div className="pt-4 border-t border-gray-100">
-                <Link
-                  href={reg.link}
-                  className="text-xs font-bold text-navy-950 hover:text-electric inline-flex items-center gap-1.5 transition-colors"
-                >
-                  <span>{reg.linkText}</span>
-                  <ArrowRight className="w-3.5 h-3.5 text-blue-600" />
-                </Link>
-              </div>
-            </div>
+              <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 group-hover:text-blue-600">
+                <span>{reg.linkText}</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </span>
+            </Link>
           ))}
         </div>
       </div>
