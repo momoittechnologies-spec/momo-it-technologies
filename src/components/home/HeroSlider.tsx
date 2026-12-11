@@ -395,9 +395,9 @@ export default function HeroSlider() {
         })}
 
         {/* ======================================================== */}
-        {/* Navigation Arrows (Prev / Next)                          */}
+        {/* Navigation Arrows (Prev / Next — Desktop & Tablet)       */}
         {/* ======================================================== */}
-        <div className="absolute right-4 sm:right-8 md:right-12 bottom-24 sm:bottom-28 z-30 flex items-center gap-2">
+        <div className="hidden md:flex absolute right-8 lg:right-12 bottom-28 z-30 items-center gap-2">
           <button
             type="button"
             onClick={prevSlide}
@@ -470,7 +470,7 @@ export default function HeroSlider() {
             })}
           </div>
 
-          {/* Mobile: Compact Dots Indicator */}
+          {/* Mobile: Compact Dots Indicator + Prev/Next Controls */}
           <div className="flex md:hidden items-center justify-between border-t border-white/10 pt-3">
             <div className="flex items-center gap-2">
               {slides.map((slide, idx) => {
@@ -490,9 +490,27 @@ export default function HeroSlider() {
                 );
               })}
             </div>
-            <span className="text-[11px] font-mono text-gray-400">
-              0{activeIndex + 1} / 0{slides.length}
-            </span>
+            <div className="flex items-center gap-2">
+              <span className="text-[11px] font-mono text-gray-300 mr-1">
+                0{activeIndex + 1} / 0{slides.length}
+              </span>
+              <button
+                type="button"
+                onClick={prevSlide}
+                aria-label="Previous slide"
+                className="p-1.5 rounded-lg bg-[#040a18]/70 hover:bg-[#040a18] text-white border border-white/25 transition-colors cursor-pointer"
+              >
+                <ChevronLeft className="w-4 h-4 text-white" />
+              </button>
+              <button
+                type="button"
+                onClick={nextSlide}
+                aria-label="Next slide"
+                className="p-1.5 rounded-lg bg-[#040a18]/70 hover:bg-[#040a18] text-white border border-white/25 transition-colors cursor-pointer"
+              >
+                <ChevronRight className="w-4 h-4 text-white" />
+              </button>
+            </div>
           </div>
         </div>
       </div>

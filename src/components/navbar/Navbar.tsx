@@ -130,7 +130,7 @@ export default function Navbar() {
               </div>
               <div className="flex flex-col min-w-0">
                 <span
-                  className={`block font-extrabold text-[11px] min-[360px]:text-[13px] sm:text-lg lg:text-base xl:text-xl tracking-tight leading-none font-heading whitespace-nowrap truncate ${
+                  className={`block font-extrabold text-[11.5px] min-[390px]:text-[13px] sm:text-lg lg:text-base xl:text-xl tracking-tight leading-none font-heading whitespace-nowrap truncate ${
                     isDarkTheme ? "text-white" : "text-navy-950"
                   }`}
                 >
@@ -140,7 +140,7 @@ export default function Navbar() {
                   </span>
                 </span>
                 <span
-                  className={`hidden sm:block text-[9px] xl:text-[10px] font-semibold uppercase tracking-wider xl:tracking-widest mt-1 truncate ${
+                  className={`hidden sm:block text-[8px] xl:text-[10px] font-semibold uppercase tracking-wider xl:tracking-widest mt-1 truncate ${
                     isDarkTheme ? "text-gray-400" : "text-gray-500"
                   }`}
                 >
