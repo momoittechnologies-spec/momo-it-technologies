@@ -259,7 +259,7 @@ export default function Footer() {
         {/* Bottom Strip */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
           <p>
-            © {new Date().getFullYear()} MOMO IT TECHNOLOGIES. All rights reserved. Engineering Digital Products &amp; Scalable Cloud Platforms.
+            © {new Date().getFullYear()} MOMO IT TECHNOLOGIES. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-4 sm:gap-6">
             <Link href="/kadapa" className="text-gray-400 hover:text-white transition-colors">
