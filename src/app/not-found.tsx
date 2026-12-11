@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, Compass, Layers, MessageSquare, Sparkles } from 
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen bg-[#040a18] text-white pt-32 pb-24 flex items-center justify-center relative overflow-hidden">
+    <div className="min-h-screen bg-[#040a18] text-white pt-24 sm:pt-28 pb-20 flex items-center justify-center relative overflow-hidden">
       {/* Subtle Ambient Lighting */}
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/15 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-[140px] pointer-events-none" />

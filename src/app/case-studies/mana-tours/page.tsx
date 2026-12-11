@@ -76,7 +76,7 @@ export default function ManaToursCaseStudy() {
   };
 
   return (
-    <div className="pt-36 sm:pt-40 md:pt-44 pb-20 bg-surface-light min-h-screen">
+    <div className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20 bg-surface-light min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

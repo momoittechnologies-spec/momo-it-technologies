@@ -118,7 +118,7 @@ export default function AcademyPage() {
   };
 
   return (
-    <div className="pt-28 sm:pt-32 md:pt-36 pb-20 bg-surface-light min-h-screen">
+    <div className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20 bg-surface-light min-h-screen">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

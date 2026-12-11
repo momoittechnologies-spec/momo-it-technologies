@@ -296,7 +296,7 @@ export default function HeroSlider() {
               {/* ======================================================== */}
               {/* Content Container (Standardized to prevent layout jump)  */}
               {/* ======================================================== */}
-              <div className="relative z-20 w-full h-full max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12 flex flex-col justify-center pt-24 sm:pt-28 md:pt-32 pb-24 sm:pb-28">
+              <div className="relative z-20 w-full h-full max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12 flex flex-col justify-center pt-20 sm:pt-24 md:pt-28 pb-24 sm:pb-28">
                 <div className="max-w-2xl lg:max-w-2xl xl:max-w-3xl">
                   {/* Category Eyebrow Pill */}
                   <div className="inline-flex flex-wrap sm:flex-nowrap items-center gap-x-2 gap-y-0.5 px-3 sm:px-3.5 py-1.5 rounded-full bg-[#040a18]/65 border border-white/20 text-xs text-cyan-300 font-mono mb-5 backdrop-blur-md shadow-sm max-w-full">

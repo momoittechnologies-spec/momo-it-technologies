@@ -18,12 +18,12 @@ body {
 /* Smooth scrolling and fixed navbar offset */
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 96px;
+  scroll-padding-top: 80px;
 }
 
 @media (min-width: 640px) {
   html {
-    scroll-padding-top: 112px;
+    scroll-padding-top: 96px;
   }
 }
 

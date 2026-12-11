@@ -84,7 +84,7 @@ export default function ReviewSmartAiCaseStudy() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="pt-28 pb-20 bg-slate-50 min-h-screen font-sans">
+      <div className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20 bg-slate-50 min-h-screen font-sans">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           
           {/* Back Navigation */}

@@ -17,7 +17,7 @@ import {
 
 export default function Footer() {
   return (
-    <footer className="bg-navy-950 text-gray-300 border-t border-white/10 pt-16 pb-12 relative overflow-hidden font-sans">
+    <footer className="bg-navy-950 text-gray-300 border-t border-white/10 pt-16 pb-24 md:pb-12 relative overflow-hidden font-sans">
       {/* Specular top border highlight */}
       <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-electric-500 via-emerald-400 to-violetAccent-500 opacity-80" />
       

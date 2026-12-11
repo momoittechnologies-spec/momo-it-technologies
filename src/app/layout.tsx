@@ -273,7 +273,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen flex flex-col font-sans bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
         <Navbar />
-        <main className="flex-grow pb-16 md:pb-0">{children}</main>
+        <main className="flex-grow">{children}</main>
         <WhatsAppFloat />
         <MobileStickyBar />
         <Footer />

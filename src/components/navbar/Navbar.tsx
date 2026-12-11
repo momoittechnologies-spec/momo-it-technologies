@@ -107,11 +107,11 @@ export default function Navbar() {
         className={`w-full transition-all duration-300 ${
           isDarkTheme
             ? isScrolled
-              ? "bg-[#040a18]/95 backdrop-blur-xl shadow-lg border-b border-white/[0.08] py-2.5"
-              : "bg-[#040a18]/45 backdrop-blur-md border-b border-white/[0.08] py-3.5"
+              ? "bg-[#040a18]/95 backdrop-blur-xl shadow-lg border-b border-white/[0.08] py-2 sm:py-2.5"
+              : "bg-[#040a18]/45 backdrop-blur-md border-b border-white/[0.08] py-2.5 sm:py-3.5"
             : isScrolled
-              ? "bg-white/95 backdrop-blur-xl shadow-sm border-b border-gray-200/80 py-2.5"
-              : "bg-white/90 backdrop-blur-lg border-b border-gray-200/50 py-3.5"
+              ? "bg-white/95 backdrop-blur-xl shadow-sm border-b border-gray-200/80 py-2 sm:py-2.5"
+              : "bg-white/90 backdrop-blur-lg border-b border-gray-200/50 py-2.5 sm:py-3.5"
         }`}
       >
         <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">

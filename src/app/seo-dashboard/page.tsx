@@ -432,7 +432,7 @@ export default function SeoDashboardPage() {
   };
 
   return (
-    <div className="min-h-screen bg-navy-950 text-slate-100 pt-24 pb-20 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-navy-950 text-slate-100 pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         {/* Top Header Card */}
         <div className="bg-navy-900/90 border border-brand-500/20 rounded-2xl p-6 sm:p-8 backdrop-blur-xl mb-8 shadow-2xl relative overflow-hidden">

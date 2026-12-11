@@ -33,7 +33,7 @@ export default function ReviewPage() {
   const googleReviewUrl = "https://share.google/ar7YZvarRrJtzXq70";
 
   return (
-    <div className="pt-28 md:pt-32 pb-20 bg-surface-light min-h-screen">
+    <div className="pt-24 sm:pt-28 lg:pt-32 pb-16 sm:pb-20 bg-surface-light min-h-screen">
       <div className="max-w-3xl 2xl:max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
         
         {/* Breadcrumbs */}
