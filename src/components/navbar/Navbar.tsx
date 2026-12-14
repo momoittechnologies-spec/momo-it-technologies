@@ -118,14 +118,14 @@ export default function Navbar() {
           <div className="flex items-center justify-between gap-3 sm:gap-4">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group min-w-0">
-              <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl overflow-hidden shadow-md shadow-electric-500/15 group-hover:scale-105 transition-transform flex items-center justify-center bg-navy-950 border border-electric-500/30 shrink-0">
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shadow-md shadow-momo-royal/20 group-hover:scale-105 transition-transform flex items-center justify-center shrink-0">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/logo.svg"
+                  src="/brand/logo-symbol.svg?v=2"
                   alt="MOMO IT Technologies Logo"
                   width={40}
                   height={40}
-                  className="w-full h-full object-contain p-0.5"
+                  className="w-full h-full object-contain"
                 />
               </div>
               <div className="flex flex-col min-w-0">

@@ -63,7 +63,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/(favicon.svg|logo.svg|og-image.png|llms.txt|llms-full.txt)",
+        source: "/(favicon.svg|favicon.ico|favicon-16x16.png|favicon-32x32.png|apple-touch-icon.png|icon-192.png|icon-512.png|manifest.webmanifest|logo.svg|og-image.png|llms.txt|llms-full.txt)",
         headers: [
           {
             key: "Cache-Control",
@@ -72,7 +72,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/(hero|clients)/:path*",
+        source: "/(brand|hero|clients)/:path*",
         headers: [
           {
             key: "Cache-Control",

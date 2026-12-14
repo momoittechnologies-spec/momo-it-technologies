@@ -9,6 +9,19 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        momo: {
+          royal: "#2563EB",
+          electric: "#3B82F6",
+          sky: "#93C5FD",
+          cyan: "#67E8F9",
+          midnight: "#080F1C",
+          white: "#FFFFFF",
+          ink: "#1D4ED8",
+          header: "#040A18",
+          red: "#FF605C",
+          yellow: "#FFBD44",
+          green: "#28C840",
+        },
         brand: {
           50: "#f0fdf8",
           100: "#ccfbdd",

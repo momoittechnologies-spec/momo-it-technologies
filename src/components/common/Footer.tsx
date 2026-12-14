@@ -27,9 +27,9 @@ export default function Footer() {
           {/* Brand & Overview (Col 1-2) */}
           <div className="lg:col-span-2 space-y-5">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl overflow-hidden shadow-lg shadow-electric-500/20 flex items-center justify-center bg-navy-900 border border-electric-500/30 shrink-0">
+              <div className="w-10 h-10 rounded-xl overflow-hidden shadow-lg shadow-momo-royal/25 flex items-center justify-center shrink-0">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/logo.svg" alt="MOMO IT Technologies Logo" width={40} height={40} className="w-full h-full object-contain p-0.5" />
+                <img src="/brand/logo-symbol.svg?v=2" alt="MOMO IT Technologies Logo" width={40} height={40} className="w-full h-full object-contain" />
               </div>
               <div className="flex flex-col">
                 <span className="font-extrabold text-xl tracking-tight text-white flex items-center gap-1.5 font-heading">
