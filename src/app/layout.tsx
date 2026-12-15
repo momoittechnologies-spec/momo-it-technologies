@@ -309,6 +309,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${plusJakarta.variable} ${jetbrainsMono.variable}`}>
       <head>
+        <meta
+          name="business-profile-verification"
+          content="djOCyf1GYMUp1lfxYbdSQ3ft91rMwxRKYhqBPCUixLA"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
