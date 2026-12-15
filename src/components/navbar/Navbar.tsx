@@ -117,20 +117,20 @@ export default function Navbar() {
         <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
           <div className="flex items-center justify-between gap-3 sm:gap-4">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group min-w-0">
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shadow-md shadow-momo-royal/20 group-hover:scale-105 transition-transform flex items-center justify-center shrink-0">
+            <Link href="/" className="flex items-center gap-2.5 sm:gap-3.5 group shrink-0">
+              <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl overflow-hidden shadow-md shadow-momo-royal/20 group-hover:scale-105 transition-transform flex items-center justify-center shrink-0">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/brand/logo-symbol.svg?v=2"
                   alt="MOMO IT Technologies Logo"
-                  width={40}
-                  height={40}
+                  width={44}
+                  height={44}
                   className="w-full h-full object-contain"
                 />
               </div>
-              <div className="flex flex-col min-w-0">
+              <div className="flex flex-col">
                 <span
-                  className={`block font-extrabold text-[11.5px] min-[390px]:text-[13px] sm:text-lg lg:text-base xl:text-xl tracking-tight leading-none font-heading whitespace-nowrap truncate ${
+                  className={`block font-extrabold text-[15px] min-[375px]:text-[16.5px] sm:text-xl lg:text-[18px] xl:text-2xl tracking-[-0.02em] leading-none font-heading whitespace-nowrap ${
                     isDarkTheme ? "text-white" : "text-navy-950"
                   }`}
                 >
@@ -140,7 +140,7 @@ export default function Navbar() {
                   </span>
                 </span>
                 <span
-                  className={`hidden sm:block text-[8px] xl:text-[10px] font-semibold uppercase tracking-wider xl:tracking-widest mt-1 truncate ${
+                  className={`hidden sm:block text-[9px] xl:text-[11px] font-semibold uppercase tracking-wide xl:tracking-[0.14em] mt-1 whitespace-nowrap ${
                     isDarkTheme ? "text-gray-400" : "text-gray-500"
                   }`}
                 >
@@ -156,7 +156,7 @@ export default function Navbar() {
             >
               <Link
                 href="/"
-                className={`px-2.5 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
+                className={`px-2 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
                   pathname === "/"
                     ? isDarkTheme
                       ? "text-cyan-400 bg-white/10 font-semibold"
@@ -181,7 +181,7 @@ export default function Navbar() {
                     setIndustriesDropdownOpen(false);
                     setSolutionsDropdownOpen((prev) => !prev);
                   }}
-                  className={`flex items-center gap-1 px-2.5 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors cursor-pointer ${
+                  className={`flex items-center gap-1 px-2 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors cursor-pointer ${
                     pathname.startsWith("/services")
                       ? isDarkTheme
                         ? "text-cyan-400 bg-white/10 font-semibold"
@@ -348,7 +348,7 @@ export default function Navbar() {
                     setSolutionsDropdownOpen(false);
                     setIndustriesDropdownOpen((prev) => !prev);
                   }}
-                  className={`flex items-center gap-1 px-2.5 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors cursor-pointer ${
+                  className={`flex items-center gap-1 px-2 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors cursor-pointer ${
                     isDarkTheme
                       ? "text-gray-300 hover:text-white hover:bg-white/5"
                       : "text-gray-700 hover:text-electric-600 hover:bg-gray-50"
@@ -469,7 +469,7 @@ export default function Navbar() {
               {/* 3. Academy (Talent Lab) */}
               <Link
                 href="/academy"
-                className={`flex items-center gap-1.5 px-2.5 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
+                className={`flex items-center gap-1.5 px-2 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
                   pathname.startsWith("/academy")
                     ? isDarkTheme
                       ? "text-cyan-400 bg-white/10 font-semibold"
@@ -488,7 +488,7 @@ export default function Navbar() {
               {/* 4. Insights (Blog) */}
               <Link
                 href="/blog"
-                className={`px-2.5 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
+                className={`px-2 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
                   pathname.startsWith("/blog")
                     ? isDarkTheme
                       ? "text-cyan-400 bg-white/10 font-semibold"
@@ -504,7 +504,7 @@ export default function Navbar() {
               {/* 5. About */}
               <Link
                 href="/about"
-                className={`px-2.5 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
+                className={`px-2 xl:px-3 py-2 rounded-lg text-[13px] xl:text-sm whitespace-nowrap transition-colors ${
                   pathname === "/about"
                     ? isDarkTheme
                       ? "text-cyan-400 bg-white/10 font-semibold"
@@ -535,9 +535,10 @@ export default function Navbar() {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-1.5 xl:gap-2 px-3.5 xl:px-5 py-2 xl:py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow-md shadow-blue-600/25 hover:shadow-lg transition-all cursor-pointer whitespace-nowrap shrink-0"
+                className="inline-flex items-center justify-center gap-1.5 xl:gap-2 px-3 xl:px-5 py-2 xl:py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow-md shadow-blue-600/25 hover:shadow-lg transition-all cursor-pointer whitespace-nowrap shrink-0"
               >
-                <span>Get a Project Quote</span>
+                <span className="xl:hidden">Get Quote</span>
+                <span className="hidden xl:inline">Get a Project Quote</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -546,7 +547,7 @@ export default function Navbar() {
             <div className="flex items-center gap-2 sm:gap-2.5 lg:hidden shrink-0">
               <Link
                 href="/contact"
-                className="px-2.5 sm:px-3.5 py-1.5 sm:py-2 text-[11px] sm:text-xs font-bold rounded-lg bg-blue-600 hover:bg-blue-500 text-white shadow-xs whitespace-nowrap shrink-0 transition-colors"
+                className="hidden sm:inline-flex px-3.5 py-2 text-xs font-bold rounded-lg bg-blue-600 hover:bg-blue-500 text-white shadow-xs whitespace-nowrap shrink-0 transition-colors"
               >
                 Get Quote
               </Link>
