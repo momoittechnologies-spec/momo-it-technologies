@@ -140,8 +140,8 @@ export default function Navbar() {
                   </span>
                 </span>
                 <span
-                  className={`hidden sm:block text-[9px] xl:text-[11px] font-semibold uppercase tracking-wide xl:tracking-[0.14em] mt-1 whitespace-nowrap ${
-                    isDarkTheme ? "text-gray-400" : "text-gray-500"
+                  className={`block text-[7.5px] min-[375px]:text-[8.5px] sm:text-[10px] xl:text-[11px] font-semibold uppercase tracking-[0.03em] min-[390px]:tracking-[0.05em] sm:tracking-wide xl:tracking-[0.14em] mt-1 whitespace-nowrap ${
+                    isDarkTheme ? "text-gray-300 sm:text-gray-400" : "text-gray-600 sm:text-gray-500"
                   }`}
                 >
                   Software Engineering &amp; Digital Solutions
