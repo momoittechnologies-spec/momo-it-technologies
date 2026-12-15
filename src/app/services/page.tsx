@@ -106,6 +106,45 @@ export default function ServicesIndexPage() {
           },
         ],
       },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.momoittechnologies.com/services#webpage",
+        url: "https://www.momoittechnologies.com/services",
+        name: "Custom Software, SaaS, AI & QA Engineering Services | MOMO IT Technologies",
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "h2", "#services-faq"],
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What custom software engineering services does MOMO IT Technologies provide globally?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "MOMO IT Technologies engineers custom Next.js web applications, multi-tenant SaaS platforms, Flutter iOS/Android mobile apps, agentic AI workflows and RAG systems, dedicated Playwright/Selenium QA automation pods, and enterprise ERP software for startups and businesses worldwide.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How do international clients engage with MOMO IT Technologies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Clients across the US, UK, Europe, UAE, APAC, and India engage via Fixed-Scope Milestone Builds, Dedicated Monthly Engineering Pods, or bounded AI/QA Automation Sprints—with daily timezone overlap, Mutual NDA on day one, 100% source code ownership, and USD, EUR, GBP, AED, or INR billing.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How long does it take to build and launch a SaaS MVP or web platform?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Most custom SaaS MVPs and commercial web platforms ship to production in 4 to 8 weeks using iterative 2-week sprints backed by automated CI/CD regression suites.",
+            },
+          },
+        ],
+      },
     ],
   };
 
@@ -181,6 +220,48 @@ export default function ServicesIndexPage() {
         <div id="estimator" className="mt-16 scroll-mt-32">
           <SaaSEstimator />
         </div>
+
+        {/* Concise AEO Delivery Q&A Summary */}
+        <section
+          id="services-faq"
+          aria-label="Global Engineering Delivery Answers"
+          className="mt-16 bg-white rounded-3xl p-8 sm:p-10 border border-gray-200/80 shadow-card"
+        >
+          <div className="max-w-2xl mb-8">
+            <span className="text-xs font-mono font-bold uppercase tracking-wider text-brand-600">
+              Delivery &amp; Governance
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-navy-950 tracking-tight mt-1">
+              How We Deliver Software Globally
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <h3 className="text-sm font-bold text-navy-950 mb-2">
+                Global Engineering Scope
+              </h3>
+              <p className="text-xs text-gray-600 leading-relaxed">
+                Full-lifecycle Next.js SaaS platforms, Flutter iOS/Android mobile apps, agentic AI &amp; RAG systems, enterprise ERPs, and CI/CD Playwright/Selenium QA pods.
+              </p>
+            </div>
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <h3 className="text-sm font-bold text-navy-950 mb-2">
+                Timezone Overlap &amp; Billing
+              </h3>
+              <p className="text-xs text-gray-600 leading-relaxed">
+                Dedicated overlap for US EST, UK/EU GMT/CET, UAE GST, and APAC via Slack, Linear, and GitHub—supporting USD, EUR, GBP, AED, and INR invoicing.
+              </p>
+            </div>
+            <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <h3 className="text-sm font-bold text-navy-950 mb-2">
+                100% IP &amp; NDA Protection
+              </h3>
+              <p className="text-xs text-gray-600 leading-relaxed">
+                Every engagement starts with a Mutual NDA, milestone roadmap, clean Git ownership transfer, and automated test coverage with zero vendor lock-in.
+              </p>
+            </div>
+          </div>
+        </section>
       </div>
     </div>
   );

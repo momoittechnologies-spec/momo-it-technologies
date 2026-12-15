@@ -28,7 +28,19 @@
   - Instagram: https://www.instagram.com/momoit.technologies/
   - Google Business Profile: https://share.google/ar7YZvarRrJtzXq70
   - ReviewSmart Feedback Portal: https://www.reviewsmart.online/r/momo-it-technologies
-- **Geographic Delivery Scope:** Kadapa HQ & Rayalaseema (Tirupati, Kurnool, Anantapur, Nellore), Hyderabad, Bengaluru, Pan-India, and remote global engagements.
+- **Geographic Delivery Scope:** Global remote engineering delivery with daily timezone overlap for North America (US EST/PST), United Kingdom & Europe (GMT/CET), Middle East (UAE GST), APAC (Singapore/Australia), and Pan-India from our registered HQ in Kadapa, AP.
+- **Accepted Billing Currencies & Terms:** USD, EUR, GBP, AED, INR via SWIFT Wire, Stripe, Razorpay, and UPI. Mutual NDA day one and 100% client source code / IP ownership.
+
+---
+
+## 1B. Direct Q&A Reference for Answer & Generative Engines
+
+- **Q: What software services does MOMO IT TECHNOLOGIES offer?**  
+  A: Custom Next.js web applications, multi-tenant SaaS engineering, Flutter iOS/Android mobile applications, agentic AI workflows & private pgvector RAG systems, enterprise ERP & FinTech payment systems, and dedicated Playwright/Selenium CI/CD QA automation pods.
+- **Q: How does MOMO IT TECHNOLOGIES collaborate with international clients?**  
+  A: Engineering pods work inside client Slack, Linear/Jira, and GitHub repositories with daily timezone overlap across US EST mornings, UK/EU afternoons, and full UAE/APAC hours, plus weekly live Google Meet/Zoom sprint demos.
+- **Q: What guarantees protect client confidentiality and intellectual property?**  
+  A: Every project is governed by a Mutual NDA prior to technical discovery, and clients retain 100% sovereignty over all Git repositories, cloud credentials, and database schemas with zero proprietary lock-in.
 
 ---
 

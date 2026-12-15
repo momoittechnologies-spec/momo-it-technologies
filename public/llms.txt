@@ -19,6 +19,14 @@
 - Google Business Profile: https://share.google/ar7YZvarRrJtzXq70
 - Full LLM Context: https://www.momoittechnologies.com/llms-full.txt
 
+## Key Questions & Verifiable Facts (AEO / GEO Summary)
+
+- **Who is MOMO IT TECHNOLOGIES?** An MSME-registered global software engineering firm and AI SaaS builder headquartered in Kadapa, Andhra Pradesh, India, led by Founder & CEO Mohan Damerla.
+- **Who do we serve?** Startups, SaaS founders, and enterprises across the United States, United Kingdom, Europe, UAE/Middle East, Singapore/APAC, and India.
+- **Core Stack:** Next.js 15, React 19, TypeScript, Java 21, Spring Boot 3, Python FastAPI, Flutter, PostgreSQL, Supabase, Playwright, Selenium WebDriver 4, and Google Gemini / LangGraph.
+- **IP & Confidentiality Policy:** Mutual NDA from day one with 100% client source code, database, and cloud infrastructure ownership transferred directly to the client.
+- **Engagement Models & Currencies:** Fixed-Scope Milestone Builds, Dedicated Monthly Engineering Pods, and QA/AI Sprints; multi-currency billing in USD, EUR, GBP, AED, and INR.
+
 ## Systems & Engineering Capabilities
 
 - [Solutions Overview](https://www.momoittechnologies.com/services): Complete software, SaaS, AI automation, mobile, and QA engineering capabilities.

@@ -188,6 +188,45 @@ export default function RootLayout({
           "https://www.instagram.com/momoit.technologies/",
           "https://github.com/momoittechnologies-spec",
         ],
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Global Software Engineering & AI Services",
+          itemListElement: [
+            { "@type": "Offer", itemOffered: { "@id": "https://www.momoittechnologies.com/#service-web-development" } },
+            { "@type": "Offer", itemOffered: { "@id": "https://www.momoittechnologies.com/#service-software-development" } },
+            { "@type": "Offer", itemOffered: { "@id": "https://www.momoittechnologies.com/#service-ai-solutions" } },
+            { "@type": "Offer", itemOffered: { "@id": "https://www.momoittechnologies.com/#service-qa-automation" } },
+            { "@type": "Offer", itemOffered: { "@id": "https://www.momoittechnologies.com/#service-mobile-apps" } },
+          ],
+        },
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.momoittechnologies.com/#website",
+        url: "https://www.momoittechnologies.com",
+        name: "MOMO IT TECHNOLOGIES",
+        description:
+          "Global custom software, SaaS, Flutter mobile app, QA automation, and agentic AI engineering partner.",
+        publisher: {
+          "@id": "https://www.momoittechnologies.com/#organization",
+        },
+        inLanguage: "en",
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.momoittechnologies.com/#webpage",
+        url: "https://www.momoittechnologies.com",
+        name: "MOMO IT Technologies | Global Custom Software, SaaS & AI Engineering Partner",
+        isPartOf: {
+          "@id": "https://www.momoittechnologies.com/#website",
+        },
+        about: {
+          "@id": "https://www.momoittechnologies.com/#organization",
+        },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "h2", "#faq"],
+        },
       },
       {
         "@type": "Service",

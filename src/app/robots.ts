@@ -12,18 +12,26 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: [
+          "Googlebot",
+          "Googlebot-Image",
+          "Bingbot",
           "GPTBot",
+          "ChatGPT-User",
+          "OAI-SearchBot",
           "ClaudeBot",
+          "Claude-Web",
+          "anthropic-ai",
           "PerplexityBot",
           "Applebot-Extended",
           "Google-Extended",
-          "OAI-SearchBot",
+          "Amazonbot",
         ],
         allow: "/",
         disallow: ["/pay", "/seo-dashboard", "/api/"],
       },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,
+    host: baseUrl,
   };
 }
 
