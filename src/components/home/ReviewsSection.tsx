@@ -1,32 +1,23 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import { Star, ExternalLink, CheckCircle2 } from "lucide-react";
 import { reviewsData } from "@/data/reviews";
 
 export default function ReviewsSection() {
-  const [filter, setFilter] = useState<"all" | "commercial" | "academy">("all");
-
-  const filteredReviews =
-    filter === "all"
-      ? reviewsData
-      : reviewsData.filter((r) => r.type === filter);
-
   return (
     <section id="reviews" className="py-20 lg:py-28 bg-slate-50 border-b border-slate-200">
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div className="max-w-2xl">
             <div className="text-xs font-mono font-semibold uppercase tracking-[0.16em] text-blue-600 mb-3">
-              07 / Client Proof &amp; Reputation
+              07 / Verified Reviews &amp; Engineering Reputation
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 tracking-tight font-heading">
-              Verified feedback from businesses and engineers.
+              Verified feedback from engineers and Google reviews.
             </h2>
           </div>
 
           <a
-            href="https://www.reviewsmart.online/r/momo-it-technologies"
+            href="https://share.google/ar7YZvarRrJtzXq70"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-4 py-3 rounded-xl bg-white border border-slate-200 hover:border-blue-600/40 transition-colors self-start lg:self-auto"
@@ -37,52 +28,15 @@ export default function ReviewsSection() {
             </div>
             <span className="h-4 w-px bg-slate-200" />
             <span className="text-xs font-semibold text-slate-700">
-              Verified on ReviewSmart
+              Verified on Google
             </span>
             <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
           </a>
         </div>
 
-        {/* Category Filter Tabs */}
-        <div className="flex flex-wrap items-center gap-2 mb-8">
-          <button
-            type="button"
-            onClick={() => setFilter("all")}
-            className={`px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-              filter === "all"
-                ? "bg-slate-950 text-white"
-                : "bg-white text-slate-600 hover:text-slate-950 border border-slate-200"
-            }`}
-          >
-            All Feedback ({reviewsData.length})
-          </button>
-          <button
-            type="button"
-            onClick={() => setFilter("commercial")}
-            className={`px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-              filter === "commercial"
-                ? "bg-slate-950 text-white"
-                : "bg-white text-slate-600 hover:text-slate-950 border border-slate-200"
-            }`}
-          >
-            Commercial Clients ({reviewsData.filter((r) => r.type === "commercial").length})
-          </button>
-          <button
-            type="button"
-            onClick={() => setFilter("academy")}
-            className={`px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-              filter === "academy"
-                ? "bg-slate-950 text-white"
-                : "bg-white text-slate-600 hover:text-slate-950 border border-slate-200"
-            }`}
-          >
-            MOMO Academy ({reviewsData.filter((r) => r.type === "academy").length})
-          </button>
-        </div>
-
         {/* Hairline Testimonial Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredReviews.map((rev) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {reviewsData.map((rev) => (
             <article
               key={rev.id}
               className={`bg-white rounded-2xl p-6 sm:p-7 border flex flex-col justify-between transition-colors ${

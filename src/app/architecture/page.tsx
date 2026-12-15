@@ -109,10 +109,10 @@ export default function ArchitecturePage() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/case-studies"
+              href="/services"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-bold text-sm border border-white/15 transition-all"
             >
-              <span>View Commercial Case Studies</span>
+              <span>Explore Engineering Services</span>
             </Link>
           </div>
         </div>

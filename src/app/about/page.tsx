@@ -25,16 +25,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About Us & Careers | MOMO IT Technologies — Software Development Company in Kadapa",
+  title: "About Us & Leadership | MOMO IT Technologies — Global Software Engineering",
   description:
-    "Learn about MOMO IT Technologies: A registered software development company in Kadapa engineering custom web applications, SaaS platforms, and mobile apps.",
+    "Learn about MOMO IT Technologies: An MSME-registered global software engineering firm building custom Next.js SaaS platforms, Flutter mobile apps, enterprise ERPs, and AI automation from India.",
   alternates: {
     canonical: "https://www.momoittechnologies.com/about",
   },
   openGraph: {
-    title: "About Us & Careers | MOMO IT Technologies — Software Development Company in Kadapa",
+    title: "About Us & Leadership | MOMO IT Technologies",
     description:
-      "Kadapa's 5.0★ rated software engineering company. Discover our mission, leadership, active career openings, and commercial case studies in Rayalaseema.",
+      "Architect-led custom software engineering, dedicated QA pods, and proprietary AI SaaS built for global startups and enterprises.",
     url: "https://www.momoittechnologies.com/about",
   },
 };
@@ -65,11 +65,11 @@ export default function AboutPage() {
         "@id": "https://www.momoittechnologies.com/about#webpage",
         "url": "https://www.momoittechnologies.com/about",
         "name": "About MOMO IT Technologies",
-        "description": "Background, corporate credentials, leadership, and mission of MOMO IT Technologies in Kadapa, Andhra Pradesh.",
+        "description": "Background, corporate credentials, leadership, and global engineering mission of MOMO IT Technologies, headquartered in Kadapa, Andhra Pradesh, India.",
         "mainEntity": {
-          "@type": "LocalBusiness",
+          "@type": ["Organization", "LocalBusiness"],
           "name": "MOMO IT TECHNOLOGIES",
-          "image": "https://www.momoittechnologies.com/logo.svg",
+          "image": "https://www.momoittechnologies.com/brand/logo-symbol.svg",
           "telephone": "+918639831132",
           "email": "info@momoittechnologies.com",
           "address": {
@@ -235,19 +235,19 @@ export default function AboutPage() {
               Recognizing that our academy students needed real commercial code exposure—and that local enterprises and global startups needed honest, transparent engineering without metro agency inflation—we expanded our operations into a dedicated <strong>Software Engineering &amp; IT Services division</strong>.
             </p>
             <p>
-              Today, our Kadapa engineering center actively designs, builds, and maintains commercial software products, including:
+              Today, our engineering division designs, builds, and maintains production-grade software systems across key domains:
             </p>
             <ul className="space-y-3 pl-2">
               <li className="flex items-start gap-3 p-3.5 rounded-xl bg-surface-light border border-gray-100">
                 <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
-                  <strong className="text-navy-950">AS REFRIGERATIONS (www.asrefrigerations.com):</strong><span className="text-sm text-gray-600 block mt-0.5">A multi-city appliance service &amp; HVAC dispatch platform across Kadapa and Bangalore with zero-commission dynamic NPCI UPI QR payments and dual native app shells.</span></div></li>
+                  <strong className="text-navy-950">Multi-City Field Service &amp; FinTech Platforms:</strong><span className="text-sm text-gray-600 block mt-0.5">Enterprise dispatch portals with zero-commission payment rails, dual mobile app shells, and real-time operational telemetry.</span></div></li>
               <li className="flex items-start gap-3 p-3.5 rounded-xl bg-surface-light border border-gray-100">
                 <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
-                  <strong className="text-navy-950">MANA TOURS &amp; TRAVELS (www.manatoursandtravels.com):</strong>
+                  <strong className="text-navy-950">SaaS, Mobility &amp; AI Automation Systems:</strong>
                   <span className="text-sm text-gray-600 block mt-0.5">
-                    Kadapa&apos;s 5.0★ premier travel, cab rental, and tour fleet booking platform featuring real-time vehicle reservations and 24/7 AI Voice assistance.
+                    Custom Next.js web platforms, agentic AI automation workflows, and dedicated Playwright/Selenium CI/CD quality engineering pods.
                   </span>
                 </div>
               </li>

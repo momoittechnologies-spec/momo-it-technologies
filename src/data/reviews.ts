@@ -12,28 +12,6 @@ export interface ReviewItem {
 
 export const reviewsData: ReviewItem[] = [
   {
-    id: "rev-as-refrigerations",
-    name: "Shaik Sameer",
-    role: "Founder & Master Technician",
-    companyOrLocation: "AS Refrigerations (Kadapa & Bangalore)",
-    rating: 5,
-    date: "Client Review",
-    text: "MOMO IT TECHNOLOGIES engineered our multi-city web & mobile booking platform across Kadapa and Bangalore. Their custom NPCI UPI QR engine eliminated third-party gateway commissions completely with direct bank settlement, and the automated booking dispatch streamlined our entire field technician workflow. True engineering excellence from Kadapa!",
-    source: "Client Feedback",
-    type: "commercial",
-  },
-  {
-    id: "rev-3",
-    name: "Pavan Kalyan M.",
-    role: "Founder, MANA Tours & Travels",
-    companyOrLocation: "Kadapa",
-    rating: 5,
-    date: "Client Review",
-    text: "MOMO IT TECHNOLOGIES built our entire online platform for MANA Tours & Travels Kadapa. The booking engine, 24/7 AI Voice integration, and clean mobile responsiveness brought a significant surge in our direct customer bookings. Truly top-tier engineering!",
-    source: "Client Feedback",
-    type: "commercial",
-  },
-  {
     id: "rev-1",
     name: "Shyam Sundar",
     role: "Automation Test Engineer",

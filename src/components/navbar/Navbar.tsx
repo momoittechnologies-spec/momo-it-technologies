@@ -379,37 +379,37 @@ export default function Navbar() {
                           Domain Solutions &amp; Industry Use Cases
                         </span>
                         <Link
-                          href="/case-studies"
+                          href="/services"
                           onClick={() => setIndustriesDropdownOpen(false)}
                           className="text-xs font-bold text-electric-600 hover:text-electric-700 flex items-center gap-1 shrink-0"
                         >
-                          <span>View Real Projects</span>
+                          <span>All Solutions</span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </Link>
                       </div>
 
                       <div className="grid grid-cols-2 gap-3 text-xs">
                         <Link
-                          href="/case-studies/as-refrigerations"
+                          href="/services/business-software"
                           onClick={() => setIndustriesDropdownOpen(false)}
                           className="p-3 rounded-xl hover:bg-blue-50/60 border border-gray-100 flex items-start gap-2.5 transition-colors"
                         >
                           <Wrench className="w-4 h-4 text-electric-600 shrink-0 mt-0.5" />
                           <div>
                             <strong className="text-navy-950 block text-xs">Field Services &amp; HVAC</strong>
-                            <span className="text-gray-500 text-[11px]">Doorstep booking, 0% UPI QR &amp; technician GPS routing.</span>
+                            <span className="text-gray-500 text-[11px]">Doorstep booking, payment rails &amp; technician GPS routing.</span>
                           </div>
                         </Link>
 
                         <Link
-                          href="/case-studies/mana-tours"
+                          href="/services/web-development"
                           onClick={() => setIndustriesDropdownOpen(false)}
                           className="p-3 rounded-xl hover:bg-blue-50/60 border border-gray-100 flex items-start gap-2.5 transition-colors"
                         >
                           <Car className="w-4 h-4 text-electric-600 shrink-0 mt-0.5" />
                           <div>
                             <strong className="text-navy-950 block text-xs">Travel &amp; Transportation</strong>
-                            <span className="text-gray-500 text-[11px]">Automated cab reservations &amp; WhatsApp ticket dispatch.</span>
+                            <span className="text-gray-500 text-[11px]">Automated cab reservations &amp; instant dispatch portals.</span>
                           </div>
                         </Link>
 
@@ -597,29 +597,6 @@ export default function Navbar() {
                   <span>Industries</span>
                   <span className="text-[10px] bg-gray-100 text-gray-700 px-2 py-0.5 rounded font-mono">
                     6 Domains
-                  </span>
-                </Link>
-                <Link
-                  href="/case-studies/reviewsmart-ai"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="px-3.5 py-3 min-h-[44px] rounded-xl text-sm font-semibold text-cyan-800 bg-cyan-50/70 hover:bg-cyan-100/70 active:bg-cyan-100 flex items-center justify-between border border-cyan-200/50 transition-colors"
-                >
-                  <span className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-cyan-600 shrink-0" />
-                    <span>ReviewSmart AI</span>
-                  </span>
-                  <span className="text-[10px] bg-cyan-600 text-white font-bold px-2 py-0.5 rounded font-mono">
-                    In-House SaaS
-                  </span>
-                </Link>
-                <Link
-                  href="/case-studies"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="px-3.5 py-3 min-h-[44px] rounded-xl text-sm font-semibold text-gray-800 hover:bg-gray-50 active:bg-gray-100 flex items-center justify-between transition-colors"
-                >
-                  <span>Case Studies</span>
-                  <span className="text-[10px] bg-gray-100 text-gray-700 px-2 py-0.5 rounded font-mono">
-                    3 Systems
                   </span>
                 </Link>
                 <Link

@@ -2,16 +2,16 @@ import React from "react";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact MOMO IT Technologies | Software & IT Training in Kadapa",
+  title: "Contact & Discovery Call | MOMO IT Technologies — Global Software Engineering",
   description:
-    "Get in touch with MOMO IT Technologies in Kadapa. Visit our campus at 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa, AP — 516003 or connect via WhatsApp (+91 86398 31132) for software development and academy training.",
+    "Schedule a technical discovery call or request a software project proposal from MOMO IT Technologies. Serving startups and enterprises globally (US, UK, UAE, APAC & India) via info@momoittechnologies.com and +91 86398 31132.",
   alternates: {
     canonical: "https://www.momoittechnologies.com/contact",
   },
   openGraph: {
-    title: "Contact MOMO IT Technologies | Kadapa Office & Campus",
+    title: "Contact MOMO IT Technologies | Book a Discovery Call",
     description:
-      "Reach out to MOMO IT Technologies for custom software development, QA automation, web applications, or IT career training in Kadapa, Andhra Pradesh.",
+      "Connect with our senior engineering team for custom SaaS development, AI automation, Flutter mobile apps, or dedicated QA pods worldwide.",
     url: "https://www.momoittechnologies.com/contact",
   },
 };
@@ -29,9 +29,9 @@ export default function ContactLayout({
         "@id": "https://www.momoittechnologies.com/contact#webpage",
         "url": "https://www.momoittechnologies.com/contact",
         "name": "Contact MOMO IT Technologies",
-        "description": "Contact desk and office location for MOMO IT Technologies in Kadapa, Andhra Pradesh.",
+        "description": "Global software engineering consultation desk and India headquarters for MOMO IT Technologies.",
         "mainEntity": {
-          "@type": "LocalBusiness",
+          "@type": ["Organization", "LocalBusiness"],
           "name": "MOMO IT TECHNOLOGIES",
           "telephone": "+918639831132",
           "email": "info@momoittechnologies.com",
@@ -45,8 +45,8 @@ export default function ContactLayout({
           },
           "geo": {
             "@type": "GeoCoordinates",
-            "latitude": 14.4713,
-            "longitude": 78.8237
+            "latitude": 14.4676915,
+            "longitude": 78.7875340
           },
           "hasMap": "https://share.google/ar7YZvarRrJtzXq70",
           "sameAs": [

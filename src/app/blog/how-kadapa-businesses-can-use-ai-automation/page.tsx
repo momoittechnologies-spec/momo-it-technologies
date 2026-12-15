@@ -46,7 +46,7 @@ const aiUseCases = [
   {
     title: "3. 24/7 AI Voice & Text Booking Assistance",
     desc: "For local cab services, tour operators, and diagnostic clinics, missing after-hours phone calls means losing business. Conversational AI voice agents answer calls in natural English and Telugu, collect customer trip details, and confirm bookings instantly.",
-    impact: "As demonstrated by MANA Tours & Travels (manatoursandtravels.com), capturing 100% of night-time inquiries.",
+    impact: "Capturing 100% of after-hours inquiries automatically via WhatsApp and AI voice.",
   },
   {
     title: "4. Automated Customer Review & Loyalty Engagement",
@@ -250,17 +250,17 @@ export default function AiAutomationKadapaPage() {
                 Live Regional Case Study
               </div>
               <h3 className="text-2xl font-extrabold text-navy-950">
-                MANA Tours &amp; Travels: 24/7 AI Voice Booking Engine
+                Fleet &amp; Mobility: 24/7 AI Voice Booking Engine
               </h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                Kadapa&apos;s leading tour and cab rental provider, <strong>MANA TOURS &amp; TRAVELS</strong> (manatoursandtravels.com), partnered with MOMO IT Technologies to deploy an intelligent 24/7 customer booking system. Instead of missing travelers calling late at night for Tirupati or Bangalore airport drops, the system handles trip queries, calculates kilometer rates, and confirms bookings automatically.
+                Travel and fleet operators in Kadapa often lose late-night bookings when calls go unanswered. We engineer intelligent 24/7 customer booking systems that handle trip queries, calculate kilometer rates, and confirm bookings automatically over WhatsApp.
               </p>
               <div className="pt-2">
                 <Link
-                  href="/case-studies/mana-tours"
+                  href="/services/ai-automation"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-navy-950 hover:text-brand-600 transition-colors"
                 >
-                  <span>Read Full MANA Tours Case Study</span>
+                  <span>Explore AI Automation Services</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>

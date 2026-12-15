@@ -16,7 +16,6 @@ import {
 } from "lucide-react";
 
 export default function ClientPayPage() {
-  const [selectedClient, setSelectedClient] = useState("AS REFRIGERATIONS");
   const [customClientName, setCustomClientName] = useState("");
   const [feeCategory, setFeeCategory] = useState("PLATFORM_FEE");
   const [amount, setAmount] = useState<number>(500);
@@ -58,7 +57,7 @@ Billing WhatsApp: ${vendorConfig.whatsappPhone}`;
     handleCopy(details, "all-bank");
   };
 
-  const effectiveClient = selectedClient === "OTHER" ? (customClientName || "Client Business") : selectedClient;
+  const effectiveClient = customClientName || "Client Business";
   const effectiveAmount = customAmount ? Math.max(1, Number(customAmount) || 0) : amount;
 
   // Clean UPI Deep Link adhering strictly to NPCI UPI Specifications
@@ -121,26 +120,15 @@ Billing WhatsApp: ${vendorConfig.whatsappPhone}`;
               {/* Client Selection */}
               <div>
                 <label className="block text-xs font-bold text-gray-700 mb-1.5">
-                  Select Your Restaurant / Business:
+                  Client / Organization Name:
                 </label>
-                <select
-                  value={selectedClient}
-                  onChange={(e) => setSelectedClient(e.target.value)}
+                <input
+                  type="text"
+                  placeholder="Enter your company or project name"
+                  value={customClientName}
+                  onChange={(e) => setCustomClientName(e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-xs font-semibold bg-gray-50 focus:outline-none focus:border-brand-500"
-                >
-                  <option value="AS REFRIGERATIONS">AS REFRIGERATIONS (Kadapa HQ &amp; Bangalore)</option>
-                  <option value="Mana Tours & Travels">Mana Tours &amp; Travels</option>
-                  <option value="OTHER">Other Restaurant / Client Partner...</option>
-                </select>
-                {selectedClient === "OTHER" && (
-                  <input
-                    type="text"
-                    placeholder="Enter your business/restaurant name"
-                    value={customClientName}
-                    onChange={(e) => setCustomClientName(e.target.value)}
-                    className="w-full mt-2 px-3.5 py-2 rounded-xl border border-gray-200 text-xs bg-white"
-                  />
-                )}
+                />
               </div>
 
               {/* Fee Category */}

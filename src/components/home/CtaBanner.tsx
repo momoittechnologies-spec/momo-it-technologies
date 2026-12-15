@@ -15,13 +15,13 @@ export default function CtaBanner() {
             <div className="lg:col-span-7">
               <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-cyan-300 mb-4">
                 <span className="w-2 h-2 rounded-full bg-emerald-400" />
-                <span>Full-Lifecycle Software Engineering · Kadapa HQ</span>
+                <span>Global Software Engineering Partner · India HQ</span>
               </div>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight font-heading text-white leading-tight mb-4">
                 Have a product or system to build? Let&apos;s engineer it properly.
               </h2>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
-                Partner directly with senior engineers for scalable SaaS platforms, Flutter mobile apps, AI automation, and custom business ERPs with transparent fixed milestones.
+                Partner directly with senior engineers for scalable SaaS platforms, Flutter mobile apps, agentic AI workflows, and enterprise software—delivered globally with transparent milestones and full IP ownership.
               </p>
             </div>
 
@@ -67,7 +67,7 @@ export default function CtaBanner() {
             </div>
             <div className="flex items-center gap-2">
               <Lock className="w-4 h-4 text-blue-400 shrink-0" />
-              <span>Mutual NDA Protection Day One</span>
+              <span>Mutual NDA &amp; Multi-Currency Billing</span>
             </div>
           </div>
         </div>

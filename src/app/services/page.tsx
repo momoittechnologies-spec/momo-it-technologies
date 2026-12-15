@@ -5,16 +5,16 @@ import { servicesData } from "@/data/services";
 import SaaSEstimator from "@/components/services/SaaSEstimator";
 
 export const metadata = {
-  title: "Software Engineering & Digital Marketing Services in Kadapa | MOMO IT Technologies",
+  title: "Custom Software, SaaS, AI & QA Engineering Services | MOMO IT Technologies",
   description:
-    "Explore our complete suite of software and digital growth services in Kadapa: Web & SaaS Engineering, Social Media Management, Digital Marketing, QA Automation, Mobile Apps, and AI Solutions.",
+    "Explore our global software engineering services: Next.js Web & SaaS Platforms, Agentic AI & Workflow Automation, Flutter Mobile Apps, Dedicated QA Automation Pods, Enterprise ERPs, and Digital Growth.",
   alternates: {
     canonical: "https://www.momoittechnologies.com/services",
   },
   openGraph: {
-    title: "Software Engineering & Digital Marketing Services in Kadapa | MOMO IT Technologies",
+    title: "Custom Software, SaaS, AI & QA Engineering Services | MOMO IT Technologies",
     description:
-      "Web & SaaS development, Social Media Management, Digital Marketing & SEO, QA automation pods, Flutter mobile apps, and AI software engineering in Kadapa, Andhra Pradesh.",
+      "Architect-led Web & SaaS development, AI automation workflows, Playwright/Selenium QA pods, Flutter mobile apps, and custom enterprise software built for global scale.",
     url: "https://www.momoittechnologies.com/services",
   },
 };

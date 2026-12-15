@@ -367,17 +367,17 @@ export default function SoftwareDevelopmentKadapaPage() {
           {/* Section: Case Study Callout */}
           <div className="bg-gradient-to-r from-blue-50 via-white to-brand-50 border border-gray-200/80 rounded-3xl p-8 sm:p-10 mb-14 flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
-              <div className="text-xs font-bold text-blue-800 uppercase tracking-wider mb-1">Live Kadapa Production Deployment</div>
-              <h3 className="text-2xl font-extrabold text-navy-950">MANA Tours &amp; Travels Logistics Platform</h3>
+              <div className="text-xs font-bold text-blue-800 uppercase tracking-wider mb-1">Enterprise Software Capability</div>
+              <h3 className="text-2xl font-extrabold text-navy-950">Multi-Tier Logistics &amp; Fleet Reservation Systems</h3>
               <p className="text-sm text-gray-600 mt-2 max-w-xl">
-                A custom multi-tier fleet management engine featuring dynamic fare calculation, customer route management, and automated WhatsApp ticketing dispatch.
+                Custom multi-tier fleet management engines featuring dynamic fare calculation, customer route management, and automated WhatsApp ticketing dispatch.
               </p>
             </div>
             <Link
-              href="/case-studies/mana-tours"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-950 hover:bg-navy-900 text-white font-bold text-xs sm:text-sm shrink-0 transition-all shadow-md"
             >
-              <span>View Case Study</span>
+              <span>Schedule Discovery Call</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

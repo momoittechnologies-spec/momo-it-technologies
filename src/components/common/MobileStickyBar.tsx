@@ -3,7 +3,7 @@ import { PhoneCall, MessageCircle } from "lucide-react";
 
 export default function MobileStickyBar() {
   const whatsappMessage = encodeURIComponent(
-    "Hello MOMO IT Technologies! I'm reaching out from Kadapa regarding software development / IT services for my business."
+    "Hello MOMO IT Technologies! I would like to discuss a software engineering project or technical consultation."
   );
   const whatsappUrl = `https://wa.me/918639831132?text=${whatsappMessage}`;
 

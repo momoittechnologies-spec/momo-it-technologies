@@ -36,22 +36,22 @@ export default function Footer() {
                   MOMO <span className="text-electric-400">IT TECHNOLOGIES</span>
                 </span>
                 <span className="text-[10px] text-gray-400 uppercase tracking-widest">
-                  Software Engineering &amp; AI Systems · Kadapa HQ
+                  Global Software Engineering &amp; AI · India HQ
                 </span>
               </div>
             </div>
 
             <p className="text-sm text-gray-400 leading-relaxed max-w-sm">
-              <strong>Engineering Digital Products. Transforming Businesses.</strong> We design, build, and deploy high-concurrency SaaS platforms, mobile applications, and AI-powered business systems for ambitious founders and enterprises.
+              <strong>Engineering Digital Products. Transforming Businesses.</strong> We design, build, and scale Next.js SaaS platforms, Flutter mobile apps, automated QA pods, and AI systems for global clients.
             </p>
 
             <div className="flex flex-wrap gap-2 pt-1">
               <Link
-                href="/kadapa"
+                href="/services"
                 className="inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full bg-navy-900 text-electric-300 border border-electric-500/30 hover:border-electric-500/60 transition-colors"
               >
                 <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-                5.0★ Google Rated (Kadapa)
+                5.0★ Google Rated · Global Delivery
               </Link>
               <span className="inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-full bg-navy-900 text-cyan-300 border border-cyan-500/40 font-mono text-[11px]">
                 <ShieldCheck className="w-3.5 h-3.5 text-cyan-400" />
@@ -146,25 +146,18 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/case-studies" className="hover:text-electric-400 transition-colors">
-                  Our Work &amp; Case Studies
+                <Link href="/services" className="hover:text-electric-400 transition-colors">
+                  Solutions Overview
                 </Link>
               </li>
               <li>
-                <Link href="/case-studies/reviewsmart-ai" className="hover:text-cyan-400 transition-colors flex items-center gap-1.5">
-                  <span>ReviewSmart AI</span>
-                  <span className="text-[10px] bg-cyan-500/20 text-cyan-300 px-1 rounded font-mono">SaaS</span>
+                <Link href="/architecture" className="hover:text-electric-400 transition-colors">
+                  Systems Architecture
                 </Link>
               </li>
               <li>
-                <Link href="/case-studies/as-refrigerations" className="hover:text-electric-400 transition-colors flex items-center gap-1">
-                  <span>AS REFRIGERATIONS</span>
-                  <span className="text-[10px] bg-electric-500/20 text-electric-300 px-1 rounded">Live</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/case-studies/mana-tours" className="hover:text-electric-400 transition-colors">
-                  MANA Tours &amp; Travels
+                <Link href="/blog" className="hover:text-electric-400 transition-colors">
+                  Insights &amp; Guides
                 </Link>
               </li>
               <li>
@@ -241,8 +234,8 @@ export default function Footer() {
                 </a>
               </div>
               <div className="pt-1">
-                <span className="text-xs text-gray-300 block font-semibold">Hours:</span>
-                <span className="text-xs text-gray-400">Mon - Sat: 8:00 AM - 8:00 PM IST</span>
+                <span className="text-xs text-gray-300 block font-semibold">Global Hours:</span>
+                <span className="text-xs text-gray-400">Mon - Sat · IST + US/UK/UAE Overlap</span>
               </div>
               <div className="pt-2">
                 <Link
@@ -268,8 +261,8 @@ export default function Footer() {
             <Link href="/services" className="hover:text-gray-400 transition-colors">
               All Solutions
             </Link>
-            <Link href="/case-studies" className="hover:text-gray-400 transition-colors">
-              Our Work
+            <Link href="/architecture" className="hover:text-gray-400 transition-colors">
+              Architecture
             </Link>
             <Link href="/blog" className="text-gray-400 hover:text-white transition-colors">
               Insights &amp; Guides
@@ -282,7 +275,7 @@ export default function Footer() {
             </Link>
             <Link href="/pay" className="text-electric-400 hover:text-electric-300 font-semibold transition-colors flex items-center gap-1">
               <span>Client Pay &amp; Billing</span>
-              <span className="text-[10px] bg-electric-500/20 text-electric-300 px-1.5 py-0.5 rounded font-bold font-mono">UPI / SBI</span>
+              <span className="text-[10px] bg-electric-500/20 text-electric-300 px-1.5 py-0.5 rounded font-bold font-mono">SWIFT / Stripe / UPI</span>
             </Link>
           </div>
         </div>

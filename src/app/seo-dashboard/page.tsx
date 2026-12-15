@@ -307,7 +307,7 @@ const KEYWORD_DATABASE: KeywordItem[] = [
   {
     id: "k-27",
     query: "restaurant billing software with qr ordering kadapa",
-    targetUrl: "/case-studies/as-refrigerations",
+    targetUrl: "/services/business-software-kadapa",
     tier: "Long-Tail",
     intent: "Commercial",
     modifier: "Kadapa",
@@ -317,7 +317,7 @@ const KEYWORD_DATABASE: KeywordItem[] = [
   {
     id: "k-28",
     query: "outstation cab booking portal development kadapa",
-    targetUrl: "/case-studies/mana-tours",
+    targetUrl: "/services/web-development-kadapa",
     tier: "Long-Tail",
     intent: "Commercial",
     modifier: "Kadapa",

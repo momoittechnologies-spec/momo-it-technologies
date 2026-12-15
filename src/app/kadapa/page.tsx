@@ -112,7 +112,7 @@ const faqs = [
   },
   {
     q: "Does MOMO IT Technologies develop custom software for local Kadapa businesses?",
-    a: "Yes. We design and engineer end-to-end custom software, billing systems, ecommerce storefronts, and cloud PWAs. For example, we built and deployed the multi-city appliance service booking platform and 0% UPI payment engine for AS REFRIGERATIONS right here in Kadapa.",
+    a: "Yes. We design and engineer end-to-end custom software, billing systems, ecommerce storefronts, and cloud PWAs with dynamic UPI checkout and automated workflows right here in Kadapa.",
   },
   {
     q: "What training courses are conducted at MOMO Academy in Kadapa?",
@@ -355,54 +355,54 @@ export default function KadapaLocationPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="bg-navy-900/80 border border-cyan-800/50 rounded-2xl p-6 relative overflow-hidden">
                 <div className="flex items-center justify-between mb-3">
-                  <span className="text-xs font-bold text-cyan-400">Proprietary AI SaaS</span>
-                  <span className="text-[10px] px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 font-bold">Active SaaS</span>
+                  <span className="text-xs font-bold text-cyan-400">SaaS &amp; AI Engineering</span>
+                  <span className="text-[10px] px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 font-bold">Core Capability</span>
                 </div>
-                <h3 className="text-xl font-bold text-white mb-2">ReviewSmart AI</h3>
+                <h3 className="text-xl font-bold text-white mb-2">AI Automation &amp; SaaS</h3>
                 <p className="text-xs text-gray-300 leading-relaxed mb-4">
-                  Intelligent Google review acceleration platform engineered in Kadapa with contactless QR standees, AI sentiment triage, and WhatsApp automation (www.reviewsmart.online).
+                  Multi-tenant Next.js SaaS platforms, intelligent agentic workflows, enterprise RAG search, and automated WhatsApp pipelines engineered under strict NDA.
                 </p>
                 <Link
-                  href="/case-studies/reviewsmart-ai"
+                  href="/services/ai-automation"
                   className="text-xs font-bold text-cyan-300 hover:text-cyan-200 inline-flex items-center gap-1"
                 >
-                  <span>Read Full Case Study</span>
+                  <span>Explore AI Solutions</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
 
               <div className="bg-navy-900/80 border border-navy-800 rounded-2xl p-6">
                 <div className="flex items-center justify-between mb-3">
-                  <span className="text-xs font-bold text-brand-400">Appliance Service &amp; Field Ops</span>
-                  <span className="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold">Live Production</span>
+                  <span className="text-xs font-bold text-brand-400">Field Ops &amp; FinTech Rails</span>
+                  <span className="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold">Enterprise</span>
                 </div>
-                <h3 className="text-xl font-bold text-white mb-2">AS REFRIGERATIONS</h3>
+                <h3 className="text-xl font-bold text-white mb-2">Service Dispatch &amp; Billing</h3>
                 <p className="text-xs text-gray-300 leading-relaxed mb-4">
-                  Multi-city appliance service booking platform across Kadapa and Bangalore with dynamic 0% fee NPCI UPI QR payments, 4-digit PIN authentication, and dual mobile app shells.
+                  Multi-city service booking platforms, dual customer/partner mobile shells, and 0%-commission direct payment engines with automated dispatching.
                 </p>
                 <Link
-                  href="/case-studies/as-refrigerations"
+                  href="/services/business-software"
                   className="text-xs font-bold text-brand-300 hover:text-brand-200 inline-flex items-center gap-1"
                 >
-                  <span>Read Full Case Study</span>
+                  <span>Explore Business Systems</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
 
               <div className="bg-navy-900/80 border border-navy-800 rounded-2xl p-6">
                 <div className="flex items-center justify-between mb-3">
-                  <span className="text-xs font-bold text-sky-400">Travel &amp; Fleet Logistics</span>
-                  <span className="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold">Live Production</span>
+                  <span className="text-xs font-bold text-sky-400">Mobility &amp; Reservations</span>
+                  <span className="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-bold">Scalable Web</span>
                 </div>
-                <h3 className="text-xl font-bold text-white mb-2">MANA Tours &amp; Travels</h3>
+                <h3 className="text-xl font-bold text-white mb-2">Fleet &amp; Booking Portals</h3>
                 <p className="text-xs text-gray-300 leading-relaxed mb-4">
-                  End-to-end fleet booking portal, dynamic pricing calculation, automated WhatsApp reservation ticketing, and customer driver live coordination.
+                  End-to-end reservation portals, dynamic fare calculation, automated ticket dispatch, and customer-driver coordination workflows.
                 </p>
                 <Link
-                  href="/case-studies/mana-tours"
+                  href="/services/web-development"
                   className="text-xs font-bold text-brand-300 hover:text-brand-200 inline-flex items-center gap-1"
                 >
-                  <span>Read Full Case Study</span>
+                  <span>Explore Web Engineering</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

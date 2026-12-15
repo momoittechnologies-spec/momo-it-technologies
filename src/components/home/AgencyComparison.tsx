@@ -16,10 +16,10 @@ const comparisonRows = [
     momo: "Automated Playwright, Selenium 4 & RestAssured test suites in CI/CD.",
   },
   {
-    criteria: "Payment Architecture",
+    criteria: "Payments & FinTech",
     category: "Unit Economics",
-    traditional: "Third-party gateways taking 2.0%–3.5% commission on every transaction.",
-    momo: "Custom dynamic NPCI UPI QR generation for direct 0%-commission settlement.",
+    traditional: "Rigid single-currency checkout or high-commission payment wrappers.",
+    momo: "Stripe multi-currency subscriptions, webhooks & 0%-fee direct payment rails.",
   },
   {
     criteria: "Code & IP Ownership",

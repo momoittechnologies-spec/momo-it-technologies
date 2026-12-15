@@ -275,10 +275,10 @@ export default function FullStackDevelopmentTrainingKadapaPage() {
                 <span>Enquire Full-Stack Batch on WhatsApp</span>
               </a>
               <Link
-                href="/case-studies"
+                href="/architecture"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-navy-950 hover:bg-navy-900 text-white font-bold text-sm transition-all"
               >
-                <span>View Company Projects</span>
+                <span>Explore System Architecture</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

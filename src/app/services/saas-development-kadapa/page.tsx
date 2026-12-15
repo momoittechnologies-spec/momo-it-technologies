@@ -410,10 +410,10 @@ export default function SaasDevelopmentKadapaPage() {
               </p>
             </div>
             <Link
-              href="/case-studies/as-refrigerations"
+              href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-950 hover:bg-navy-900 text-white font-bold text-xs sm:text-sm shrink-0 transition-all shadow-md"
             >
-              <span>Read Case Study</span>
+              <span>Request SaaS Proposal</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

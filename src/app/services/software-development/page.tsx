@@ -364,20 +364,20 @@ export default function SoftwareDevelopmentPage() {
         <div className="mb-20 bg-gradient-to-br from-navy-950 to-slate-900 rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden">
           <div className="relative z-10 max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-wider text-brand-400 bg-brand-950/60 border border-brand-800 px-3 py-1 rounded-full">
-              Production Case Study
+              Production Architecture
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight mt-4 mb-4">
-              MANA Tours &amp; Travels: Automated Dispatch &amp; Fleet ERP
+              Automated Dispatch &amp; Enterprise Fleet ERP Systems
             </h2>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">
-              Replaced manual phone call scheduling and paper driver logs with a real-time fleet reservation engine, dynamic fare computation, and instant WhatsApp booking notifications.
+              Replace manual phone call scheduling and paper logs with a real-time reservation engine, dynamic fare computation, and instant automated dispatch notifications.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link
-                href="/case-studies/mana-tours"
+                href="/contact"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand-500 hover:bg-brand-400 text-navy-950 font-bold text-xs sm:text-sm transition-all"
               >
-                <span>View Logistics Case Study</span>
+                <span>Request System Proposal</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link

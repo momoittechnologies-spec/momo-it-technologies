@@ -1,6 +1,6 @@
 # MOMO IT TECHNOLOGIES
 
-> MOMO IT TECHNOLOGIES is a Govt. of India MSME-registered software engineering company, proprietary AI SaaS builder, and IT career academy headquartered in Kadapa, Andhra Pradesh, India. We engineer custom Next.js web platforms, SaaS products (including our in-house ReviewSmart AI), Flutter mobile apps, enterprise ERP/billing systems, QA automation pods, and agentic AI workflows.
+> MOMO IT TECHNOLOGIES is a global software engineering company, proprietary AI SaaS builder, and technical talent lab headquartered in Kadapa, Andhra Pradesh, India (MSME Registered). Serving clients worldwide across North America, the UK, Europe, the Middle East, APAC, and India, we engineer custom Next.js web platforms, multi-tenant SaaS products (including our in-house ReviewSmart AI), Flutter mobile apps, enterprise ERP/billing systems, dedicated QA automation pods, and agentic AI workflows.
 
 ## Verified Business Identity
 
@@ -19,12 +19,10 @@
 - Google Business Profile: https://share.google/ar7YZvarRrJtzXq70
 - Full LLM Context: https://www.momoittechnologies.com/llms-full.txt
 
-## Flagship Products & Case Studies
+## Systems & Engineering Capabilities
 
-- [ReviewSmart AI](https://www.momoittechnologies.com/case-studies/reviewsmart-ai): Proprietary in-house AI SaaS platform (live at https://www.reviewsmart.online) automating Google Business 5-star review collection via contactless smart NFC/QR standees, AI review drafting, sentiment routing, and WhatsApp follow-ups.
-- [AS REFRIGERATIONS](https://www.momoittechnologies.com/case-studies/as-refrigerations): Dual-hub multi-city field operations & HVAC dispatch platform (Kadapa 19 wards & Bangalore 25 localities) featuring 0% commission dynamic NPCI UPI QR billing, zero-SMS 4-digit PIN auth, and Customer/Technician mobile app shells.
-- [MANA Tours & Travels](https://www.momoittechnologies.com/case-studies/mana-tours): Mobile-first fleet booking & outstation taxi dispatch portal across Kadapa and Rayalaseema with instant WhatsApp fare confirmation and 5.0★ customer rating.
-- [All Case Studies](https://www.momoittechnologies.com/case-studies): Complete portfolio of proprietary SaaS systems and commercial client deployments.
+- [Solutions Overview](https://www.momoittechnologies.com/services): Complete software, SaaS, AI automation, mobile, and QA engineering capabilities.
+- [Systems Architecture](https://www.momoittechnologies.com/architecture): Production blueprint covering edge SSR, PostgreSQL/Supabase ACID storage, Spring Boot/FastAPI backends, and Docker releases.
 
 ## Core Engineering Services
 

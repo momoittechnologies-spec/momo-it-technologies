@@ -1,36 +1,36 @@
 import React from "react";
 import Link from "next/link";
-import { ShieldCheck, Star, Code2, Layers, ArrowUpRight } from "lucide-react";
+import { ShieldCheck, Star, Globe2, Layers, ArrowUpRight } from "lucide-react";
 
 const trustMetrics = [
   {
     icon: Star,
     accent: "text-amber-400",
     metric: "5.0 ★",
-    title: "Google Rating",
-    subtitle: "Verified Client Reviews · Kadapa HQ",
+    title: "Verified Rating",
+    subtitle: "Top-Rated Engineering & Client Satisfaction",
   },
   {
-    icon: Layers,
-    accent: "text-cyan-400",
-    metric: "Live",
-    title: "SaaS & Client Platforms",
-    subtitle: "ReviewSmart AI, AS Refrigerations & MANA Tours",
-    href: "/case-studies",
+    icon: Globe2,
+    accent: "text-blue-400",
+    metric: "Global",
+    title: "Timezone Overlap",
+    subtitle: "US EST · UK/EU GMT · UAE GST · India IST",
   },
   {
     icon: ShieldCheck,
     accent: "text-emerald-400",
     metric: "100%",
     title: "Code & IP Ownership",
-    subtitle: "Full Git Repository & Infrastructure Handover",
+    subtitle: "Mutual NDA, Full Git Repo & Cloud Handover",
   },
   {
-    icon: Code2,
-    accent: "text-blue-400",
-    metric: "Direct",
-    title: "Senior Engineering",
-    subtitle: "Architect-Led Sprints & Automated QA",
+    icon: Layers,
+    accent: "text-cyan-400",
+    metric: "CI/CD",
+    title: "Automated Quality",
+    subtitle: "Architect-Led Sprints · Playwright & Selenium QA",
+    href: "/services/qa-automation",
   },
 ];
 

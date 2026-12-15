@@ -54,8 +54,8 @@ const slides: HeroSlide[] = [
       href: "/contact",
     },
     secondaryCta: {
-      label: "Explore Our Work",
-      href: "/case-studies",
+      label: "Explore Solutions",
+      href: "/services",
       icon: "layers",
     },
   },
@@ -120,8 +120,8 @@ const slides: HeroSlide[] = [
       href: "/services/mobile-app-development",
     },
     secondaryCta: {
-      label: "View Our Work",
-      href: "/case-studies",
+      label: "Systems Architecture",
+      href: "/architecture",
       icon: "mobile",
     },
   },
@@ -133,25 +133,21 @@ export default function HeroSlider() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [loadedSlides, setLoadedSlides] = useState<number[]>([0]);
   const [isPaused, setIsPaused] = useState(false);
-  const [progress, setProgress] = useState(0);
-  const progressIntervalRef = useRef<NodeJS.Timeout | null>(null);
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const touchStartXRef = useRef<number | null>(null);
   const touchEndXRef = useRef<number | null>(null);
   const sliderContainerRef = useRef<HTMLDivElement | null>(null);
 
   const nextSlide = useCallback(() => {
     setActiveIndex((prev) => (prev + 1) % slides.length);
-    setProgress(0);
   }, []);
 
   const prevSlide = useCallback(() => {
     setActiveIndex((prev) => (prev - 1 + slides.length) % slides.length);
-    setProgress(0);
   }, []);
 
   const goToSlide = useCallback((index: number) => {
     setActiveIndex(index);
-    setProgress(0);
   }, []);
 
   // Progressively hydrate adjacent slides after mount so Slide 0 loads alone for instant LCP
@@ -190,30 +186,20 @@ export default function HeroSlider() {
     return () => document.removeEventListener("visibilitychange", handleVisibilityChange);
   }, []);
 
-  // Autoplay and progress bar interval
+  // Single-timeout autoplay (zero 50ms React re-renders; progress bar uses GPU CSS scaleX)
   useEffect(() => {
-    // Check reduced motion preference
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (prefersReducedMotion || isPaused) {
-      if (progressIntervalRef.current) clearInterval(progressIntervalRef.current);
+      if (timerRef.current) clearTimeout(timerRef.current);
       return;
     }
 
-    const stepMs = 50;
-    const progressIncrement = (stepMs / AUTOPLAY_DURATION) * 100;
-
-    progressIntervalRef.current = setInterval(() => {
-      setProgress((prev) => {
-        if (prev >= 100) {
-          nextSlide();
-          return 0;
-        }
-        return prev + progressIncrement;
-      });
-    }, stepMs);
+    timerRef.current = setTimeout(() => {
+      nextSlide();
+    }, AUTOPLAY_DURATION);
 
     return () => {
-      if (progressIntervalRef.current) clearInterval(progressIntervalRef.current);
+      if (timerRef.current) clearTimeout(timerRef.current);
     };
   }, [isPaused, nextSlide, activeIndex]);
 
@@ -364,29 +350,14 @@ export default function HeroSlider() {
                     </a>
                   </div>
 
-                  {/* Restrained Client Deployment Evidence Line */}
+                  {/* Restrained Engineering Standards Line */}
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-200 font-mono drop-shadow-[0_1px_6px_rgba(4,10,24,0.9)]">
-                    <span className="text-gray-300 font-semibold">Live Platforms:</span>
-                    <Link
-                      href="/case-studies/reviewsmart-ai"
-                      className="text-cyan-300 hover:text-cyan-200 transition-colors font-semibold hover:underline underline-offset-2"
-                    >
-                      ReviewSmart AI
-                    </Link>
+                    <span className="text-gray-300 font-semibold">Delivery Standards:</span>
+                    <span className="text-cyan-300 font-semibold">100% IP Ownership</span>
                     <span className="text-gray-500">·</span>
-                    <Link
-                      href="/case-studies/as-refrigerations"
-                      className="text-cyan-300 hover:text-cyan-200 transition-colors font-medium hover:underline underline-offset-2"
-                    >
-                      AS REFRIGERATIONS
-                    </Link>
+                    <span className="text-cyan-300 font-medium">Mutual NDA Day One</span>
                     <span className="text-gray-500">·</span>
-                    <Link
-                      href="/case-studies/mana-tours"
-                      className="text-cyan-300 hover:text-cyan-200 transition-colors font-medium hover:underline underline-offset-2"
-                    >
-                      MANA Tours &amp; Travels
-                    </Link>
+                    <span className="text-cyan-300 font-medium">CI/CD Automated QA</span>
                   </div>
                 </div>
               </div>
@@ -441,16 +412,19 @@ export default function HeroSlider() {
                   }`}
                   aria-label={`Go to slide ${idx + 1}: ${slide.tabLabel}`}
                 >
-                  {/* Active Progress Bar */}
+                  {/* Active Progress Bar (GPU CSS keyframe scaleX) */}
                   <div className="absolute -top-3 left-0 right-0 h-0.5 bg-white/20 overflow-hidden rounded-full">
-                    <div
-                      className={`h-full bg-gradient-to-r from-blue-500 to-cyan-400 transition-all duration-75 ${
-                        isSelected ? "w-full" : "w-0"
-                      }`}
-                      style={{
-                        width: isSelected ? `${progress}%` : "0%",
-                      }}
-                    />
+                    {isSelected ? (
+                      <div
+                        key={`prog-${activeIndex}`}
+                        className="h-full w-full bg-gradient-to-r from-blue-500 to-cyan-400 animate-hero-progress"
+                        style={{
+                          animationPlayState: isPaused ? "paused" : "running",
+                        }}
+                      />
+                    ) : (
+                      <div className="h-full w-0" />
+                    )}
                   </div>
 
                   <div className="flex items-center gap-2 drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">

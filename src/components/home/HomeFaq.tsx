@@ -38,8 +38,16 @@ export const homeFaqs = [
     a: "Yes. We provide dedicated engineering pods consisting of full-stack developers, UI/UX designers, and QA automation engineers who integrate directly with your company's Slack/Jira. Squads operate on agile 2-week sprint cadences with daily standups and transparent commit histories.",
   },
   {
+    q: "How do you work with international clients across US, UK, UAE, and APAC time zones?",
+    a: "Our engineering pods operate with dedicated daily overlap hours across US Eastern (EST), UK/Europe (GMT/CET), UAE (GST), and APAC time zones. We collaborate asynchronously inside your Slack, GitHub, and Linear/Jira workflows with live weekly Google Meet/Zoom sprint demos and accept international billing in USD, EUR, GBP, AED, and INR via SWIFT wire or card.",
+  },
+  {
+    q: "What engagement models do you offer for startups and enterprises?",
+    a: "We offer three flexible engagement models: Fixed-Scope Milestone Builds (ideal for SaaS MVPs, custom portals, and defined releases), Dedicated Monthly Engineering Pods (senior full-stack + QA engineers embedded in your team), and Bounded AI & QA Automation Sprints. Every engagement begins with a free 30-minute technical discovery call and Mutual NDA.",
+  },
+  {
     q: "What makes MOMO IT Technologies different from typical agencies?",
-    a: "We are an engineering-first technology company, not a generic marketing agency. We build custom software with automated test coverage, zero-commission payment architectures (like our proprietary NPCI UPI QR engine for AS Refrigerations), and sovereign code ownership backed by a physical engineering office in Kadapa, AP.",
+    a: "We are an engineering-first technology company, not a template agency. We build production systems with automated Playwright/Selenium test coverage, modern cloud-native stacks, zero-lock-in 100% source code ownership, and direct architect-led communication—combining high Indian engineering efficiency with international delivery standards.",
   },
 ];
 

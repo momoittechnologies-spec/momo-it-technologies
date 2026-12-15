@@ -311,10 +311,10 @@ export default function AiDevelopmentKadapaPage() {
               </div>
               <div className="flex flex-col gap-2.5 shrink-0 w-full md:w-auto">
                 <Link
-                  href="/case-studies/reviewsmart-ai"
+                  href="/contact"
                   className="px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-bold text-center shadow-lg transition-all"
                 >
-                  View AI Case Study →
+                  Schedule AI Consultation →
                 </Link>
                 <a
                   href="https://www.reviewsmart.online"

@@ -371,20 +371,20 @@ export default function WebDevelopmentPage() {
         <div className="mb-20 bg-gradient-to-br from-navy-950 to-slate-900 rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden">
           <div className="relative z-10 max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-wider text-brand-400 bg-brand-950/60 border border-brand-800 px-3 py-1 rounded-full">
-              Verified Production Case Study
+              Production Web Architecture
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight mt-4 mb-4">
-              AS REFRIGERATIONS: Multi-City Dual Hub &amp; Dynamic NPCI UPI Engine
+              Multi-City Service Portals &amp; 0%-Fee Payment Rails
             </h2>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">
-              We engineered a direct ordering web platform and thermal POS printing system that bypassed 30% third-party aggregator commissions and reduced order turnaround to under 2 seconds.
+              We engineer direct-to-consumer web platforms, real-time dispatch dashboards, and direct payment integrations that eliminate marketplace commissions with sub-second response times.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link
-                href="/case-studies/as-refrigerations"
+                href="/architecture"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand-500 hover:bg-brand-400 text-navy-950 font-bold text-xs sm:text-sm transition-all"
               >
-                <span>Read Full Case Study</span>
+                <span>Explore System Architecture</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link

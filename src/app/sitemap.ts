@@ -51,12 +51,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog/how-kadapa-businesses-can-use-ai-automation", priority: 0.85, changeFrequency: "monthly" },
     { path: "/blog/best-software-development-solutions-for-businesses-in-kadapa", priority: 0.85, changeFrequency: "monthly" },
 
-    // Case Studies & Proof
-    { path: "/case-studies", priority: 0.85, changeFrequency: "weekly" },
-    { path: "/case-studies/reviewsmart-ai", priority: 0.9, changeFrequency: "weekly" },
-    { path: "/case-studies/as-refrigerations", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/case-studies/mana-tours", priority: 0.8, changeFrequency: "monthly" },
-
     // Company, Review & Contact
     { path: "/about", priority: 0.8, changeFrequency: "monthly" },
     { path: "/contact", priority: 0.85, changeFrequency: "weekly" },

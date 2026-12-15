@@ -3,7 +3,6 @@ import { preload } from "react-dom";
 import HeroSection from "@/components/home/HeroSection";
 import TrustStrip from "@/components/home/TrustStrip";
 import ServicesGrid from "@/components/home/ServicesGrid";
-import FlagshipShowcase from "@/components/home/FlagshipShowcase";
 import ProcessSection from "@/components/home/ProcessSection";
 import TechEcosystem from "@/components/home/TechEcosystem";
 import IndustriesServed from "@/components/home/IndustriesServed";
@@ -31,10 +30,7 @@ export default function HomePage() {
       {/* 3. Sticky Editorial Capabilities (01) */}
       <ServicesGrid />
 
-      {/* 4. Dark Midnight Production Work & In-House SaaS (02) */}
-      <FlagshipShowcase />
-
-      {/* 5. Horizontal Delivery Timeline (03) */}
+      {/* 4. Horizontal Delivery Timeline (03) */}
       <ProcessSection />
 
       {/* 6. Interactive Split-Pane Technology Stack Explorer (04) */}

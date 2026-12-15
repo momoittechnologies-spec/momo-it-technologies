@@ -252,10 +252,10 @@ export default function AiAutomationPage() {
 
             <div className="flex flex-col gap-3 shrink-0 w-full lg:w-auto">
               <Link
-                href="/case-studies/reviewsmart-ai"
+                href="/contact"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-sm shadow-lg shadow-brand-600/30 transition-all text-center"
               >
-                <span>Read Full Case Study</span>
+                <span>Request AI Discovery Call</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <a

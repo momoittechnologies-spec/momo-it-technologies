@@ -23,6 +23,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/case-studies",
+        destination: "/services",
+        permanent: true,
+      },
+      {
+        source: "/case-studies/:path*",
+        destination: "/services",
+        permanent: true,
+      },
+      {
         source: "/services/software-dev",
         destination: "/services/software-development",
         permanent: true,

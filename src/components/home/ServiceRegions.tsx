@@ -1,35 +1,35 @@
 import React from "react";
 import Link from "next/link";
-import { MapPin, ArrowUpRight } from "lucide-react";
+import { Globe2, ArrowUpRight } from "lucide-react";
 
 const regions = [
   {
-    name: "Kadapa HQ & Engineering Lab",
-    label: "Physical Office",
-    desc: "4/106, Chowdeswari Temple Lane, Krishnapuram. Walk-in consultations welcome.",
+    name: "North America & Europe",
+    label: "EST · GMT · CET Overlap",
+    desc: "Dedicated SaaS, Next.js, and AI engineering sprints with daily US morning & UK/EU afternoon standups.",
+    link: "/services",
+    linkText: "Explore Solutions",
+  },
+  {
+    name: "Middle East & APAC",
+    label: "UAE · Singapore · Australia",
+    desc: "Rapid GST/SGT delivery for FinTech, booking portals, multilingual WhatsApp AI bots, and mobile apps.",
+    link: "/services/ai-automation",
+    linkText: "AI & Solutions",
+  },
+  {
+    name: "Bengaluru & Pan-India",
+    label: "Enterprise Metro Hubs",
+    desc: "Microservices, Spring Boot APIs, enterprise ERPs, and dedicated CI/CD QA automation pods.",
+    link: "/services/qa-automation",
+    linkText: "QA & Enterprise",
+  },
+  {
+    name: "Kadapa Engineering HQ",
+    label: "India Delivery Center",
+    desc: "Registered HQ & R&D Lab at 4/106, Chowdeswari Temple Lane, Krishnapuram, Kadapa — 516003.",
     link: "/kadapa",
-    linkText: "Kadapa Office",
-  },
-  {
-    name: "Tirupati & Rayalaseema",
-    label: "Regional Corridor",
-    desc: "Enterprise software, booking portals, and retail billing across AP.",
-    link: "/services/software-development",
-    linkText: "Regional Delivery",
-  },
-  {
-    name: "Bengaluru & Hyderabad",
-    label: "Metro Hubs",
-    desc: "Microservices, SaaS platforms, and dedicated QA automation pods.",
-    link: "/services/web-development",
-    linkText: "SaaS & Cloud",
-  },
-  {
-    name: "Pan-India & Global",
-    label: "Remote Engineering",
-    desc: "Agile sprint delivery for clients across India, UAE, and international markets.",
-    link: "/case-studies",
-    linkText: "Case Studies",
+    linkText: "HQ Details",
   },
 ];
 
@@ -39,11 +39,11 @@ export default function ServiceRegions() {
       <div className="max-w-7xl 2xl:max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 2xl:px-12">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-8">
           <div className="flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-[0.16em] text-slate-500">
-            <MapPin className="w-3.5 h-3.5 text-blue-600" />
-            <span>Delivery Presence</span>
+            <Globe2 className="w-3.5 h-3.5 text-blue-600" />
+            <span>Global Delivery Presence</span>
           </div>
           <p className="text-xs text-slate-500">
-            Headquartered in Kadapa · Delivering across India and globally
+            Engineering HQ in India · Serving clients across US, UK, EU, UAE, APAC &amp; India
           </p>
         </div>
 

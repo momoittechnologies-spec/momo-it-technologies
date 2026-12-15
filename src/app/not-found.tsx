@@ -57,29 +57,29 @@ export default function NotFound() {
           </Link>
 
           <Link
-            href="/case-studies/reviewsmart-ai"
+            href="/architecture"
             className="p-4 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-cyan-400/40 transition-all group"
           >
             <div className="flex items-center justify-between text-xs font-mono text-emerald-300 mb-1.5">
-              <span>IN-HOUSE AI SAAS</span>
+              <span>ENGINEERING</span>
               <Sparkles className="w-3.5 h-3.5" />
             </div>
             <div className="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors flex items-center justify-between">
-              <span>ReviewSmart AI</span>
+              <span>System Architecture</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </div>
           </Link>
 
           <Link
-            href="/case-studies"
+            href="/contact"
             className="p-4 rounded-2xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-cyan-400/40 transition-all group"
           >
             <div className="flex items-center justify-between text-xs font-mono text-blue-300 mb-1.5">
-              <span>PORTFOLIO</span>
-              <span>LIVE</span>
+              <span>CONSULTATION</span>
+              <span>GLOBAL</span>
             </div>
             <div className="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors flex items-center justify-between">
-              <span>Case Studies</span>
+              <span>Contact Desk</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </div>
           </Link>

@@ -32,34 +32,13 @@
 
 ---
 
-## 2. Proprietary SaaS & Commercial Case Studies
+## 2. Proprietary Software & Engineering Architecture Capabilities
 
-### A. ReviewSmart AI — In-House AI SaaS (`www.reviewsmart.online`)
-- **Type:** Proprietary In-House SaaS Product owned and engineered 100% by MOMO IT TECHNOLOGIES
-- **Target Industries:** Medical Clinics, Diagnostic Labs, Restaurants, Retail Stores, Auto Dealerships, and Local Service Businesses
-- **Architecture:** Next.js 15, React 19, TypeScript, Tailwind CSS, Google Gemini API, Supabase, WhatsApp Business API
-- **Core Capabilities:**
-  - Contactless Smart NFC & QR Tabletop Standees (sub-15s zero-login mobile flow)
-  - AI-assisted customer review starters and keyword prompts
-  - Automated sentiment triage routing happy customers to Google Business Profile while intercepting private feedback for management resolution
-  - Automated WhatsApp review requests and multi-location rating analytics
-- **Case Study URL:** https://www.momoittechnologies.com/case-studies/reviewsmart-ai
+MOMO IT TECHNOLOGIES engineers confidential production systems for global and regional clients under strict Mutual NDA and 100% client IP ownership. Core deployed capabilities include:
 
-### B. AS REFRIGERATIONS — Multi-City Field Operations & Dispatch Platform (`asrefrigerations.com`)
-- **Industry:** Appliance Servicing, HVAC Engineering & Field Logistics
-- **Architecture:** React 19, Vite, TypeScript, Tailwind CSS v4, Capacitor Mobile (Customer & Technician App Shells), Dynamic NPCI UPI Engine, Firestore
-- **Key Engineering Outcomes:**
-  - Dual-hub multi-city switching across 19 Kadapa municipal wards and 25 Bangalore localities
-  - On-the-fly dynamic NPCI UPI QR code generation enabling **0% payment gateway commissions** with direct client bank settlement
-  - Zero-SMS 4-digit PIN verification eliminating recurring SMS OTP gateway fees
-  - Priority dispatch routing and integrated ReviewSmart AI post-service review funnel
-- **Case Study URL:** https://www.momoittechnologies.com/case-studies/as-refrigerations
-
-### C. MANA Tours & Travels — Mobility & Fleet Booking (`manatoursandtravels.com`)
-- **Industry:** Fleet Mobility, Local Cabs & Pilgrimage Travel (Kadapa & South India)
-- **Architecture:** Next.js, React, Tailwind CSS, WhatsApp API, JSON-LD Structured Data
-- **Key Outcomes:** 5.0★ Google Rating backed by 50+ passenger reviews, mobile-first fleet selection, and automated WhatsApp booking dispatch across outstation corridors (Tirupati, Srisailam, Ahobilam, Bengaluru, Hyderabad).
-- **Case Study URL:** https://www.momoittechnologies.com/case-studies/mana-tours
+- **Multi-Tenant SaaS & AI Platforms:** Subscription web platforms, contactless QR workflows, sentiment routing, and automated WhatsApp/Email engagement pipelines (`Next.js 15`, `React 19`, `TypeScript`, `Google Gemini API`, `Supabase`).
+- **Field Service & FinTech Dispatch Systems:** Multi-city booking portals, dual mobile app shells, and direct 0%-fee payment rails (`Stripe`, `Razorpay`, `NPCI UPI`).
+- **Mobility & Fleet Booking Systems:** Automated route/fare calculation, driver dispatch workflows, and instant booking confirmations (`Next.js`, `PostgreSQL`, `WhatsApp Cloud API`).
 
 ---
 
@@ -123,11 +102,9 @@ Practical, mentor-led engineering tracks paired with verified digital certificat
 - [Social Media Management Kadapa](https://www.momoittechnologies.com/services/social-media-management-kadapa)
 - [Digital Marketing Kadapa](https://www.momoittechnologies.com/services/digital-marketing-kadapa)
 
-### Case Studies & Engineering Insights
-- [Case Studies Overview](https://www.momoittechnologies.com/case-studies)
-- [Case Study: ReviewSmart AI](https://www.momoittechnologies.com/case-studies/reviewsmart-ai)
-- [Case Study: AS REFRIGERATIONS](https://www.momoittechnologies.com/case-studies/as-refrigerations)
-- [Case Study: MANA Tours & Travels](https://www.momoittechnologies.com/case-studies/mana-tours)
+### Architecture & Engineering Insights
+- [Solutions Overview](https://www.momoittechnologies.com/services)
+- [Systems Architecture](https://www.momoittechnologies.com/architecture)
 - [Engineering Blog](https://www.momoittechnologies.com/blog)
 - [Top Software Companies in Kadapa](https://www.momoittechnologies.com/blog/top-software-companies-in-kadapa)
 - [Website Cost Guide in Kadapa](https://www.momoittechnologies.com/blog/how-much-does-a-website-cost-in-kadapa)

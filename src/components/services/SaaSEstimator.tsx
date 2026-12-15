@@ -18,6 +18,7 @@ import {
   BarChart3,
   TestTube2,
   Zap,
+  Mail,
 } from "lucide-react";
 
 interface ProjectType {
@@ -80,13 +81,13 @@ const featureOptions: FeatureOption[] = [
   },
   {
     id: "payments",
-    name: "Payment Gateway (UPI, Razorpay, Stripe Subscriptions)",
+    name: "Multi-Currency Payments (Stripe, Razorpay & Subscriptions)",
     extraWeeks: 0.5,
     icon: CreditCard,
   },
   {
     id: "notifications",
-    name: "Automated WhatsApp & SMS Alerts Funnel",
+    name: "Automated Email, WhatsApp & Webhook Alerts",
     extraWeeks: 0.5,
     icon: Bell,
   },
@@ -98,7 +99,7 @@ const featureOptions: FeatureOption[] = [
   },
   {
     id: "upiqr",
-    name: "0% Commission NPCI Dynamic UPI QR Engine",
+    name: "0%-Fee Direct Payment Rails (NPCI UPI / Local QR)",
     extraWeeks: 0.5,
     icon: CreditCard,
   },
@@ -139,22 +140,30 @@ export default function SaaSEstimator() {
   const totalWeeksMin = Math.round(currentType.baseWeeks + extraWeeks);
   const totalWeeksMax = totalWeeksMin + 2;
 
-  const handleWhatsAppQuote = () => {
+  const buildEstimateText = () => {
     const selectedFeatureNames = selectedFeatures
       .map((fid) => featureOptions.find((f) => f.id === fid)?.name)
       .filter(Boolean)
       .join("\n• ");
 
-    const text = `Hi MOMO IT Technologies team! I generated a SaaS & Web Product Estimate on your website:
+    return `Hi MOMO IT Technologies team! I generated a SaaS & Web Product Estimate on your website:
 • Project Type: ${currentType.name}
 • Estimated Timeline: ${totalWeeksMin} to ${totalWeeksMax} Weeks
+• Recommended Stack: ${currentType.defaultStack}
 • Key Features Selected:
-• ${selectedFeatureNames}
+• ${selectedFeatureNames || "Core MVP Scope"}
 
-Please share a detailed architecture proposal and ballpark quote.`;
+Please share a technical roadmap, engagement model options, and milestone proposal.`;
+  };
 
-    const url = `https://wa.me/918639831132?text=${encodeURIComponent(text)}`;
-    window.open(url, "_blank");
+  const handleWhatsAppQuote = () => {
+    const url = `https://wa.me/918639831132?text=${encodeURIComponent(buildEstimateText())}`;
+    window.open(url, "_blank", "noopener,noreferrer");
+  };
+
+  const handleEmailQuote = () => {
+    const subject = `Architecture & Proposal Request: ${currentType.name}`;
+    window.location.href = `mailto:info@momoittechnologies.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildEstimateText())}`;
   };
 
   return (
@@ -332,14 +341,22 @@ Please share a detailed architecture proposal and ballpark quote.`;
             <div className="space-y-2.5 pt-2">
               <button
                 type="button"
-                onClick={handleWhatsAppQuote}
+                onClick={handleEmailQuote}
                 className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-bold text-sm shadow-lg shadow-brand-500/30 transition-all cursor-pointer"
               >
-                <span>Get Proposal &amp; Quote on WhatsApp</span>
+                <Mail className="w-4 h-4" />
+                <span>Request Proposal via Email</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
+              <button
+                type="button"
+                onClick={handleWhatsAppQuote}
+                className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-emerald-300 font-bold text-xs sm:text-sm border border-emerald-500/30 transition-all cursor-pointer"
+              >
+                <span>Fast-Track on WhatsApp</span>
+              </button>
               <p className="text-center text-[11px] text-gray-400">
-                ⚡ Direct chat with our Kadapa engineering leads. No spam.
+                Direct review by our senior solutions architects. Mutual NDA available.
               </p>
             </div>
           </div>
