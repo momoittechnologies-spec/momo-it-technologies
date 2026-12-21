@@ -80,9 +80,21 @@ export default function LeadProMaxShowcase() {
                 </span>
               </div>
 
-              <h3 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight font-heading text-white">
-                LEAD PRO MAX
-              </h3>
+              <div className="flex items-center gap-4">
+                <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white/[0.06] border border-white/15 p-2 flex items-center justify-center shrink-0 shadow-lg">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/brand/lead-pro-max-monogram.png"
+                    alt="LEAD PRO MAX Monogram"
+                    width={52}
+                    height={52}
+                    className="w-full h-full object-contain"
+                  />
+                </div>
+                <h3 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight font-heading text-white">
+                  LEAD PRO MAX
+                </h3>
+              </div>
 
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
                 Our proprietary human-in-the-loop B2B lead intelligence and virtual sales office—being engineered into a multi-tenant SaaS platform with zero cold scraping, evidence-gated qualification, and full CEO funnel visibility.

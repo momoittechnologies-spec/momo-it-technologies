@@ -314,7 +314,14 @@ export default function Navbar() {
                           onClick={() => setSolutionsDropdownOpen(false)}
                           className="flex items-center gap-2 min-w-0 group"
                         >
-                          <Sparkles className="w-4 h-4 text-electric-600 shrink-0" />
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img
+                            src="/brand/lead-pro-max-monogram.png"
+                            alt="LEAD PRO MAX Monogram"
+                            width={18}
+                            height={18}
+                            className="w-[18px] h-[18px] object-contain shrink-0"
+                          />
                           <span className="truncate font-bold text-navy-950 group-hover:text-electric-600">
                             Flagship SaaS: LEAD PRO MAX
                           </span>
@@ -615,7 +622,14 @@ export default function Navbar() {
                   className="px-3.5 py-3 min-h-[44px] rounded-xl text-sm font-semibold text-cyan-800 bg-cyan-50/70 hover:bg-cyan-100/70 active:bg-cyan-100 flex items-center justify-between border border-cyan-200/50 transition-colors"
                 >
                   <span className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-cyan-600 shrink-0" />
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src="/brand/lead-pro-max-monogram.png"
+                      alt="LEAD PRO MAX Monogram"
+                      width={20}
+                      height={20}
+                      className="w-5 h-5 object-contain shrink-0"
+                    />
                     <span>LEAD PRO MAX</span>
                   </span>
                   <span className="text-[10px] bg-cyan-600 text-white font-bold px-2 py-0.5 rounded font-mono">

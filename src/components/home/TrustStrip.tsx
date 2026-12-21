@@ -31,6 +31,7 @@ const trustMetrics = [
     title: "Flagship In-House SaaS",
     subtitle: "B2B Lead Intelligence & Revenue Command Platform",
     href: "/products/lead-pro-max",
+    imageSrc: "/brand/lead-pro-max-monogram.png",
   },
 ];
 
@@ -66,7 +67,18 @@ export default function TrustStrip() {
               <div className="h-full bg-[#040a18] px-5 py-6 sm:px-6 flex items-start justify-between gap-4 hover:bg-white/[0.02] transition-colors">
                 <div className="space-y-1.5 min-w-0">
                   <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
-                    <Icon className={`w-3.5 h-3.5 shrink-0 ${item.accent}`} />
+                    {"imageSrc" in item && item.imageSrc ? (
+                      /* eslint-disable-next-line @next/next/no-img-element */
+                      <img
+                        src={item.imageSrc}
+                        alt=""
+                        width={16}
+                        height={16}
+                        className="w-4 h-4 object-contain shrink-0"
+                      />
+                    ) : (
+                      <Icon className={`w-3.5 h-3.5 shrink-0 ${item.accent}`} />
+                    )}
                     <span>{item.title}</span>
                   </div>
                   <div className="text-lg sm:text-xl font-bold tracking-tight text-white font-heading">

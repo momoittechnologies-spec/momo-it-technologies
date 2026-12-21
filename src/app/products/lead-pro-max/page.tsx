@@ -207,12 +207,24 @@ export default function LeadProMaxPage() {
                 <span>FLAGSHIP SAAS PRODUCT · ACTIVE DEVELOPMENT</span>
               </div>
 
-              <h1 className="text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight font-heading leading-[1.08]">
-                LEAD PRO MAX
-                <span className="block mt-2 text-2xl sm:text-3xl xl:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-300 to-sky-100">
-                  Human-in-the-Loop B2B Lead Intelligence &amp; Revenue Command SaaS
-                </span>
-              </h1>
+              <div className="flex items-center gap-4 sm:gap-5">
+                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-white/[0.06] border border-white/15 p-2.5 flex items-center justify-center shrink-0 shadow-xl">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/brand/lead-pro-max-monogram.png"
+                    alt="LEAD PRO MAX Monogram"
+                    width={64}
+                    height={64}
+                    className="w-full h-full object-contain"
+                  />
+                </div>
+                <h1 className="text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight font-heading leading-[1.08]">
+                  LEAD PRO MAX
+                </h1>
+              </div>
+              <p className="text-2xl sm:text-3xl xl:text-4xl font-extrabold tracking-tight font-heading leading-[1.15] text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-300 to-sky-100">
+                Human-in-the-Loop B2B Lead Intelligence &amp; Revenue Command SaaS
+              </p>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
                 MOMO IT Technologies is packaging our battle-tested enterprise virtual sales office into a multi-tenant SaaS platform—combining zero-scraping discovery, AI research dossiers, permission-gated qualification, and CEO funnel telemetry.
