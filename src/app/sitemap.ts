@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes: { path: string; priority: number; changeFrequency: "daily" | "weekly" | "monthly" }[] = [
     // Flagship & Local Anchor
     { path: "", priority: 1.0, changeFrequency: "daily" },
+    { path: "/products/lead-pro-max", priority: 0.95, changeFrequency: "daily" },
     { path: "/kadapa", priority: 0.95, changeFrequency: "daily" },
 
     // Core Services & National Engineering Pillars

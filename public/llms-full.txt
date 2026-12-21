@@ -44,9 +44,17 @@
 
 ---
 
-## 2. Proprietary Software & Engineering Architecture Capabilities
+## 2. Flagship SaaS Product & Engineering Architecture Capabilities
 
-MOMO IT TECHNOLOGIES engineers confidential production systems for global and regional clients under strict Mutual NDA and 100% client IP ownership. Core deployed capabilities include:
+### LEAD PRO MAX — Flagship In-House SaaS Product (`https://www.momoittechnologies.com/products/lead-pro-max`)
+- **Status:** Flagship proprietary software product in active multi-tenant SaaS development (Early Access Open).
+- **Capabilities:**
+  - **Compliant B2B Discovery (Zero Scraping):** OpenStreetMap Overpass & Wikidata connectors, audited CSV intake with fuzzy deduplication (`difflib`), `robots.txt` compliance, automated PII redaction, and sticky `DO_NOT_CONTACT` suppression.
+  - **AI Research & Evidence Qualification:** Local Ollama (`Qwen3`) and hybrid cloud LLM research synthesis gated by configurable 100-point human scoring rubrics and documented permission checks.
+  - **Role-Based Workforce & Sales Desk:** Isolated operational views for CEO, Marketing Head, Supervisor, Sales Closer, and Executive with immutable database audit ledgers.
+  - **CEO Command Centre & Office Connect:** Discovery-to-won funnel telemetry, worker heartbeat monitoring, encrypted backup verification, and Cloudflare Worker + D1 edge synchronization.
+
+MOMO IT TECHNOLOGIES also engineers confidential production systems for global clients under strict Mutual NDA and 100% client IP ownership. Core deployed capabilities include:
 
 - **Multi-Tenant SaaS & AI Platforms:** Subscription web platforms, contactless QR workflows, sentiment routing, and automated WhatsApp/Email engagement pipelines (`Next.js 15`, `React 19`, `TypeScript`, `Google Gemini API`, `Supabase`).
 - **Field Service & FinTech Dispatch Systems:** Multi-city booking portals, dual mobile app shells, and direct 0%-fee payment rails (`Stripe`, `Razorpay`, `NPCI UPI`).

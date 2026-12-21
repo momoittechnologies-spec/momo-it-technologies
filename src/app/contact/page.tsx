@@ -365,6 +365,9 @@ export default function ContactPage() {
                   className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-100 outline-none text-sm transition-all bg-white"
                 >
                   <optgroup label="Global Software & AI Services">
+                    <option value="LEAD PRO MAX — Early Access / SaaS Demo">
+                      LEAD PRO MAX — Flagship SaaS Early Access &amp; Demo
+                    </option>
                     <option value="Web & SaaS Product Engineering">
                       Web &amp; SaaS Product Engineering (Next.js / React / Cloud)
                     </option>

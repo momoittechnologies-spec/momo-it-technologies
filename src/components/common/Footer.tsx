@@ -141,6 +141,12 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-gray-400">
               <li>
+                <Link href="/products/lead-pro-max" className="hover:text-cyan-400 transition-colors flex items-center gap-1.5">
+                  <span>LEAD PRO MAX</span>
+                  <span className="text-[10px] bg-cyan-500/20 text-cyan-300 px-1.5 py-0.5 rounded font-mono">SaaS</span>
+                </Link>
+              </li>
+              <li>
                 <Link href="/about" className="hover:text-electric-400 transition-colors">
                   About Us &amp; Founder
                 </Link>
@@ -257,6 +263,9 @@ export default function Footer() {
           <div className="flex flex-wrap items-center gap-4 sm:gap-6">
             <Link href="/kadapa" className="text-gray-400 hover:text-white transition-colors">
               Kadapa Office
+            </Link>
+            <Link href="/products/lead-pro-max" className="text-cyan-400 hover:text-cyan-300 font-medium transition-colors">
+              LEAD PRO MAX
             </Link>
             <Link href="/services" className="hover:text-gray-400 transition-colors">
               All Solutions

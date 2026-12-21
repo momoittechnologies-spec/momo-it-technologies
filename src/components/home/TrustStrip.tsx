@@ -27,10 +27,10 @@ const trustMetrics = [
   {
     icon: Layers,
     accent: "text-cyan-400",
-    metric: "CI/CD",
-    title: "Automated Quality",
-    subtitle: "Architect-Led Sprints · Playwright & Selenium QA",
-    href: "/services/qa-automation",
+    metric: "LEAD PRO MAX",
+    title: "Flagship In-House SaaS",
+    subtitle: "B2B Lead Intelligence & Revenue Command Platform",
+    href: "/products/lead-pro-max",
   },
 ];
 

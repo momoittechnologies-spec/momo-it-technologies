@@ -309,10 +309,19 @@ export default function Navbar() {
                       </div>
 
                       <div className="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between gap-3 text-xs text-gray-500 bg-gray-50/80 p-3 rounded-xl">
-                        <div className="flex items-center gap-2 min-w-0">
-                          <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-                          <span className="truncate">100% Client Code Ownership · Direct IP Transfer</span>
-                        </div>
+                        <Link
+                          href="/products/lead-pro-max"
+                          onClick={() => setSolutionsDropdownOpen(false)}
+                          className="flex items-center gap-2 min-w-0 group"
+                        >
+                          <Sparkles className="w-4 h-4 text-electric-600 shrink-0" />
+                          <span className="truncate font-bold text-navy-950 group-hover:text-electric-600">
+                            Flagship SaaS: LEAD PRO MAX
+                          </span>
+                          <span className="text-[9px] px-1.5 py-0.5 rounded bg-cyan-600 text-white font-bold leading-none shrink-0">
+                            Beta
+                          </span>
+                        </Link>
                         <div className="flex items-center gap-3 shrink-0">
                           <Link
                             href="/architecture"
@@ -598,6 +607,19 @@ export default function Navbar() {
                   <span>Industries</span>
                   <span className="text-[10px] bg-gray-100 text-gray-700 px-2 py-0.5 rounded font-mono">
                     6 Domains
+                  </span>
+                </Link>
+                <Link
+                  href="/products/lead-pro-max"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="px-3.5 py-3 min-h-[44px] rounded-xl text-sm font-semibold text-cyan-800 bg-cyan-50/70 hover:bg-cyan-100/70 active:bg-cyan-100 flex items-center justify-between border border-cyan-200/50 transition-colors"
+                >
+                  <span className="flex items-center gap-2">
+                    <Sparkles className="w-4 h-4 text-cyan-600 shrink-0" />
+                    <span>LEAD PRO MAX</span>
+                  </span>
+                  <span className="text-[10px] bg-cyan-600 text-white font-bold px-2 py-0.5 rounded font-mono">
+                    Flagship SaaS
                   </span>
                 </Link>
                 <Link

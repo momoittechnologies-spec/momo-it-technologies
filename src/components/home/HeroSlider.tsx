@@ -350,14 +350,19 @@ export default function HeroSlider() {
                     </a>
                   </div>
 
-                  {/* Restrained Engineering Standards Line */}
+                  {/* Restrained Flagship SaaS & Engineering Standards Line */}
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-200 font-mono drop-shadow-[0_1px_6px_rgba(4,10,24,0.9)]">
-                    <span className="text-gray-300 font-semibold">Delivery Standards:</span>
-                    <span className="text-cyan-300 font-semibold">100% IP Ownership</span>
+                    <span className="text-gray-300 font-semibold">Flagship SaaS:</span>
+                    <Link
+                      href="/products/lead-pro-max"
+                      className="text-cyan-300 hover:text-cyan-200 font-semibold hover:underline underline-offset-2 transition-colors"
+                    >
+                      LEAD PRO MAX →
+                    </Link>
                     <span className="text-gray-500">·</span>
-                    <span className="text-cyan-300 font-medium">Mutual NDA Day One</span>
+                    <span className="text-gray-200 font-medium">100% IP Ownership</span>
                     <span className="text-gray-500">·</span>
-                    <span className="text-cyan-300 font-medium">CI/CD Automated QA</span>
+                    <span className="text-gray-200 font-medium">Mutual NDA Day One</span>
                   </div>
                 </div>
               </div>

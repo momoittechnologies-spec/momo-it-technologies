@@ -29,6 +29,7 @@
 
 ## Systems & Engineering Capabilities
 
+- [LEAD PRO MAX](https://www.momoittechnologies.com/products/lead-pro-max): Flagship in-house B2B SaaS platform in active development—combining zero-scraping public directory discovery (OpenStreetMap Overpass & Wikidata), local Ollama & cloud AI research, configurable 100-point qualification rubrics, role-based closing workflows, and CEO Command Centre analytics.
 - [Solutions Overview](https://www.momoittechnologies.com/services): Complete software, SaaS, AI automation, mobile, and QA engineering capabilities.
 - [Systems Architecture](https://www.momoittechnologies.com/architecture): Production blueprint covering edge SSR, PostgreSQL/Supabase ACID storage, Spring Boot/FastAPI backends, and Docker releases.
 
