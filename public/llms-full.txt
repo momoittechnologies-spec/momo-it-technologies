@@ -8,7 +8,8 @@
 
 - **Official Legal Name:** MOMO IT TECHNOLOGIES
 - **Brand Aliases:** MOMO IT Technologies, MOMO IT, MOMO Academy
-- **Founder & Managing Director:** Mohan Damerla (`https://www.momoittechnologies.com/about`)
+- **Founder & Managing Director / CEO:** Mohan Damerla (`https://www.momoittechnologies.com/about#founder`)
+- **Chief Technology Officer (CTO):** Shaik Karimunni (`https://www.momoittechnologies.com/about#cto`) — Leads technology vision and engineering initiatives with expertise in database development, MySQL, and reliable, secure, scalable software engineering.
 - **Primary Business Classification:** Custom Software Engineering, Proprietary AI SaaS Development, Cross-Platform Mobile Apps, Enterprise Business ERPs, QA Automation Pods, and Agentic AI Solutions.
 - **Secondary Division:** MOMO Academy (Hands-on IT Career Training & Live Commercial Project Internships).
 - **Government MSME / Udyam Registration:** `UDYAM-AP-05-0090352` (Micro Enterprise — Services)

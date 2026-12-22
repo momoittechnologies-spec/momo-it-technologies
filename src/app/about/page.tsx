@@ -158,6 +158,31 @@ export default function AboutPage() {
           "Microsoft MCSE"
         ],
         "description": "Founder & CEO of MOMO IT Technologies with 10+ years of IT industry experience spanning software development, custom ERP systems, automation testing, and mobile application engineering."
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.momoittechnologies.com/about#cto",
+        "name": "Shaik Karimunni",
+        "jobTitle": "Chief Technology Officer (CTO)",
+        "image": "https://www.momoittechnologies.com/shaik-karimunni.jpg",
+        "url": "https://www.momoittechnologies.com/about#cto",
+        "sameAs": [
+          "https://www.linkedin.com/in/shaik-karimunni-a7748624b"
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "MOMO IT TECHNOLOGIES",
+          "url": "https://www.momoittechnologies.com"
+        },
+        "knowsAbout": [
+          "Database Development",
+          "MySQL",
+          "Software Engineering",
+          "Scalable Digital Solutions",
+          "Data Security",
+          "Python Integration"
+        ],
+        "description": "Shaik Karimunni leads the technology vision and engineering initiatives at MOMO IT TECHNOLOGIES. With a background in database development, MySQL, and software engineering, she focuses on building reliable, secure, and scalable digital solutions."
       }
     ]
   };
@@ -267,7 +292,7 @@ export default function AboutPage() {
 
               <div className="flex flex-col md:flex-row gap-8 md:gap-12 items-start">
                 {/* Photo & Quick Identity */}
-                <div className="shrink-0 flex flex-col items-center text-center md:items-start md:text-left">
+                <div className="w-full md:w-56 shrink-0 flex flex-col items-center text-center md:items-start md:text-left">
                   <div className="w-40 h-40 sm:w-48 sm:h-48 rounded-2xl overflow-hidden border-4 border-navy-100 shadow-lg mb-4">
                     <Image
                       src="/mohan-damerla.png"
@@ -348,6 +373,72 @@ export default function AboutPage() {
                       <div>
                         <div className="text-xs font-bold text-navy-950">Microsoft MCSE</div>
                         <div className="text-[11px] text-gray-500 mt-0.5">Microsoft Certified Solutions Expert</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* CTO Profile: Shaik Karimunni */}
+              <div id="cto" className="pt-10 mt-10 border-t border-gray-200/80 scroll-mt-36">
+                <div className="flex flex-col md:flex-row gap-8 md:gap-12 items-start">
+                  {/* Photo & Quick Identity */}
+                  <div className="w-full md:w-56 shrink-0 flex flex-col items-center text-center md:items-start md:text-left">
+                    <div className="w-40 h-40 sm:w-48 sm:h-48 rounded-2xl overflow-hidden border-4 border-navy-100 bg-white shadow-lg mb-4">
+                      <Image
+                        src="/shaik-karimunni.jpg"
+                        alt="Shaik Karimunni — Chief Technology Officer (CTO), MOMO IT TECHNOLOGIES"
+                        width={192}
+                        height={192}
+                        className="w-full h-full object-cover object-top"
+                      />
+                    </div>
+                    <h3 className="text-xl font-extrabold text-navy-950">Shaik Karimunni</h3>
+                    <p className="text-sm font-semibold text-brand-600 mt-0.5">Chief Technology Officer (CTO)</p>
+                    <a
+                      href="https://www.linkedin.com/in/shaik-karimunni-a7748624b"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 mt-3 px-4 py-2 rounded-lg bg-[#0A66C2] hover:bg-[#004182] text-white text-xs font-bold transition-colors shadow-sm"
+                    >
+                      <Linkedin className="w-3.5 h-3.5" />
+                      Connect on LinkedIn
+                    </a>
+                  </div>
+
+                  {/* Bio & Technical Focus */}
+                  <div className="flex-1 space-y-5">
+                    <p className="text-gray-700 leading-relaxed">
+                      <strong className="text-navy-950">Shaik Karimunni</strong> leads the technology vision and engineering initiatives at <strong className="text-navy-950">MOMO IT TECHNOLOGIES</strong>. With a background in <strong className="text-navy-950">database development, MySQL, and software engineering</strong>, she focuses on building reliable, secure, and scalable digital solutions.
+                    </p>
+                    <p className="text-gray-700 leading-relaxed">
+                      Her commitment to innovation, technical excellence, and continuous improvement drives the company&apos;s mission to empower businesses through technology—ensuring strong data integrity, performance-tuned architectures, and dependable production systems across global client deliveries and in-house SaaS platforms.
+                    </p>
+
+                    {/* Core Focus Areas */}
+                    <div>
+                      <div className="flex items-center gap-2 mb-3">
+                        <Cpu className="w-4 h-4 text-brand-600" />
+                        <span className="text-xs font-bold text-navy-950 uppercase tracking-wider">Core Technical Leadership</span>
+                      </div>
+                      <div className="flex flex-wrap gap-2">
+                        {[
+                          "Technology Vision",
+                          "Database Development",
+                          "MySQL Architecture",
+                          "Software Engineering",
+                          "Query Optimization",
+                          "Data Security & RBAC",
+                          "Python Backend Integration",
+                          "Scalable Digital Solutions",
+                        ].map((skill) => (
+                          <span
+                            key={skill}
+                            className="text-[11px] font-bold px-3 py-1.5 rounded-lg bg-surface-light border border-gray-200 text-gray-700"
+                          >
+                            {skill}
+                          </span>
+                        ))}
                       </div>
                     </div>
                   </div>

@@ -5,7 +5,8 @@
 ## Verified Business Identity
 
 - Legal Entity: MOMO IT TECHNOLOGIES
-- Founder & Managing Director: Mohan Damerla
+- Founder & Managing Director / CEO: Mohan Damerla
+- Chief Technology Officer (CTO): Shaik Karimunni (Leads technology vision, MySQL/database architecture, and software engineering initiatives)
 - Govt. MSME Registration (Udyam): UDYAM-AP-05-0090352 (Micro Enterprise — Services, NIC 63999)
 - Date of Commencement / Incorporation: 12 April 2025 (Udyam Registered: 19 June 2025)
 - Headquarters: 4/106, Damerla Pavan Nilayam, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Y.S.R. District, Andhra Pradesh - 516003, India
