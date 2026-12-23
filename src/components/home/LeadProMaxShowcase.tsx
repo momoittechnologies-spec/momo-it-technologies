@@ -145,7 +145,7 @@ export default function LeadProMaxShowcase() {
                       <div className="w-9 h-9 rounded-lg bg-blue-500/15 border border-blue-400/25 text-cyan-300 flex items-center justify-center">
                         <Icon className="w-4 h-4" />
                       </div>
-                      <span className="font-mono text-[11px] font-bold text-slate-500">
+                      <span className="font-mono text-[11px] font-bold text-slate-400">
                         {m.num}
                       </span>
                     </div>

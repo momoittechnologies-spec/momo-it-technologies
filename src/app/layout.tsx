@@ -132,7 +132,29 @@ export default function RootLayout({
           postalCode: "516003",
           addressCountry: "IN",
         },
-        foundingDate: "2025-06-01",
+        foundingDate: "2025-04-12",
+        founder: {
+          "@type": "Person",
+          "@id": "https://www.momoittechnologies.com/about#founder",
+          name: "Mohan Damerla",
+          jobTitle: "Founder & CEO",
+          url: "https://www.momoittechnologies.com/about#founder",
+        },
+        employee: [
+          {
+            "@type": "Person",
+            "@id": "https://www.momoittechnologies.com/about#founder",
+            name: "Mohan Damerla",
+            jobTitle: "Founder & Chief Executive Officer",
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.momoittechnologies.com/about#cto",
+            name: "Shaik Karimunni",
+            jobTitle: "Chief Technology Officer (CTO)",
+            url: "https://www.momoittechnologies.com/about#cto",
+          },
+        ],
         geo: {
           "@type": "GeoCoordinates",
           latitude: "14.4676915",

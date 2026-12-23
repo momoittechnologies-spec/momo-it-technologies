@@ -74,7 +74,7 @@ export default function CertificatesPreviewPage() {
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-xl bg-navy-950 text-white flex items-center justify-center font-bold text-lg p-1">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src="/logo.svg" alt="MOMO IT Technologies Logo" width={48} height={48} className="w-full h-full object-contain" />
+                    <img src="/brand/logo-symbol.svg?v=2" alt="MOMO IT Technologies Logo" width={48} height={48} className="w-full h-full object-contain" />
                   </div>
                   <div>
                     <div className="font-extrabold text-xl text-navy-950 tracking-tight">

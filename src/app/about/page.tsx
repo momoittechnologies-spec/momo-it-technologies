@@ -170,6 +170,34 @@ export default function AboutPage() {
         url: "https://www.linkedin.com/jobs/view/4470198185/",
       },
       {
+        "@type": "JobPosting",
+        title: "Junior / Full-Stack Software Developer (AI-Augmented Engineering)",
+        description:
+          "MOMO IT TECHNOLOGIES is hiring a Junior / Full-Stack Software Developer at our Kadapa HQ (hybrid) to build commercial Next.js / React platforms, MySQL & Python backends, and AI agentic workflows for client deliverables and LEAD PRO MAX.",
+        datePosted: "2026-12-19",
+        validThrough: "2027-03-31T23:59:59Z",
+        employmentType: "FULL_TIME",
+        hiringOrganization: {
+          "@type": "Organization",
+          name: "MOMO IT TECHNOLOGIES",
+          sameAs: "https://www.momoittechnologies.com",
+          logo: "https://www.momoittechnologies.com/brand/logo-symbol.svg",
+        },
+        jobLocation: {
+          "@type": "Place",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "4/106, Chowdeswari Temple Lane, Krishnapuram",
+            addressLocality: "Kadapa",
+            addressRegion: "Andhra Pradesh",
+            postalCode: "516003",
+            addressCountry: "IN",
+          },
+        },
+        directApply: true,
+        url: "https://www.momoittechnologies.com/about#careers",
+      },
+      {
         "@type": "Person",
         "@id": "https://www.momoittechnologies.com/about#founder",
         name: "Mohan Damerla",

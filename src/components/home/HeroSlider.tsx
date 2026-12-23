@@ -160,9 +160,21 @@ export default function HeroSlider() {
     });
   }, [activeIndex]);
 
-  // Keyboard navigation
+  // Keyboard navigation (ignore when typing inside inputs or an assistant dialog is open)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+      if (document.querySelector('[role="dialog"]')) return;
+
       if (e.key === "ArrowLeft") {
         prevSlide();
       } else if (e.key === "ArrowRight") {
@@ -451,21 +463,28 @@ export default function HeroSlider() {
 
           {/* Mobile: Compact Dots Indicator + Prev/Next Controls */}
           <div className="flex md:hidden items-center justify-between border-t border-white/10 pt-3">
-            <div className="flex items-center gap-2">
+            <div role="tablist" aria-label="Hero capability slides" className="flex items-center gap-1">
               {slides.map((slide, idx) => {
                 const isSelected = idx === activeIndex;
                 return (
                   <button
                     key={slide.id}
                     type="button"
+                    role="tab"
+                    aria-selected={isSelected}
+                    aria-controls={`slide-${slide.id}`}
                     onClick={() => goToSlide(idx)}
-                    className={`h-2 rounded-full transition-all cursor-pointer ${
-                      isSelected
-                        ? "w-8 bg-gradient-to-r from-blue-500 to-cyan-400"
-                        : "w-2 bg-white/20 hover:bg-white/40"
-                    }`}
-                    aria-label={`Go to slide ${idx + 1}`}
-                  />
+                    className="py-2 px-1 flex items-center justify-center cursor-pointer"
+                    aria-label={`Go to slide ${idx + 1}: ${slide.tabLabel}`}
+                  >
+                    <span
+                      className={`h-2 rounded-full transition-all block ${
+                        isSelected
+                          ? "w-8 bg-gradient-to-r from-blue-500 to-cyan-400"
+                          : "w-2 bg-white/30 hover:bg-white/50"
+                      }`}
+                    />
+                  </button>
                 );
               })}
             </div>

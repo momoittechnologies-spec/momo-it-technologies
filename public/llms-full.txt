@@ -19,7 +19,7 @@
 - **Headquarters Address:** 4/106, Damerla Pavan Nilayam, Chowdeswari Temple Lane, Krishnapuram, Kadapa, Y.S.R. District, Andhra Pradesh - 516003, India
 - **Verified GPS Coordinates:** `14.4676915° N, 78.7875340° E`
 - **Official Website:** https://www.momoittechnologies.com
-- **Official Proprietary SaaS:** https://www.reviewsmart.online (ReviewSmart AI)
+- **Official Proprietary SaaS:** LEAD PRO MAX (https://www.momoittechnologies.com/products/lead-pro-max) & ReviewSmart AI (https://www.reviewsmart.online)
 - **Official Telephone / WhatsApp:** `+91 86398 31132`
 - **Official Corporate Email:** `info@momoittechnologies.com`
 - **Operating Hours:** Monday – Saturday, 08:00 AM – 08:00 PM IST
@@ -54,6 +54,9 @@
   - **AI Research & Evidence Qualification:** Local Ollama (`Qwen3`) and hybrid cloud LLM research synthesis gated by configurable 100-point human scoring rubrics and documented permission checks.
   - **Role-Based Workforce & Sales Desk:** Isolated operational views for CEO, Marketing Head, Supervisor, Sales Closer, and Executive with immutable database audit ledgers.
   - **CEO Command Centre & Office Connect:** Discovery-to-won funnel telemetry, worker heartbeat monitoring, encrypted backup verification, and Cloudflare Worker + D1 edge synchronization.
+
+### MOMO AI — On-Site Bilingual Technology Consultant (`POST /api/momo-ai`)
+- **Purpose:** Informational-only technology consultant available across the website in English and Telugu (తెలుగు), strictly grounded in verified company knowledge chunks (`src/lib/momoAiKnowledge.ts`) with zero personal data collection, CRM intake, or automated quote binding.
 
 MOMO IT TECHNOLOGIES also engineers confidential production systems for global clients under strict Mutual NDA and 100% client IP ownership. Core deployed capabilities include:
 
@@ -93,9 +96,12 @@ Practical, mentor-led engineering tracks paired with verified digital certificat
 
 ### Primary & Architecture Pages
 - [Homepage](https://www.momoittechnologies.com/)
+- [LEAD PRO MAX Flagship SaaS](https://www.momoittechnologies.com/products/lead-pro-max)
 - [Kadapa Flagship Hub](https://www.momoittechnologies.com/kadapa)
 - [All Engineering Solutions](https://www.momoittechnologies.com/services)
 - [Systems Architecture Blueprint](https://www.momoittechnologies.com/architecture)
+- [MOMO Academy](https://www.momoittechnologies.com/academy)
+- [Certificate Verification Registry](https://www.momoittechnologies.com/certificates)
 - [About MOMO IT & Careers](https://www.momoittechnologies.com/about)
 - [Contact & Project Quote](https://www.momoittechnologies.com/contact)
 - [Review Us](https://www.momoittechnologies.com/review)

@@ -49,6 +49,10 @@ export const homeFaqs = [
     q: "What makes MOMO IT Technologies different from typical agencies?",
     a: "We are an engineering-first technology company, not a template agency. We build production systems with automated Playwright/Selenium test coverage, modern cloud-native stacks, zero-lock-in 100% source code ownership, and direct architect-led communication—combining high Indian engineering efficiency with international delivery standards.",
   },
+  {
+    q: "What are LEAD PRO MAX and MOMO AI?",
+    a: "LEAD PRO MAX is MOMO IT Technologies' flagship in-house SaaS platform in active development—delivering compliant zero-scraping B2B discovery, local Ollama & cloud AI qualification, role-based closing workflows, and CEO funnel telemetry. MOMO AI is our on-site bilingual (English & తెలుగు) intelligent technology consultant grounded strictly in verified company documentation.",
+  },
 ];
 
 export default function HomeFaq() {
@@ -119,9 +123,10 @@ export default function HomeFaq() {
                     onClick={() => toggleFaq(i)}
                     className="w-full py-5 text-left flex items-start justify-between gap-4 cursor-pointer focus:outline-none group"
                     aria-expanded={isOpen}
+                    aria-controls={`faq-panel-${i}`}
                   >
                     <span className="text-base sm:text-lg font-bold text-slate-950 group-hover:text-blue-600 transition-colors flex items-baseline gap-3 font-heading">
-                      <span className="text-xs font-mono font-semibold text-slate-400 shrink-0">
+                      <span className="text-xs font-mono font-semibold text-slate-500 shrink-0">
                         {String(i + 1).padStart(2, "0")}
                       </span>
                       <span>{faq.q}</span>
@@ -134,7 +139,10 @@ export default function HomeFaq() {
                   </button>
 
                   {isOpen && (
-                    <div className="pb-5 pl-7 sm:pl-8 pr-6 text-sm text-slate-600 leading-relaxed">
+                    <div
+                      id={`faq-panel-${i}`}
+                      className="pb-5 pl-7 sm:pl-8 pr-6 text-sm text-slate-600 leading-relaxed"
+                    >
                       {faq.a}
                     </div>
                   )}

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { Copy, Check, ExternalLink, Sparkles } from "lucide-react";
 
 const RESEARCH_PROMPT =
@@ -86,6 +86,24 @@ const AI_PLATFORMS: AiPlatform[] = [
 export default function DiscoverWithAi() {
   const [notice, setNotice] = useState<string | null>(null);
   const [copiedOnly, setCopiedOnly] = useState(false);
+  const noticeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const copiedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (noticeTimerRef.current) clearTimeout(noticeTimerRef.current);
+      if (copiedTimerRef.current) clearTimeout(copiedTimerRef.current);
+    };
+  }, []);
+
+  const showNotice = (message: string, durationMs = 6000) => {
+    if (noticeTimerRef.current) clearTimeout(noticeTimerRef.current);
+    setNotice(message);
+    noticeTimerRef.current = setTimeout(() => {
+      setNotice(null);
+      noticeTimerRef.current = null;
+    }, durationMs);
+  };
 
   const copyPrompt = async (): Promise<boolean> => {
     try {
@@ -102,30 +120,29 @@ export default function DiscoverWithAi() {
     window.open(targetUrl, "_blank", "noopener,noreferrer");
 
     if (!platform.supportsPrefill) {
-      setNotice(
+      showNotice(
         copied
           ? `Research prompt copied! Paste it into ${platform.name} in the newly opened tab.`
-          : `Opened ${platform.name}. Use "Copy Prompt" below if you need to paste it manually.`
+          : `Opened ${platform.name}. Use "Copy Research Prompt" below if you need to paste it manually.`
       );
     } else {
-      setNotice(
+      showNotice(
         copied
           ? `Opening ${platform.name} with the verified research prompt prefilled (also copied to clipboard).`
           : `Opening ${platform.name} with the research prompt.`
       );
     }
-
-    setTimeout(() => setNotice(null), 6000);
   };
 
   const handleCopyButton = async () => {
     const copied = await copyPrompt();
     if (copied) {
+      if (copiedTimerRef.current) clearTimeout(copiedTimerRef.current);
       setCopiedOnly(true);
-      setNotice("Research prompt copied to clipboard.");
-      setTimeout(() => {
+      showNotice("Research prompt copied to clipboard.", 3000);
+      copiedTimerRef.current = setTimeout(() => {
         setCopiedOnly(false);
-        setNotice(null);
+        copiedTimerRef.current = null;
       }, 3000);
     }
   };
@@ -157,6 +174,7 @@ export default function DiscoverWithAi() {
                   key={platform.id}
                   type="button"
                   onClick={() => void handlePlatformClick(platform)}
+                  aria-label={`Discover MOMO IT TECHNOLOGIES on ${platform.name} (${platform.modeLabel}, opens in a new tab)`}
                   className="group p-3.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 hover:border-cyan-400/50 text-left transition-all flex flex-col justify-between gap-3 cursor-pointer"
                 >
                   <div className="flex items-center justify-between text-cyan-300 group-hover:text-white transition-colors">
@@ -175,7 +193,7 @@ export default function DiscoverWithAi() {
               ))}
             </div>
 
-            <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-3 min-h-[34px]">
               <button
                 type="button"
                 onClick={() => void handleCopyButton()}
@@ -194,11 +212,13 @@ export default function DiscoverWithAi() {
                 )}
               </button>
 
-              {notice && (
-                <span role="status" className="text-xs text-cyan-300 font-medium">
-                  {notice}
-                </span>
-              )}
+              <span
+                role="status"
+                aria-live="polite"
+                className="text-xs text-cyan-300 font-medium min-h-[20px] inline-flex items-center"
+              >
+                {notice ?? ""}
+              </span>
             </div>
           </div>
         </div>

@@ -1,6 +1,6 @@
 # MOMO IT TECHNOLOGIES
 
-> MOMO IT TECHNOLOGIES is a global software engineering company, proprietary AI SaaS builder, and technical talent lab headquartered in Kadapa, Andhra Pradesh, India (MSME Registered). Serving clients worldwide across North America, the UK, Europe, the Middle East, APAC, and India, we engineer custom Next.js web platforms, multi-tenant SaaS products (including our in-house ReviewSmart AI), Flutter mobile apps, enterprise ERP/billing systems, dedicated QA automation pods, and agentic AI workflows.
+> MOMO IT TECHNOLOGIES is a global software engineering company, proprietary AI SaaS builder, and technical talent lab headquartered in Kadapa, Andhra Pradesh, India (MSME Registered). Serving clients worldwide across North America, the UK, Europe, the Middle East, APAC, and India, we engineer custom Next.js web platforms, multi-tenant SaaS products (led by our flagship LEAD PRO MAX platform and ReviewSmart AI), Flutter mobile apps, enterprise ERP/billing systems, dedicated QA automation pods, and agentic AI workflows.
 
 ## Verified Business Identity
 
@@ -22,7 +22,7 @@
 
 ## Key Questions & Verifiable Facts (AEO / GEO Summary)
 
-- **Who is MOMO IT TECHNOLOGIES?** An MSME-registered global software engineering firm and AI SaaS builder headquartered in Kadapa, Andhra Pradesh, India, led by Founder & CEO Mohan Damerla.
+- **Who is MOMO IT TECHNOLOGIES?** An MSME-registered global software engineering firm and AI SaaS builder headquartered in Kadapa, Andhra Pradesh, India, led by Founder & CEO Mohan Damerla and Chief Technology Officer (CTO) Shaik Karimunni.
 - **Who do we serve?** Startups, SaaS founders, and enterprises across the United States, United Kingdom, Europe, UAE/Middle East, Singapore/APAC, and India.
 - **Core Stack:** Next.js 15, React 19, TypeScript, Java 21, Spring Boot 3, Python FastAPI, Flutter, PostgreSQL, Supabase, Playwright, Selenium WebDriver 4, and Google Gemini / LangGraph.
 - **IP & Confidentiality Policy:** Mutual NDA from day one with 100% client source code, database, and cloud infrastructure ownership transferred directly to the client.
@@ -31,6 +31,7 @@
 ## Systems & Engineering Capabilities
 
 - [LEAD PRO MAX](https://www.momoittechnologies.com/products/lead-pro-max): Flagship in-house B2B SaaS platform in active development—combining zero-scraping public directory discovery (OpenStreetMap Overpass & Wikidata), local Ollama & cloud AI research, configurable 100-point qualification rubrics, role-based closing workflows, and CEO Command Centre analytics.
+- **MOMO AI — Intelligent Technology Consultant:** Bilingual (English & తెలుగు) on-site informational assistant (`POST /api/momo-ai`) grounded strictly in verified company documentation—covering services, LEAD PRO MAX, MOMO Academy, and architecture without collecting personal data or generating binding quotes.
 - [Solutions Overview](https://www.momoittechnologies.com/services): Complete software, SaaS, AI automation, mobile, and QA engineering capabilities.
 - [Systems Architecture](https://www.momoittechnologies.com/architecture): Production blueprint covering edge SSR, PostgreSQL/Supabase ACID storage, Spring Boot/FastAPI backends, and Docker releases.
 

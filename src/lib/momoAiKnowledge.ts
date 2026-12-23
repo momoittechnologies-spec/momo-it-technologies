@@ -164,6 +164,9 @@ export const VERIFIED_KNOWLEDGE_CHUNKS: KnowledgeChunk[] = [
       "qualification",
       "rubric",
       "early access",
+      "లీడ్ ప్రో మాక్స్",
+      "ప్రొడక్ట్",
+      "సాస్",
     ],
     summary:
       "LEAD PRO MAX is MOMO IT TECHNOLOGIES' flagship in-house B2B lead intelligence and revenue command SaaS platform currently in active development (Early Access Open).",
@@ -199,6 +202,10 @@ export const VERIFIED_KNOWLEDGE_CHUNKS: KnowledgeChunk[] = [
       "cost",
       "pricing",
       "price",
+      "ఆర్కిటెక్చర్",
+      "సెక్యూరిటీ",
+      "ధర",
+      "సమయం",
     ],
     summary:
       "MOMO IT TECHNOLOGIES delivers production systems with Mutual NDA protection, 100% client source code ownership, and global timezone overlap.",
@@ -262,9 +269,48 @@ export const VERIFIED_KNOWLEDGE_CHUNKS: KnowledgeChunk[] = [
   },
 ];
 
+const STOPWORDS = new Set([
+  "in",
+  "it",
+  "to",
+  "do",
+  "or",
+  "is",
+  "of",
+  "on",
+  "at",
+  "by",
+  "for",
+  "the",
+  "and",
+  "can",
+  "how",
+  "what",
+  "are",
+  "you",
+  "your",
+  "with",
+  "from",
+  "this",
+  "that",
+  "my",
+  "me",
+  "we",
+  "us",
+  "an",
+  "as",
+  "be",
+  "so",
+  "if",
+  "no",
+  "yes",
+]);
+
 export function retrieveRelevantKnowledge(query: string, maxChunks = 4): KnowledgeChunk[] {
   const normalized = query.toLowerCase().trim();
-  const tokens = normalized.split(/[\s,?.!;:()'"-]+/).filter((t) => t.length >= 2);
+  const tokens = normalized
+    .split(/[\s,?.!;:()'"-]+/)
+    .filter((t) => t.length >= 2 && !STOPWORDS.has(t));
 
   const scored = VERIFIED_KNOWLEDGE_CHUNKS.map((chunk) => {
     let score = 0;
@@ -273,7 +319,7 @@ export function retrieveRelevantKnowledge(query: string, maxChunks = 4): Knowled
         score += kw.includes(" ") ? 5 : 3;
       } else {
         for (const token of tokens) {
-          if (kw.includes(token) || token.includes(kw)) {
+          if (kw === token || (token.length >= 4 && kw.includes(token))) {
             score += 1.5;
           }
         }
@@ -281,7 +327,7 @@ export function retrieveRelevantKnowledge(query: string, maxChunks = 4): Knowled
     }
     const haystack = `${chunk.title} ${chunk.summary} ${chunk.details}`.toLowerCase();
     for (const token of tokens) {
-      if (haystack.includes(token)) {
+      if (token.length >= 3 && haystack.includes(token)) {
         score += 1;
       }
     }
@@ -314,7 +360,7 @@ export function buildDeterministicFallbackAnswer(
       `• **${primary.title}**: ${primary.summary}`,
       secondary ? `• **${secondary.title}**: ${secondary.summary}` : "",
       ``,
-      `మేము కస్టమ్ వెబ్‌సైట్లు (Next.js/React), మొబైల్ యాప్స్ (Flutter), ఎంటర్‌ప్రైజ్ సాఫ్ట్‌వేర్, QA ఆటోమేషన్, మరియు AI వర్క్‌ఫ్లోలను పూర్తి సోర్స్ కోడ్ & IP యాజమాన్యంతో అందిస్తాము. మరిన్ని వివరాలకు /contact లేదా info@momoittechnologies.com ద్వారా మమ్మల్ని సంప్రదించవచ్చు.`,
+      `మేము కస్టమ్ వెబ్‌సైట్లు (Next.js/React), మొబైల్ యాప్స్ (Flutter), ఎంటర్‌ప్రైజ్ సాఫ్ట్‌వేర్, QA ఆటోమేషన్, మరియు AI వర్క్‌ఫ్లోలను పూర్తి సోర్స్ కోడ్ & IP యాజమాన్యంతో అందిస్తాము. మరిన్ని వివరాలకు [Contact Page](/contact) లేదా info@momoittechnologies.com ద్వారా మమ్మల్ని సంప్రదించవచ్చు.`,
     ]
       .filter(Boolean)
       .join("\n");

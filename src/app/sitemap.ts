@@ -58,9 +58,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/review", priority: 0.75, changeFrequency: "monthly" },
   ];
 
+  const lastModified = new Date("2026-12-23T00:00:00Z");
+
   return routes.map((r) => ({
     url: `${baseUrl}${r.path}`,
-    lastModified: new Date(),
+    lastModified,
     changeFrequency: r.changeFrequency,
     priority: r.priority,
   }));

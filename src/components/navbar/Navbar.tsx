@@ -32,6 +32,7 @@ export default function Navbar() {
 
   const solutionsTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const industriesTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const navRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -69,6 +70,18 @@ export default function Navbar() {
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [mobileMenuOpen, solutionsDropdownOpen, industriesDropdownOpen]);
+
+  useEffect(() => {
+    if (!solutionsDropdownOpen && !industriesDropdownOpen) return;
+    const handleOutsideClick = (e: MouseEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) {
+        setSolutionsDropdownOpen(false);
+        setIndustriesDropdownOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handleOutsideClick);
+    return () => document.removeEventListener("mousedown", handleOutsideClick);
+  }, [solutionsDropdownOpen, industriesDropdownOpen]);
 
   useEffect(() => {
     return () => {
@@ -128,9 +141,9 @@ export default function Navbar() {
                   className="w-full h-full object-contain"
                 />
               </div>
-              <div className="flex flex-col">
+              <div className="flex flex-col min-w-0">
                 <span
-                  className={`block font-extrabold text-[15px] min-[375px]:text-[16.5px] sm:text-xl lg:text-[18px] xl:text-2xl tracking-[-0.02em] leading-none font-heading whitespace-nowrap ${
+                  className={`block font-extrabold text-[13.5px] min-[375px]:text-[16.5px] sm:text-xl lg:text-[18px] xl:text-2xl tracking-[-0.02em] leading-none font-heading whitespace-nowrap ${
                     isDarkTheme ? "text-white" : "text-navy-950"
                   }`}
                 >
@@ -140,7 +153,7 @@ export default function Navbar() {
                   </span>
                 </span>
                 <span
-                  className={`block text-[7.5px] min-[375px]:text-[8.5px] sm:text-[10px] xl:text-[11px] font-semibold uppercase tracking-[0.03em] min-[390px]:tracking-[0.05em] sm:tracking-wide xl:tracking-[0.14em] mt-1 whitespace-nowrap ${
+                  className={`block text-[7.5px] min-[375px]:text-[8.5px] sm:text-[10px] xl:text-[11px] font-semibold uppercase tracking-[0.02em] min-[390px]:tracking-[0.05em] sm:tracking-wide xl:tracking-[0.14em] mt-1 truncate max-w-[180px] min-[375px]:max-w-none ${
                     isDarkTheme ? "text-gray-300 sm:text-gray-400" : "text-gray-600 sm:text-gray-500"
                   }`}
                 >
@@ -151,6 +164,7 @@ export default function Navbar() {
 
             {/* Desktop Navigation */}
             <nav
+              ref={navRef}
               aria-label="Primary navigation"
               className="hidden lg:flex items-center gap-0.5 xl:gap-1.5 2xl:gap-2 font-medium"
             >

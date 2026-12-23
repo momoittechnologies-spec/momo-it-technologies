@@ -98,7 +98,7 @@ async function callGroq(
         { role: "user", content: userMessage },
       ],
     }),
-    signal: AbortSignal.timeout(9000),
+    signal: AbortSignal.timeout(6500),
   });
 
   if (!res.ok) return null;
@@ -142,7 +142,7 @@ async function callGemini(
           maxOutputTokens: maxTokens,
         },
       }),
-      signal: AbortSignal.timeout(9000),
+      signal: AbortSignal.timeout(6500),
     }
   );
 
@@ -150,7 +150,10 @@ async function callGemini(
   const data = (await res.json()) as {
     candidates?: { content?: { parts?: { text?: string }[] } }[];
   };
-  const reply = data.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+  const reply = data.candidates?.[0]?.content?.parts
+    ?.map((p) => p.text ?? "")
+    .join("")
+    .trim();
   return reply || null;
 }
 

@@ -135,7 +135,7 @@ export default function KadapaLocationPage() {
         url: "https://www.momoittechnologies.com/kadapa",
         telephone: "+91-86398-31132",
         email: "info@momoittechnologies.com",
-        image: "https://www.momoittechnologies.com/logo.svg",
+        image: "https://www.momoittechnologies.com/brand/logo-symbol.svg",
         priceRange: "₹₹",
         address: {
           "@type": "PostalAddress",
@@ -145,7 +145,7 @@ export default function KadapaLocationPage() {
           postalCode: "516003",
           addressCountry: "IN",
         },
-        foundingDate: "2025-06-01",
+        foundingDate: "2025-04-12",
         geo: {
           "@type": "GeoCoordinates",
           latitude: "14.4713",
