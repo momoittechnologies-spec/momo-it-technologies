@@ -5,6 +5,8 @@ import Navbar from "@/components/navbar/Navbar";
 import Footer from "@/components/common/Footer";
 import WhatsAppFloat from "@/components/common/WhatsAppFloat";
 import MobileStickyBar from "@/components/common/MobileStickyBar";
+import DiscoverWithAi from "@/components/common/DiscoverWithAi";
+import MomoAiAssistant from "@/components/common/MomoAiAssistant";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -313,6 +315,7 @@ export default function RootLayout({
           name="business-profile-verification"
           content="djOCyf1GYMUp1lfxYbdSQ3ft91rMwxRKYhqBPCUixLA"
         />
+        <link rel="alternate" type="text/plain" title="LLMs Context" href="/llms.txt" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -321,7 +324,9 @@ export default function RootLayout({
       <body className="min-h-screen flex flex-col font-sans bg-white text-slate-900 selection:bg-blue-600 selection:text-white">
         <Navbar />
         <main className="flex-grow">{children}</main>
+        <DiscoverWithAi />
         <WhatsAppFloat />
+        <MomoAiAssistant />
         <MobileStickyBar />
         <Footer />
       </body>
